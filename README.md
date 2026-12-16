@@ -52,7 +52,7 @@ Every post gets share buttons (LinkedIn, WhatsApp, X, email, copy link, and the 
 
 ## Custom domain (nitidesh.com)
 
-The site is served at `https://ndeshmukh-coder.github.io/nitidesh/` by default. To move it to `nitidesh.com`:
+The site is served at `https://n3desh.github.io/nitidesh/` by default. To move it to `nitidesh.com`:
 
 1. In the repository, go to Settings > Secrets and variables > Actions > Variables, and add `SITE_URL` = `https://nitidesh.com` and `BASE_PATH` = `/`.
 2. In Settings > Pages, set the custom domain to `nitidesh.com` (or `www.nitidesh.com`).
