@@ -2,6 +2,7 @@
 import Base from "../layouts/Base.astro";
 import PostList from "../components/PostList.astro";
 import Icon from "../components/Icon.astro";
+import Logo from "../components/Logo.astro";
 import { SERIES, SITE } from "../data/site";
 import { getPosts, url } from "../data/utils";
 
@@ -33,6 +34,7 @@ const proof = [
         </div>
       </div>
       <aside class="ni3-card" aria-label="The Ni3 idea">
+        <span class="badge"><Logo size={64} /></span>
         <p class="eyebrow">The Ni3 way</p>
         <p class="ni3-title">Every topic, three insights.</p>
         <ol>
@@ -170,18 +172,12 @@ const proof = [
     position: relative;
     transform: rotate(1.2deg);
   }
-  .ni3-card::before {
-    content: "Ni3";
+  .badge {
     position: absolute;
-    top: -0.9rem;
+    top: -1.6rem;
     right: 1.25rem;
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-size: 0.95rem;
-    background: var(--saffron);
-    color: #fff;
-    padding: 0.2rem 0.7rem;
-    border-radius: 999px;
+    transform: rotate(-6deg);
+    filter: drop-shadow(0 6px 10px rgb(23 24 28 / 0.18));
   }
   .ni3-title {
     font-family: var(--font-display);
