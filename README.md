@@ -58,3 +58,13 @@ The site is served at `https://n3desh.github.io/nitidesh/` by default. To move i
 2. In Settings > Pages, set the custom domain to `nitidesh.com` (or `www.nitidesh.com`).
 3. At your DNS provider, point the domain to GitHub Pages as described in [GitHub's guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site), replacing the current Google Sites records.
 4. Re-run the deploy workflow.
+
+## LinkedIn posts on the home page
+
+LinkedIn does not let other sites embed a profile's activity page, so the home page's "From LinkedIn" section uses a third-party feed widget that refreshes automatically.
+
+1. Sign up with a LinkedIn feed widget service that supports **personal profile** posts (for example SociableKIT's "LinkedIn profile posts" widget, or Elfsight's "LinkedIn Feed"), and connect `linkedin.com/in/deshmukh-nitin`.
+2. Copy the embed code it gives you (usually a `<div>` plus a `<script>`).
+3. Paste it into `src/data/linkedin-embed.html` below the comment, then commit and push.
+
+Until something is pasted there, the section shows a "Follow on LinkedIn" card.

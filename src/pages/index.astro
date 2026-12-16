@@ -3,6 +3,7 @@ import Base from "../layouts/Base.astro";
 import PostList from "../components/PostList.astro";
 import Icon from "../components/Icon.astro";
 import Logo from "../components/Logo.astro";
+import LinkedInFeed from "../components/LinkedInFeed.astro";
 import { SERIES, SITE } from "../data/site";
 import { getPosts, url } from "../data/utils";
 
@@ -89,6 +90,8 @@ const proof = [
       <PostList posts={latest} />
     </div>
   </section>
+
+  <LinkedInFeed />
 
   <section class="game">
     <div class="wrap game-grid">
