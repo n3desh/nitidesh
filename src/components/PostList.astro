@@ -11,7 +11,7 @@ const { posts, showSeries = true } = Astro.props;
       <li lang={p.data.lang}>
         <article>
           <div class="meta">
-            {showSeries && <a class="chip" href={url(`writing/${s.id}/`)} lang={s.lang}>{s.short}</a>}
+            {showSeries && <a class="chip" href={url(`blog/${s.id}/`)} lang={s.lang}>{s.short}</a>}
             <time datetime={p.data.date.toISOString()} lang="en">{formatDate(p.data.date)}</time>
           </div>
           <h3><a href={postUrl(p)}>{p.data.title}</a></h3>

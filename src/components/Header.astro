@@ -4,7 +4,7 @@ import Icon from "./Icon.astro";
 import { NAV, SITE } from "../data/site";
 import { url } from "../data/utils";
 const path = Astro.url.pathname;
-const isActive = (href: string) => path.startsWith(url(href)) || (href === "writing/" && path.startsWith(url("posts/")));
+const isActive = (href: string) => path.startsWith(url(href)) || (href === "blog/" && path.startsWith(url("posts/")));
 ---
 <header class="site-header">
   <div class="wrap bar">

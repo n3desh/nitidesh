@@ -10,16 +10,16 @@ const all = await getPosts();
 const s = series ? SERIES[series] : undefined;
 const filters = [{ id: undefined, label: "All", lang: "en", n: all.length }, ...Object.values(SERIES).map((x) => ({ id: x.id, label: x.short, lang: x.lang, n: all.filter((p) => p.data.series === x.id).length }))];
 ---
-<Base title={s ? s.name : "Writing"} description={s ? s.blurb : "Essays on management, curiosity and Marathi culture by Nitin Deshmukh."} lang={s?.lang === "mr" ? "en" : "en"}>
+<Base title={s ? s.name : "Blog"} description={s ? s.blurb : "Blog posts on management, curiosity and Marathi culture by Nitin Deshmukh."}>
   <section class="wrap page">
     <header>
-      <p class="eyebrow">{s ? "Series" : "Writing"}</p>
+      <p class="eyebrow">{s ? "Series" : "Blog"}</p>
       <h1 lang={s?.lang}>{s ? s.name : "Notes on learning and growth"}</h1>
       <p class="lead">{s ? s.blurb : "Management lessons distilled to three insights, the curious history behind everyday things, and stories in Marathi. Pick a series or read them all."}</p>
     </header>
     <nav class="filters" aria-label="Filter by series">
       {filters.map((f) => (
-        <a href={url(f.id ? `writing/${f.id}/` : "writing/")} aria-current={f.id === series ? "page" : undefined} lang={f.lang}>
+        <a href={url(f.id ? `blog/${f.id}/` : "blog/")} aria-current={f.id === series ? "page" : undefined} lang={f.lang}>
           {f.label} <span>{f.n}</span>
         </a>
       ))}

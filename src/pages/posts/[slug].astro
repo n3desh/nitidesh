@@ -32,7 +32,7 @@ const og = d.cover ? await getImage({ src: d.cover, width: 1200, height: 630, fi
 <Base title={d.title} description={d.summary} lang={d.lang} type="article" image={og?.src} publishedTime={d.date}>
   <article class="post">
     <header class="wrap-text head">
-      <a class="chip" href={url(`writing/${series.id}/`)} lang={series.lang}>{series.name}</a>
+      <a class="chip" href={url(`blog/${series.id}/`)} lang={series.lang}>{series.name}</a>
       <h1>{d.title}</h1>
       <p class="summary">{d.summary}</p>
       <p class="meta" lang="en">
@@ -75,7 +75,7 @@ const og = d.cover ? await getImage({ src: d.cover, width: 1200, height: 630, fi
           )}
         </nav>
       )}
-      <p class="back"><a href={url("writing/")}><Icon name="arrow" size={15} /> All writing</a></p>
+      <p class="back"><a href={url("blog/")}><Icon name="arrow" size={15} /> All posts</a></p>
     </footer>
   </article>
 </Base>

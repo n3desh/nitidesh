@@ -1,6 +1,6 @@
 # NitiDesh
 
-Personal website of Nitin Deshmukh: writing on management (Ni3), curiosity, Maharashtra's entrepreneurs and Marathi culture, plus the Mokshapatam game.
+Personal website of Nitin Deshmukh: a blog on management (Ni3), curiosity, Maharashtra's entrepreneurs and Marathi culture, plus the Mokshapatam game.
 
 Built with [Astro](https://astro.build) as a fully static site and deployed to GitHub Pages on every push to `main`.
 

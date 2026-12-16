@@ -3,7 +3,7 @@ import type { SeriesId } from "./site";
 
 export type Post = CollectionEntry<"posts">;
 
-/** Join a site-relative path onto the configured base, e.g. url("writing/") -> "/nitidesh/writing/". */
+/** Join a site-relative path onto the configured base, e.g. url("blog/") -> "/nitidesh/blog/". */
 export function url(path = ""): string {
   const base = import.meta.env.BASE_URL.replace(/\/$/, "");
   const clean = path.replace(/^\//, "");

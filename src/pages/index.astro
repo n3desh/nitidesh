@@ -21,7 +21,7 @@ const proof = [
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow">Nitin Deshmukh · Product leader, founder, writer</p>
+        <p class="eyebrow">Nitin Deshmukh · Product leader, founder, blogger</p>
         <h1>No impossible<br />is <em>impossible.</em></h1>
         <p class="lead">
           Some lessons one learns only the hard way. Others, you wish someone had shared sooner.
@@ -29,7 +29,7 @@ const proof = [
           and the curious <em>why</em> behind things we take for granted.
         </p>
         <div class="cta">
-          <a class="btn" href={url("writing/")}>Start reading <Icon name="arrow" size={16} /></a>
+          <a class="btn" href={url("blog/")}>Read the blog <Icon name="arrow" size={16} /></a>
           <a class="btn ghost" href={url("about/")}>About me</a>
         </div>
       </div>
@@ -42,7 +42,7 @@ const proof = [
           <li><span>2</span>Cut through the noise to three ideas.</li>
           <li><span>3</span>Make them something you can apply.</li>
         </ol>
-        <a href={url("writing/ni3/")}>Read the Ni3 series <Icon name="arrow" size={15} /></a>
+        <a href={url("blog/ni3/")}>Read the Ni3 series <Icon name="arrow" size={15} /></a>
       </aside>
     </div>
   </section>
@@ -66,7 +66,7 @@ const proof = [
       </div>
       <div class="series-grid">
         {Object.values(SERIES).map((s, i) => (
-          <a class={`series-card s${i}`} href={url(`writing/${s.id}/`)}>
+          <a class={`series-card s${i}`} href={url(`blog/${s.id}/`)}>
             <span class="count">{counts[s.id]} {counts[s.id] === 1 ? "post" : "posts"}</span>
             <h3 lang={s.lang}>{s.name}</h3>
             <p>{s.blurb}</p>
@@ -82,9 +82,9 @@ const proof = [
       <div class="section-head">
         <div>
           <p class="eyebrow">Fresh from the desk</p>
-          <h2>Latest writing</h2>
+          <h2>Latest posts</h2>
         </div>
-        <a href={url("writing/")} class="all">All writing <Icon name="arrow" size={16} /></a>
+        <a href={url("blog/")} class="all">All posts <Icon name="arrow" size={16} /></a>
       </div>
       <PostList posts={latest} />
     </div>
