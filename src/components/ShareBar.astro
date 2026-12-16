@@ -1,0 +1,111 @@
+---
+// Share buttons that work without third-party scripts.
+// On phones the native share sheet is offered first.
+import Icon from "./Icon.astro";
+interface Props { title: string; pageUrl: string; label?: string }
+const { title, pageUrl, label = "Share this" } = Astro.props;
+const u = encodeURIComponent(pageUrl);
+const t = encodeURIComponent(title);
+const links = [
+  { name: "linkedin", label: "LinkedIn", href: `https://www.linkedin.com/sharing/share-offsite/?url=${u}` },
+  { name: "whatsapp", label: "WhatsApp", href: `https://wa.me/?text=${t}%20${u}` },
+  { name: "x", label: "X", href: `https://x.com/intent/post?text=${t}&url=${u}` },
+  { name: "mail", label: "Email", href: `mailto:?subject=${t}&body=${u}` },
+] as const;
+---
+<div class="share" data-share data-title={title} data-url={pageUrl}>
+  <span class="label">{label}</span>
+  <button type="button" class="native" data-native hidden aria-label="Share"><Icon name="share" /><span>Share</span></button>
+  {links.map((l) => (
+    <a href={l.href} target="_blank" rel="noopener" aria-label={`Share on ${l.label}`} title={l.label}><Icon name={l.name} /></a>
+  ))}
+  <button type="button" data-copy aria-label="Copy link" title="Copy link">
+    <span class="i-link"><Icon name="link" /></span><span class="i-check" hidden><Icon name="check" /></span>
+  </button>
+  <span class="toast" role="status" aria-live="polite"></span>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>("[data-share]").forEach((box) => {
+    const url = box.dataset.url ?? location.href;
+    const title = box.dataset.title ?? document.title;
+    const native = box.querySelector<HTMLButtonElement>("[data-native]");
+    if (native && typeof navigator.share === "function") {
+      native.hidden = false;
+      native.addEventListener("click", () => navigator.share({ title, url }).catch(() => {}));
+    }
+    const copy = box.querySelector<HTMLButtonElement>("[data-copy]");
+    const toast = box.querySelector<HTMLElement>(".toast");
+    copy?.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(url);
+        copy.querySelector<HTMLElement>(".i-link")!.hidden = true;
+        copy.querySelector<HTMLElement>(".i-check")!.hidden = false;
+        if (toast) toast.textContent = "Link copied";
+        setTimeout(() => {
+          copy.querySelector<HTMLElement>(".i-link")!.hidden = false;
+          copy.querySelector<HTMLElement>(".i-check")!.hidden = true;
+          if (toast) toast.textContent = "";
+        }, 2000);
+      } catch {
+        prompt("Copy this link", url);
+      }
+    });
+  });
+</script>
+
+<style>
+  .share {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+    margin-right: 0.25rem;
+  }
+  a,
+  button {
+    display: inline-grid;
+    grid-auto-flow: column;
+    gap: 0.4rem;
+    place-items: center;
+    min-width: 2.4rem;
+    height: 2.4rem;
+    padding: 0 0.6rem;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--card);
+    color: var(--ink-2);
+    cursor: pointer;
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.15s ease;
+  }
+  a:hover,
+  button:hover {
+    background: var(--indigo);
+    border-color: var(--indigo);
+    color: var(--paper);
+  }
+  .native {
+    background: var(--indigo);
+    border-color: var(--indigo);
+    color: var(--paper);
+  }
+  [hidden] {
+    display: none !important;
+  }
+  .toast {
+    font-size: 0.85rem;
+    color: var(--saffron);
+    font-weight: 600;
+  }
+</style>

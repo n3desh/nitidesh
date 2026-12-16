@@ -1,0 +1,133 @@
+---
+import Logo from "./Logo.astro";
+import Icon from "./Icon.astro";
+import { NAV, SITE } from "../data/site";
+import { url } from "../data/utils";
+const path = Astro.url.pathname;
+const isActive = (href: string) => path.startsWith(url(href)) || (href === "writing/" && path.startsWith(url("posts/")));
+---
+<header class="site-header">
+  <div class="wrap bar">
+    <a href={url("")} class="brand" aria-label={`${SITE.name} home`}>
+      <Logo />
+      <span class="brand-text">
+        <span class="brand-name">{SITE.name}</span>
+        <span class="brand-sub">Nitin Deshmukh</span>
+      </span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        {NAV.map((n) => (
+          <li><a href={url(n.href)} aria-current={isActive(n.href) ? "page" : undefined}>{n.label}</a></li>
+        ))}
+      </ul>
+      <a class="connect" href={SITE.links.linkedin} rel="me noopener" target="_blank">
+        <Icon name="linkedin" size={16} /><span>Connect</span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: color-mix(in srgb, var(--paper) 88%, transparent);
+    backdrop-filter: saturate(1.4) blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 4.25rem;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    text-decoration: none;
+    color: var(--ink);
+  }
+  .brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.05;
+  }
+  .brand-name {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.2rem;
+    letter-spacing: -0.01em;
+  }
+  .brand-sub {
+    font-size: 0.72rem;
+    color: var(--muted);
+    letter-spacing: 0.04em;
+  }
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+  }
+  ul {
+    display: flex;
+    gap: 1.25rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  nav ul a {
+    color: var(--ink-2);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding-block: 0.4rem;
+    border-bottom: 2px solid transparent;
+  }
+  nav ul a:hover {
+    color: var(--ink);
+  }
+  nav ul a[aria-current="page"] {
+    color: var(--ink);
+    border-bottom-color: var(--saffron);
+  }
+  .connect {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.45rem 0.85rem;
+    border-radius: 999px;
+    background: var(--indigo);
+    color: var(--paper);
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-decoration: none;
+  }
+  .connect:hover {
+    background: var(--indigo-2);
+    color: var(--paper);
+  }
+  @media (max-width: 640px) {
+    .bar {
+      flex-wrap: wrap;
+      padding-block: 0.6rem;
+      row-gap: 0.4rem;
+    }
+    .brand-sub {
+      display: none;
+    }
+    nav {
+      width: 100%;
+      justify-content: space-between;
+    }
+    ul {
+      gap: 1rem;
+    }
+    .connect span {
+      display: none;
+    }
+  }
+</style>

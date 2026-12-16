@@ -1,0 +1,84 @@
+---
+import Base from "../layouts/Base.astro";
+import ShareBar from "./ShareBar.astro";
+import { url } from "../data/utils";
+interface Props { lang: "en" | "mr"; title: string; description: string; playHref: string; desktopHref?: string; altHref: string; altLabel: string }
+const { lang, title, description, playHref, desktopHref, altHref, altLabel } = Astro.props;
+const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
+---
+<Base title={title} description={description} lang={lang}>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow"><slot name="eyebrow" /></p>
+        <h1><slot name="heading" /></h1>
+        <p class="lead"><slot name="lead" /></p>
+        <div class="cta">
+          <a class="btn light" href={playHref} target="_blank" rel="noopener"><slot name="play" /></a>
+          {desktopHref && <a class="btn outline" href={desktopHref} target="_blank" rel="noopener"><slot name="desktop" /></a>}
+          <a class="alt" href={url(altHref)} lang={lang === "en" ? "mr" : "en"}>{altLabel}</a>
+        </div>
+      </div>
+      <div class="board" aria-hidden="true">
+        {Array.from({ length: 81 }, (_, i) => <span class={i === 80 ? "goal" : [6, 15, 23, 38, 47, 61, 70].includes(i) ? "hi" : [11, 29, 44, 56, 66, 77].includes(i) ? "lo" : ""} />)}
+      </div>
+    </div>
+  </section>
+  <section class="wrap-text prose body">
+    <slot />
+    <div class="share"><ShareBar title={title} pageUrl={pageUrl} label={lang === "mr" ? "शेअर करा" : "Share the game"} /></div>
+  </section>
+</Base>
+
+<style>
+  .hero {
+    background: var(--indigo);
+    color: #eef0fb;
+    padding-block: clamp(3rem, 7vw, 5rem);
+  }
+  @media (prefers-color-scheme: dark) {
+    .hero { background: #1c2352; }
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 3rem;
+    align-items: center;
+  }
+  .eyebrow { color: #f6b27c; }
+  h1 {
+    color: #fff;
+    font-size: clamp(2.2rem, 5.5vw, 3.6rem);
+    letter-spacing: -0.02em;
+    margin: 0.6rem 0 1.25rem;
+  }
+  h1:lang(mr) { font-family: var(--font-mr); font-weight: 700; letter-spacing: 0; line-height: 1.3; }
+  .lead { color: #d6daf3; }
+  .cta { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin-top: 2rem; }
+  .btn.light { background: #fff; border-color: #fff; color: #1a2360; }
+  .btn.light:hover { background: #f6b27c; border-color: #f6b27c; color: #1a2360; }
+  .btn.outline { background: transparent; border-color: #ffffff80; color: #fff; }
+  .btn.outline:hover { background: #ffffff1a; color: #fff; }
+  .alt { color: #fff; font-weight: 600; margin-left: 0.25rem; }
+  .alt:hover { color: #f6b27c; }
+  .board {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    gap: 4px;
+    aspect-ratio: 1;
+    width: 100%;
+    max-width: 22rem;
+    justify-self: end;
+    transform: rotate(-4deg);
+  }
+  .board span { border-radius: 4px; background: #ffffff14; }
+  .board .hi { background: #f6b27c; }
+  .board .lo { background: #ffffff40; }
+  .board .goal { background: #fff; }
+  .body { padding-block: clamp(2.5rem, 6vw, 4rem); }
+  .share { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+  @media (max-width: 860px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .board { display: none; }
+  }
+</style>

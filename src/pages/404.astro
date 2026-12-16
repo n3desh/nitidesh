@@ -1,0 +1,16 @@
+---
+import Base from "../layouts/Base.astro";
+import { url } from "../data/utils";
+---
+<Base title="Page not found">
+  <section class="wrap-text nf">
+    <p class="eyebrow">404</p>
+    <h1>This page took a snake, not a ladder.</h1>
+    <p class="lead">The page you are looking for has moved or never existed. Let us get you back on the board.</p>
+    <p><a class="btn" href={url("")}>Go home</a> <a class="btn ghost" href={url("writing/")}>Browse writing</a></p>
+  </section>
+</Base>
+<style>
+  .nf { padding-block: 6rem; display: grid; gap: 1.25rem; }
+  h1 { font-size: clamp(2rem, 5vw, 3rem); }
+</style>

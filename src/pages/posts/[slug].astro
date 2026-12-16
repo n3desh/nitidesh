@@ -1,0 +1,227 @@
+---
+import { render } from "astro:content";
+import { Image, getImage } from "astro:assets";
+import Base from "../../layouts/Base.astro";
+import ShareBar from "../../components/ShareBar.astro";
+import AuthorCard from "../../components/AuthorCard.astro";
+import Icon from "../../components/Icon.astro";
+import { SERIES } from "../../data/site";
+import { formatDate, getPosts, postUrl, readingMinutes, url, type Post } from "../../data/utils";
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => {
+    const inSeries = posts.filter((p) => p.data.series === post.data.series);
+    const i = inSeries.findIndex((p) => p.id === post.id);
+    return {
+      params: { slug: post.id },
+      props: { post, newer: inSeries[i - 1], older: inSeries[i + 1] },
+    };
+  });
+}
+
+interface Props { post: Post; newer?: Post; older?: Post }
+const { post, newer, older } = Astro.props;
+const { Content } = await render(post);
+const d = post.data;
+const series = SERIES[d.series];
+const pageUrl = new URL(postUrl(post), Astro.site).toString();
+const minutes = readingMinutes(post.body);
+const og = d.cover ? await getImage({ src: d.cover, width: 1200, height: 630, fit: "cover", format: "jpg" }) : undefined;
+---
+<Base title={d.title} description={d.summary} lang={d.lang} type="article" image={og?.src} publishedTime={d.date}>
+  <article class="post">
+    <header class="wrap-text head">
+      <a class="chip" href={url(`writing/${series.id}/`)} lang={series.lang}>{series.name}</a>
+      <h1>{d.title}</h1>
+      <p class="summary">{d.summary}</p>
+      <p class="meta" lang="en">
+        <span>{d.author ?? "Nitin Deshmukh"}</span>
+        <span aria-hidden="true">·</span>
+        <time datetime={d.date.toISOString()}>{formatDate(d.date)}</time>
+        <span aria-hidden="true">·</span>
+        <span>{minutes} min read</span>
+      </p>
+      <ShareBar title={d.title} pageUrl={pageUrl} />
+    </header>
+
+    {d.cover && (
+      <figure class="cover">
+        <Image src={d.cover} alt={d.coverAlt ?? ""} widths={[640, 960, 1280]} sizes="(max-width: 960px) 100vw, 960px" loading="eager" />
+      </figure>
+    )}
+
+    <div class="wrap-text prose">
+      <Content />
+    </div>
+
+    <footer class="wrap-text foot">
+      {d.tags.length > 0 && (
+        <ul class="tags" lang="en">{d.tags.map((t) => <li>#{t}</li>)}</ul>
+      )}
+      <div class="share-end">
+        <p>Found this useful? Pass it on to someone who would enjoy it.</p>
+        <ShareBar title={d.title} pageUrl={pageUrl} label="Share" />
+      </div>
+      <AuthorCard />
+
+      {(newer || older) && (
+        <nav class="pager" aria-label={`More from ${series.short}`}>
+          {older ? (
+            <a href={postUrl(older)} lang={older.data.lang}><span lang="en">Previous in {series.short}</span><strong>{older.data.title}</strong></a>
+          ) : <span />}
+          {newer && (
+            <a href={postUrl(newer)} class="next" lang={newer.data.lang}><span lang="en">Next in {series.short}</span><strong>{newer.data.title}</strong></a>
+          )}
+        </nav>
+      )}
+      <p class="back"><a href={url("writing/")}><Icon name="arrow" size={15} /> All writing</a></p>
+    </footer>
+  </article>
+</Base>
+
+<style>
+  .post {
+    padding-top: clamp(2.5rem, 6vw, 4.5rem);
+  }
+  .head {
+    display: grid;
+    gap: 1rem;
+    justify-items: start;
+  }
+  h1 {
+    font-size: clamp(2rem, 5.2vw, 3.2rem);
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+  }
+  h1:lang(mr) {
+    font-family: var(--font-mr);
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: 0;
+  }
+  .summary {
+    font-size: 1.2rem;
+    color: var(--ink-2);
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    color: var(--muted);
+    font-size: 0.92rem;
+    font-family: var(--font-body);
+  }
+  .meta span:first-child {
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .cover {
+    width: min(100% - 2.5rem, 60rem);
+    margin: 2.5rem auto 3rem;
+  }
+  .cover :global(img) {
+    width: 100%;
+    max-height: 32rem;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+  }
+  .prose {
+    margin-top: 2.5rem;
+  }
+  .cover + .prose {
+    margin-top: 0;
+  }
+  .foot {
+    margin-top: 3.5rem;
+    display: grid;
+    gap: 2rem;
+  }
+  .tags {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .tags li {
+    font-size: 0.85rem;
+    color: var(--muted);
+    background: var(--paper-2);
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+  }
+  .share-end {
+    display: grid;
+    gap: 0.75rem;
+    padding: 1.5rem 0;
+    border-block: 1px solid var(--line);
+    font-family: var(--font-body);
+  }
+  .share-end p {
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    color: var(--ink);
+  }
+  .pager {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+  .pager a {
+    display: grid;
+    gap: 0.3rem;
+    padding: 1.1rem 1.25rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    text-decoration: none;
+    background: var(--card);
+  }
+  .pager a:hover {
+    border-color: var(--indigo);
+  }
+  .pager span {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    font-family: var(--font-body);
+  }
+  .pager strong {
+    color: var(--ink);
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: 1.3;
+  }
+  .pager a:lang(mr) strong {
+    font-family: var(--font-mr);
+  }
+  .pager .next {
+    text-align: right;
+    grid-column: 2;
+  }
+  .back {
+    font-family: var(--font-body);
+  }
+  .back a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .back :global(svg) {
+    transform: rotate(180deg);
+  }
+  @media (max-width: 560px) {
+    .pager {
+      grid-template-columns: 1fr;
+    }
+    .pager .next {
+      grid-column: auto;
+      text-align: left;
+    }
+  }
+</style>

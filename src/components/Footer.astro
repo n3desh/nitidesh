@@ -1,0 +1,122 @@
+---
+import Icon from "./Icon.astro";
+import Logo from "./Logo.astro";
+import { NAV, SERIES, SITE } from "../data/site";
+import { url } from "../data/utils";
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="wrap grid">
+    <div class="about">
+      <a href={url("")} class="brand"><Logo size={28} /><strong>{SITE.name}</strong></a>
+      <p class="muted">A space of curious perspective for learning and growth.</p>
+      <div class="social">
+        <a href={SITE.links.linkedin} rel="me noopener" target="_blank" aria-label="LinkedIn"><Icon name="linkedin" /></a>
+        <a href={SITE.links.youtube} rel="me noopener" target="_blank" aria-label="YouTube"><Icon name="youtube" /></a>
+        <a href={url("rss.xml")} aria-label="RSS feed"><Icon name="rss" /></a>
+      </div>
+    </div>
+    <div>
+      <h2>Explore</h2>
+      <ul>
+        <li><a href={url("")}>Home</a></li>
+        {NAV.map((n) => <li><a href={url(n.href)}>{n.label}</a></li>)}
+      </ul>
+    </div>
+    <div>
+      <h2>Series</h2>
+      <ul>
+        {Object.values(SERIES).map((s) => <li><a href={url(`writing/${s.id}/`)} lang={s.lang}>{s.short}</a></li>)}
+      </ul>
+    </div>
+  </div>
+  <div class="wrap legal muted">
+    <span>© {year} {SITE.author}</span>
+    <span>{SITE.tagline}</span>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    border-top: 1px solid var(--line);
+    background: var(--paper-2);
+    padding-block: 3rem 1.5rem;
+    margin-top: 2rem;
+    font-size: 0.95rem;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 2rem;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    color: var(--ink);
+    text-decoration: none;
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+  }
+  h2 {
+    font-family: var(--font-body);
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    margin-bottom: 0.75rem;
+  }
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.4rem;
+  }
+  ul a {
+    color: var(--ink-2);
+    text-decoration: none;
+  }
+  ul a:hover {
+    color: var(--saffron);
+  }
+  .social {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1rem;
+  }
+  .social a {
+    display: grid;
+    place-items: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    color: var(--ink-2);
+    background: var(--card);
+  }
+  .social a:hover {
+    color: var(--paper);
+    background: var(--indigo);
+    border-color: var(--indigo);
+  }
+  .legal {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 2.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.85rem;
+  }
+  @media (max-width: 640px) {
+    .grid {
+      grid-template-columns: 1fr 1fr;
+    }
+    .about {
+      grid-column: 1 / -1;
+    }
+  }
+</style>

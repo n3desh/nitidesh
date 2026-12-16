@@ -1,0 +1,81 @@
+---
+import "@fontsource-variable/fraunces";
+import "@fontsource-variable/inter";
+import "@fontsource-variable/noto-serif-devanagari";
+import "../styles/global.css";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import { SITE } from "../data/site";
+import { url } from "../data/utils";
+
+interface Props {
+  title?: string;
+  description?: string;
+  image?: string;
+  lang?: "en" | "mr";
+  type?: "website" | "article";
+  publishedTime?: Date;
+}
+const { title, description = SITE.description, image, lang = "en", type = "website", publishedTime } = Astro.props;
+const fullTitle = title ? `${title} | ${SITE.author}` : `${SITE.author} | ${SITE.tagline}`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const ogImage = new URL(image ?? url("og-default.png"), Astro.site);
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href={url("favicon.svg")} type="image/svg+xml" />
+    <link rel="alternate" type="application/rss+xml" title={`${SITE.name} RSS`} href={url("rss.xml")} />
+    <link rel="sitemap" href={url("sitemap-index.xml")} />
+    <meta name="theme-color" content="#24317a" />
+
+    <meta property="og:type" content={type} />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:title" content={title ?? SITE.author} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    {publishedTime && <meta property="article:published_time" content={publishedTime.toISOString()} />}
+    <meta property="article:author" content={SITE.links.linkedin} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title ?? SITE.author} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "Person",
+      name: SITE.author,
+      url: new URL(url(""), Astro.site).toString(),
+      sameAs: [SITE.links.linkedin, SITE.links.youtube],
+    })} />
+  </head>
+  <body>
+    <a class="sr-only skip" href="#main">Skip to content</a>
+    <Header />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>
+
+<style>
+  .skip:focus {
+    position: fixed;
+    top: 0.75rem;
+    left: 0.75rem;
+    width: auto;
+    height: auto;
+    clip: auto;
+    padding: 0.5rem 0.9rem;
+    background: var(--ink);
+    color: var(--paper);
+    border-radius: 8px;
+    z-index: 100;
+  }
+</style>

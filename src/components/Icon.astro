@@ -1,0 +1,18 @@
+---
+// Small inline icon set (stroke icons, 24px grid).
+interface Props { name: "linkedin" | "youtube" | "whatsapp" | "x" | "link" | "share" | "rss" | "arrow" | "mail" | "check"; size?: number }
+const { name, size = 18 } = Astro.props;
+const paths: Record<Props["name"], string> = {
+  linkedin: '<path d="M4 9h3.5v11H4zM5.75 3.5a2 2 0 110 4 2 2 0 010-4zM10 9h3.3v1.6h.05c.46-.87 1.6-1.8 3.3-1.8 3.5 0 4.15 2.3 4.15 5.3V20h-3.5v-5.2c0-1.25 0-2.85-1.75-2.85s-2 1.36-2 2.76V20H10z" fill="currentColor" stroke="none"/>',
+  youtube: '<path d="M21.6 7.2a2.5 2.5 0 00-1.75-1.77C18.3 5 12 5 12 5s-6.3 0-7.85.43A2.5 2.5 0 002.4 7.2 26 26 0 002 12a26 26 0 00.4 4.8 2.5 2.5 0 001.75 1.77C5.7 19 12 19 12 19s6.3 0 7.85-.43a2.5 2.5 0 001.75-1.77A26 26 0 0022 12a26 26 0 00-.4-4.8zM10 15V9l5.2 3z" fill="currentColor" stroke="none"/>',
+  whatsapp: '<path d="M12 3a9 9 0 00-7.75 13.56L3 21l4.56-1.2A9 9 0 1012 3zm0 16.4a7.4 7.4 0 01-3.77-1.03l-.27-.16-2.7.71.72-2.64-.18-.28A7.4 7.4 0 1112 19.4zm4.06-5.54c-.22-.11-1.31-.65-1.52-.72-.2-.08-.35-.11-.5.11-.15.22-.57.72-.7.87-.13.15-.26.17-.48.06a6.07 6.07 0 01-3.03-2.65c-.23-.4.23-.37.65-1.22.07-.15.04-.28-.02-.39-.06-.11-.5-1.2-.68-1.65-.18-.43-.36-.37-.5-.38h-.43a.82.82 0 00-.6.28 2.5 2.5 0 00-.78 1.86 4.35 4.35 0 00.91 2.3 9.95 9.95 0 003.8 3.36c1.42.61 1.97.66 2.68.56.43-.06 1.31-.54 1.5-1.06.18-.52.18-.96.13-1.06-.06-.1-.2-.15-.43-.26z" fill="currentColor" stroke="none"/>',
+  x: '<path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.78zm-1.08 16.2h1.7L7.4 4.73H5.58z" fill="currentColor" stroke="none"/>',
+  link: '<path d="M10 14a4.5 4.5 0 006.4 0l3-3a4.5 4.5 0 00-6.4-6.4l-1 1M14 10a4.5 4.5 0 00-6.4 0l-3 3a4.5 4.5 0 006.4 6.4l1-1"/>',
+  share: '<path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 002 2h10a2 2 0 002-2v-6"/>',
+  rss: '<path d="M5 5a14 14 0 0114 14M5 11a8 8 0 018 8"/><circle cx="6" cy="18" r="1.5" fill="currentColor"/>',
+  arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+  mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
+  check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+};
+---
+<svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={paths[name]} />

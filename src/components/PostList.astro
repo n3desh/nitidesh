@@ -1,0 +1,72 @@
+---
+import { SERIES } from "../data/site";
+import { formatDate, postUrl, url, type Post } from "../data/utils";
+interface Props { posts: Post[]; showSeries?: boolean }
+const { posts, showSeries = true } = Astro.props;
+---
+<ol class="posts">
+  {posts.map((p) => {
+    const s = SERIES[p.data.series];
+    return (
+      <li lang={p.data.lang}>
+        <article>
+          <div class="meta">
+            {showSeries && <a class="chip" href={url(`writing/${s.id}/`)} lang={s.lang}>{s.short}</a>}
+            <time datetime={p.data.date.toISOString()} lang="en">{formatDate(p.data.date)}</time>
+          </div>
+          <h3><a href={postUrl(p)}>{p.data.title}</a></h3>
+          <p>{p.data.summary}</p>
+        </article>
+      </li>
+    );
+  })}
+</ol>
+
+<style>
+  .posts {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid var(--line);
+  }
+  li {
+    border-bottom: 1px solid var(--line);
+  }
+  article {
+    padding-block: 1.5rem;
+    display: grid;
+    gap: 0.45rem;
+  }
+  .meta {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+    font-size: 0.85rem;
+    color: var(--muted);
+    font-family: var(--font-body);
+  }
+  h3 {
+    font-size: clamp(1.2rem, 2.4vw, 1.45rem);
+  }
+  li:lang(mr) h3 {
+    font-family: var(--font-mr);
+    font-weight: 700;
+  }
+  h3 a {
+    color: var(--ink);
+    text-decoration: none;
+    background-image: linear-gradient(var(--saffron), var(--saffron));
+    background-size: 0 2px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size 0.25s ease;
+  }
+  h3 a:hover {
+    background-size: 100% 2px;
+    color: var(--ink);
+  }
+  p {
+    color: var(--ink-2);
+    max-width: 44rem;
+  }
+</style>

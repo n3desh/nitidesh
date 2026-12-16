@@ -1,0 +1,9 @@
+---
+import WritingPage from "../../components/WritingPage.astro";
+import { SERIES_IDS, type SeriesId } from "../../data/site";
+export function getStaticPaths() {
+  return SERIES_IDS.map((series) => ({ params: { series } }));
+}
+const series = Astro.params.series as SeriesId;
+---
+<WritingPage series={series} />

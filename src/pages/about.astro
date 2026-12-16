@@ -1,0 +1,246 @@
+---
+import Base from "../layouts/Base.astro";
+import Icon from "../components/Icon.astro";
+import { SITE } from "../data/site";
+import { url } from "../data/utils";
+
+const journey = [
+  {
+    when: "Today",
+    title: "Building products",
+    body: "I started as a software engineer, learning the nuts and bolts of how technology works at big banks. Then I realised I wanted to shape what we built, not just how. That is where product management came in.",
+  },
+  {
+    when: "2022",
+    title: "MBA at UCD Smurfit, Ireland",
+    body: "During Covid I decided to pursue my long-cherished dream of a world-class MBA. UCD Smurfit, one of the FT Top 100 business schools, expanded my horizon into all realms of business. The Ni3 series began here.",
+  },
+  {
+    when: "2017",
+    title: "Co-founded SarvMaan.com",
+    body: "After more than ten years in corporate jobs, I co-founded SarvMaan to make home improvement easy, bootstrapping with three partners and raising money from five individual investors. It was recognised under the Startup India programme, operated in four cities in Maharashtra and served 600+ customers by 2020. Covid was a huge setback, but being asset-light it survived.",
+    link: { href: SITE.links.sarvmaan, label: "sarvmaan.com" },
+  },
+  {
+    when: "2017",
+    title: "Harit Kranti Jaygaon",
+    body: "After five good years working in Singapore, I returned to my native village to find it in drought. We formed Harit Kranti, the green revolution, to capture rainwater and raise groundwater. Families sponsored and adopted trees in the name of departed members, which gave the trees a 90% survival rate. Through the Paani Foundation Water Cup we dug deep trenches and small dams, and groundwater lasted two months longer the following year.",
+  },
+  {
+    when: "2004",
+    title: "Computer Science Student Association",
+    body: "Founding member and first Vice President of the computer science students' association at KBP College of Engineering, Satara. We organised hackathons, quizzes and cultural events, raised sponsorship, and opened the computer labs on weekends for students who did not have their own computers.",
+  },
+  {
+    when: "College",
+    title: "Tinkering with assembled computers",
+    body: "I offered hardware service to fellow students, working alongside a professional technician to build custom PCs and do repairs. The focus was technical mastery and bridging the digital gap, not profit.",
+  },
+  {
+    when: "1995",
+    title: "Lalkar Mitra Mandal",
+    body: "With friends, I founded a group of schoolboys for sports and culture: Ganesh festival plays with social messages, Diwali fort miniatures that taught teamwork and creativity, and cricket, Atya-Patya and Viti-Dandu tournaments. The group survives to this day in a new shape and form.",
+  },
+  {
+    when: "Age 10",
+    title: "The ice-cola seller",
+    body: "My first brush with business came when my father brought home one of the very first refrigerators in our village. Ice cream reached us only when a pull-cart seller visited once or twice a week, so I started selling ice-cola. I made good money for a ten-year-old, and it served me well as pocket money.",
+  },
+];
+---
+<Base title="About" description="Nitin Deshmukh: product leader, startup co-founder, MBA from UCD Smurfit, and a builder at heart who plants trees and explores ancient myths.">
+  <section class="hero">
+    <div class="wrap-text">
+      <p class="eyebrow">About</p>
+      <h1>Nitin Deshmukh</h1>
+      <p class="lead">
+        A kid with eyes glued to the TV, watching a machine beat the world's best chess player.
+        That is what sparked my love for technology.
+      </p>
+    </div>
+  </section>
+
+  <section class="wrap-text prose story">
+    <p>
+      Watching IBM's Deep Blue beat world champion Garry Kasparov made me want to understand how computers work
+      and what problems they can solve. Fast forward, and I have been building things ever since.
+    </p>
+    <p>
+      I started as a software engineer at big banks, moved into product management to shape what we build,
+      and co-founded <a href={SITE.links.sarvmaan} rel="noopener" target="_blank">SarvMaan.com</a> to make home improvement more accessible,
+      spending five years growing it. During Covid I decided to pursue an MBA, which brought me to Ireland
+      and UCD Smurfit. It was an amazing learning experience.
+    </p>
+    <p>
+      I am always looking for new challenges, whether it is building a new product, planting trees for the
+      environment or exploring ancient myths. I love hiking too.
+    </p>
+    <p>
+      I believe in connecting with people and sharing what I have learned. If you are up for an interesting chat,
+      I am all ears: just <a href={SITE.links.linkedin} rel="me noopener" target="_blank">connect on LinkedIn</a>.
+    </p>
+  </section>
+
+  <section class="wrap pillars" aria-label="What drives me">
+    <div class="pillar">
+      <h2>Passion</h2>
+      <ul><li>Product</li><li>Water conservation and tree plantation</li><li>Financial education for all</li></ul>
+    </div>
+    <div class="pillar">
+      <h2>Values</h2>
+      <ul><li>Learning and growth</li><li>Creativity</li><li>Perseverance</li></ul>
+    </div>
+    <div class="pillar">
+      <h2>Highlights</h2>
+      <ul><li>MBA from an FT Top 100 business school</li><li>Founded SarvMaan.com</li><li>President of social group Harit Kranti</li></ul>
+    </div>
+  </section>
+
+  <section class="wrap-text journey">
+    <p class="eyebrow">The hustle</p>
+    <h2>A journey in reverse</h2>
+    <p class="muted intro">Since childhood I have been driven by a sense of community, and by Gandhi's words: be the change you want to see.</p>
+    <ol>
+      {journey.map((j) => (
+        <li>
+          <span class="when">{j.when}</span>
+          <h3>{j.title}</h3>
+          <p>{j.body}</p>
+          {j.link && <a href={j.link.href} target="_blank" rel="noopener">{j.link.label} <Icon name="arrow" size={14} /></a>}
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="wrap-text cta">
+    <h2>Let us grow together.</h2>
+    <div>
+      <a class="btn" href={SITE.links.linkedin} target="_blank" rel="me noopener"><Icon name="linkedin" size={16} /> Connect on LinkedIn</a>
+      <a class="btn ghost" href={url("writing/")}>Read my writing <Icon name="arrow" size={16} /></a>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .hero {
+    padding-block: clamp(3rem, 7vw, 5rem) 2rem;
+  }
+  h1 {
+    font-size: clamp(2.6rem, 6.5vw, 4.2rem);
+    letter-spacing: -0.025em;
+    margin: 0.75rem 0 1.25rem;
+  }
+  .hero .lead {
+    font-family: var(--font-display);
+    font-size: clamp(1.3rem, 2.6vw, 1.6rem);
+    line-height: 1.45;
+    color: var(--ink);
+  }
+  .story {
+    margin-bottom: 3.5rem;
+  }
+  .pillars {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    max-width: 56rem;
+  }
+  .pillar {
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    background: var(--card);
+    border: 1px solid var(--line);
+  }
+  .pillar h2 {
+    font-size: 1.15rem;
+    color: var(--indigo);
+    margin-bottom: 0.75rem;
+  }
+  .pillar ul {
+    margin: 0;
+    padding-left: 1.1rem;
+    color: var(--ink-2);
+    font-size: 0.97rem;
+    display: grid;
+    gap: 0.35rem;
+  }
+  .pillar li::marker {
+    color: var(--saffron);
+  }
+  .journey {
+    padding-block: clamp(3.5rem, 8vw, 5.5rem) 2rem;
+  }
+  .journey h2 {
+    font-size: clamp(1.8rem, 4vw, 2.4rem);
+    margin-top: 0.5rem;
+  }
+  .intro {
+    margin-top: 0.75rem;
+  }
+  .journey ol {
+    list-style: none;
+    margin: 2.5rem 0 0;
+    padding: 0;
+    border-left: 2px solid var(--line);
+  }
+  .journey li {
+    position: relative;
+    padding: 0 0 2.25rem 1.75rem;
+  }
+  .journey li::before {
+    content: "";
+    position: absolute;
+    left: -7px;
+    top: 0.35rem;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--paper);
+    border: 2px solid var(--saffron);
+  }
+  .journey li:first-child::before {
+    background: var(--saffron);
+  }
+  .when {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--saffron);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+  .journey h3 {
+    font-size: 1.3rem;
+    margin: 0.2rem 0 0.5rem;
+  }
+  .journey p {
+    color: var(--ink-2);
+  }
+  .journey li a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    margin-top: 0.5rem;
+    font-weight: 600;
+    font-size: 0.92rem;
+    text-decoration: none;
+  }
+  .cta {
+    text-align: center;
+    padding-block: 2rem 4rem;
+  }
+  .cta h2 {
+    font-size: clamp(1.7rem, 4vw, 2.3rem);
+    margin-bottom: 1.25rem;
+  }
+  .cta div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+  }
+  @media (max-width: 720px) {
+    .pillars {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

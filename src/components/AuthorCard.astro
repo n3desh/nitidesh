@@ -1,0 +1,55 @@
+---
+import Logo from "./Logo.astro";
+import Icon from "./Icon.astro";
+import { SITE } from "../data/site";
+import { url } from "../data/utils";
+---
+<aside class="author" lang="en">
+  <Logo size={52} />
+  <div>
+    <p class="name">Written by <a href={url("about/")}>Nitin Deshmukh</a></p>
+    <p class="bio">Product leader, former startup founder and lifelong learner. Twenty years across banking, technology, a startup and an MBA, shared so that you need not learn every lesson the hard way.</p>
+    <div class="links">
+      <a class="btn" href={SITE.links.linkedin} rel="me noopener" target="_blank"><Icon name="linkedin" size={16} /> Follow on LinkedIn</a>
+      <a class="btn ghost" href={url("writing/")}>More writing <Icon name="arrow" size={16} /></a>
+    </div>
+  </div>
+</aside>
+
+<style>
+  .author {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1.25rem;
+    padding: 1.75rem;
+    border-radius: var(--radius);
+    background: var(--card);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+    font-family: var(--font-body);
+  }
+  .name {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 600;
+  }
+  .name a {
+    color: var(--ink);
+  }
+  .bio {
+    color: var(--ink-2);
+    margin-top: 0.35rem;
+    font-size: 0.98rem;
+  }
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1rem;
+  }
+  @media (max-width: 520px) {
+    .author {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
