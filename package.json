@@ -7,7 +7,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "check": "astro check"
+    "check": "astro check",
+    "linkedin": "node scripts/linkedin-sync.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.20",
@@ -19,6 +20,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "cheerio": "^1.2.0",
     "typescript": "^6.0.3"
   }
 }

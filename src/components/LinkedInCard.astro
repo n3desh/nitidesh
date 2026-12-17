@@ -1,0 +1,182 @@
+---
+import Icon from "./Icon.astro";
+import { isReshare, postDate, postHtml, type LinkedInPost } from "../data/linkedin";
+import { url } from "../data/utils";
+interface Props { post: LinkedInPost; clamp?: boolean }
+const { post: p, clamp = true } = Astro.props;
+const year = p.date?.slice(0, 4) ?? "";
+const reshare = isReshare(p);
+---
+<article class="li-card" data-year={year} data-kind={p.kind}>
+  <header>
+    <span class="in"><Icon name="linkedin" size={16} /></span>
+    <div class="who">
+      <strong>{reshare ? p.author : "Nitin Deshmukh"}</strong>
+      <span>
+        {reshare ? "Shared by Nitin · " : p.kind === "comment" ? "With commentary · " : ""}
+        <time datetime={p.date ?? undefined}>{postDate(p)}</time>
+      </span>
+    </div>
+  </header>
+
+  {p.text && (
+    <div class:list={["text", { clamp }]} data-text>
+      <Fragment set:html={postHtml(p.text)} />
+    </div>
+  )}
+  {p.text && clamp && <button type="button" class="more" data-more hidden>Read more</button>}
+
+  {p.image && (
+    <a href={p.url} target="_blank" rel="noopener" class="media">
+      <img src={url(p.image)} alt="" loading="lazy" decoding="async" />
+    </a>
+  )}
+
+  {p.articleTitle && (
+    <a class="article" href={p.articleUrl ?? p.url} target="_blank" rel="noopener">
+      <span class="label">Article</span>
+      <span class="title">{p.articleTitle}</span>
+    </a>
+  )}
+
+  <footer>
+    <a href={p.url} target="_blank" rel="noopener">View on LinkedIn <Icon name="arrow" size={14} /></a>
+  </footer>
+</article>
+
+<script>
+  document.querySelectorAll<HTMLElement>(".li-card").forEach((card) => {
+    const text = card.querySelector<HTMLElement>("[data-text].clamp");
+    const btn = card.querySelector<HTMLButtonElement>("[data-more]");
+    if (!text || !btn) return;
+    if (text.scrollHeight > text.clientHeight + 4) btn.hidden = false;
+    btn.addEventListener("click", () => {
+      const open = text.classList.toggle("open");
+      btn.textContent = open ? "Show less" : "Read more";
+    });
+  });
+</script>
+
+<style>
+  .li-card {
+    break-inside: avoid;
+    display: grid;
+    gap: 0.85rem;
+    padding: 1.25rem;
+    margin-bottom: 1rem;
+    border-radius: var(--radius);
+    background: var(--card);
+    border: 1px solid var(--line);
+    font-size: 0.97rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .li-card:hover {
+    border-color: color-mix(in srgb, #0a66c2 45%, var(--line));
+    box-shadow: var(--shadow);
+  }
+  header {
+    display: flex;
+    gap: 0.7rem;
+    align-items: center;
+  }
+  .in {
+    display: grid;
+    place-items: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 10px;
+    background: #0a66c2;
+    color: #fff;
+    flex: none;
+  }
+  .who {
+    display: grid;
+    line-height: 1.25;
+  }
+  .who strong {
+    font-size: 0.95rem;
+  }
+  .who span {
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  .text {
+    color: var(--ink-2);
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+  .text :global(p + p) {
+    margin-top: 0.7em;
+  }
+  .text :global(a) {
+    color: #0a66c2;
+    text-decoration: none;
+  }
+  @media (prefers-color-scheme: dark) {
+    .text :global(a) {
+      color: #70b5f9;
+    }
+  }
+  .text.clamp {
+    max-height: 11.5em;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(#000 70%, transparent);
+    mask-image: linear-gradient(#000 70%, transparent);
+  }
+  .text.clamp.open {
+    max-height: none;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .more {
+    justify-self: start;
+    background: none;
+    border: 0;
+    padding: 0;
+    font: inherit;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--indigo);
+    cursor: pointer;
+    margin-top: -0.35rem;
+  }
+  [hidden] {
+    display: none;
+  }
+  .media img {
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    max-height: 26rem;
+    object-fit: cover;
+  }
+  .article {
+    display: grid;
+    gap: 0.15rem;
+    padding: 0.8rem 1rem;
+    border-radius: 10px;
+    background: var(--paper-2);
+    text-decoration: none;
+    color: var(--ink);
+  }
+  .article .label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--saffron);
+  }
+  .article .title {
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: 1.3;
+  }
+  footer a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+</style>

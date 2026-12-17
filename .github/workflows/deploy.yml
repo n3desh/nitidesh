@@ -24,6 +24,9 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
+      - name: Fetch newly listed LinkedIn posts
+        run: npm run linkedin
+        continue-on-error: true
       - run: npm run build
         env:
           # For a custom domain, set repository variables SITE_URL=https://nitidesh.com and BASE_PATH=/

@@ -59,12 +59,14 @@ The site is served at `https://n3desh.github.io/nitidesh/` by default. To move i
 3. At your DNS provider, point the domain to GitHub Pages as described in [GitHub's guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site), replacing the current Google Sites records.
 4. Re-run the deploy workflow.
 
-## LinkedIn posts on the home page
+## LinkedIn posts
 
-LinkedIn does not let other sites embed a profile's activity page, so the home page's "From LinkedIn" section uses a third-party feed widget that refreshes automatically.
+The LinkedIn page (`/linkedin/`) and the home page's "From LinkedIn" section show the posts listed in `src/data/linkedin-posts.txt`.
 
-1. Sign up with a LinkedIn feed widget service that supports **personal profile** posts (for example SociableKIT's "LinkedIn profile posts" widget, or Elfsight's "LinkedIn Feed"), and connect `linkedin.com/in/deshmukh-nitin`.
-2. Copy the embed code it gives you (usually a `<div>` plus a `<script>`).
-3. Paste it into `src/data/linkedin-embed.html` below the comment, then commit and push.
+To add a post: on LinkedIn, open the post's menu, choose "Copy link to post", paste the link as a new line in `src/data/linkedin-posts.txt`, then commit and push (editing the file on github.com works too). The deploy fetches the post's text, date and image from LinkedIn's public embed page and the site updates in about a minute.
 
-Until something is pasted there, the section shows a "Follow on LinkedIn" card.
+- Add ` | comment` after a link when the post mainly comments on someone else's post or an article.
+- Remove a line to hide a post.
+- Run `npm run linkedin` locally to fetch new posts into `src/data/linkedin.json` and `public/linkedin/` (commit both to keep them permanently). `npm run linkedin -- --force` refetches everything.
+
+LinkedIn does not serve embed pages for some very old posts (2016 to 2017), so those stay in the list but are not shown.

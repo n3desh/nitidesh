@@ -1,0 +1,152 @@
+---
+import Base from "../layouts/Base.astro";
+import LinkedInCard from "../components/LinkedInCard.astro";
+import Icon from "../components/Icon.astro";
+import { getLinkedInPosts } from "../data/linkedin";
+import { SITE } from "../data/site";
+
+const posts = getLinkedInPosts();
+const years = [...new Set(posts.map((p) => p.date!.slice(0, 4)))];
+const countBy = (y: string) => posts.filter((p) => p.date!.startsWith(y)).length;
+---
+<Base title="LinkedIn posts" description={`${posts.length} LinkedIn posts by Nitin Deshmukh on product, AI, quality, learning and growth.`}>
+  <section class="wrap page">
+    <header class="head">
+      <p class="eyebrow">From LinkedIn</p>
+      <h1>Shorter thoughts, shared often</h1>
+      <p class="lead">Between blog posts, I share quick lessons on product, AI, quality and learning on LinkedIn. Here are {posts.length} of them, newest first.</p>
+      <a class="btn" href={SITE.links.linkedin} target="_blank" rel="me noopener"><Icon name="linkedin" size={16} /> Follow on LinkedIn</a>
+    </header>
+
+    <div class="filters" role="group" aria-label="Filter posts">
+      <div class="row" data-filter="year">
+        <button type="button" aria-pressed="true" data-value="all">All <span>{posts.length}</span></button>
+        {years.map((y) => <button type="button" aria-pressed="false" data-value={y}>{y} <span>{countBy(y)}</span></button>)}
+      </div>
+      <label class="toggle">
+        <input type="checkbox" data-originals />
+        Only original posts
+      </label>
+    </div>
+
+    <p class="empty" hidden>No posts match these filters.</p>
+    <div class="grid">
+      {posts.map((p) => <LinkedInCard post={p} />)}
+    </div>
+  </section>
+</Base>
+
+<script>
+  const cards = [...document.querySelectorAll<HTMLElement>(".grid .li-card")];
+  const yearBtns = [...document.querySelectorAll<HTMLButtonElement>('[data-filter="year"] button')];
+  const originals = document.querySelector<HTMLInputElement>("[data-originals]");
+  const empty = document.querySelector<HTMLElement>(".empty");
+  let year = "all";
+
+  function apply() {
+    let shown = 0;
+    for (const c of cards) {
+      const ok = (year === "all" || c.dataset.year === year) && (!originals?.checked || c.dataset.kind === "original");
+      c.hidden = !ok;
+      if (ok) shown++;
+    }
+    if (empty) empty.hidden = shown > 0;
+  }
+
+  yearBtns.forEach((b) =>
+    b.addEventListener("click", () => {
+      year = b.dataset.value ?? "all";
+      yearBtns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      apply();
+    }),
+  );
+  originals?.addEventListener("change", apply);
+</script>
+
+<style>
+  .page {
+    padding-block: clamp(2.5rem, 6vw, 4.5rem);
+  }
+  .head {
+    max-width: 44rem;
+    display: grid;
+    gap: 1rem;
+    justify-items: start;
+  }
+  h1 {
+    font-size: clamp(2.2rem, 5.5vw, 3.4rem);
+    letter-spacing: -0.02em;
+  }
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin: 2.25rem 0 1.5rem;
+  }
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+  .row button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.4rem 0.85rem;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--card);
+    color: var(--ink-2);
+    font: inherit;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+  }
+  .row button span {
+    font-size: 0.75rem;
+    color: var(--muted);
+  }
+  .row button:hover {
+    border-color: var(--indigo);
+  }
+  .row button[aria-pressed="true"] {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--paper);
+  }
+  .row button[aria-pressed="true"] span {
+    color: var(--paper);
+    opacity: 0.7;
+  }
+  .toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.92rem;
+    color: var(--ink-2);
+    cursor: pointer;
+  }
+  .toggle input {
+    accent-color: var(--indigo);
+    width: 1.05rem;
+    height: 1.05rem;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+    gap: 1rem;
+    align-items: start;
+  }
+  .grid :global(.li-card) {
+    margin-bottom: 0;
+  }
+  .grid :global(.li-card[hidden]) {
+    display: none;
+  }
+  .empty {
+    color: var(--muted);
+    padding: 2rem 0;
+  }
+</style>

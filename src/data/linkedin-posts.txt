@@ -1,0 +1,129 @@
+# LinkedIn posts shown on the site.
+# One post link per line, in any order. Use the link from "Copy link to post" on LinkedIn.
+# Add " | comment" after a link if the post mainly comments on someone else's post or an article.
+# Lines starting with # are ignored. After adding a link, commit and push: the site fetches the new post on its next build.
+
+# Original posts
+https://www.linkedin.com/feed/update/urn:li:activity:7533464365824655360/
+https://www.linkedin.com/feed/update/urn:li:activity:7532113077442531329/
+https://www.linkedin.com/feed/update/urn:li:activity:7529571526610673664/
+https://www.linkedin.com/feed/update/urn:li:activity:7524472042646319104/
+https://www.linkedin.com/feed/update/urn:li:activity:7524381583563288576/
+https://www.linkedin.com/feed/update/urn:li:activity:7524049646894260224/
+https://www.linkedin.com/feed/update/urn:li:activity:7523757706156072960/
+https://www.linkedin.com/feed/update/urn:li:activity:7523100099732996096/
+https://www.linkedin.com/feed/update/urn:li:activity:7520884074887155712/
+https://www.linkedin.com/feed/update/urn:li:activity:7516468160833953792/
+https://www.linkedin.com/feed/update/urn:li:activity:7516038480737640449/
+https://www.linkedin.com/feed/update/urn:li:activity:7516033411422146561/
+https://www.linkedin.com/feed/update/urn:li:activity:7513250983284695040/
+https://www.linkedin.com/feed/update/urn:li:activity:7510307879258845184/
+https://www.linkedin.com/feed/update/urn:li:activity:7501731957337133056/
+https://www.linkedin.com/feed/update/urn:li:activity:7496686749390176256/
+https://www.linkedin.com/feed/update/urn:li:activity:7495868340763017216/
+https://www.linkedin.com/feed/update/urn:li:activity:7493703735064416257/
+https://www.linkedin.com/feed/update/urn:li:activity:7488960097457586176/
+https://www.linkedin.com/feed/update/urn:li:activity:7488233470754992129/
+https://www.linkedin.com/feed/update/urn:li:activity:7478386355861983233/
+https://www.linkedin.com/feed/update/urn:li:activity:7476748329427652608/
+https://www.linkedin.com/feed/update/urn:li:activity:7473439604545576961/
+https://www.linkedin.com/feed/update/urn:li:activity:7470443767758503937/
+https://www.linkedin.com/feed/update/urn:li:activity:7467187260027977728/
+https://www.linkedin.com/feed/update/urn:li:activity:7463155372153823232/
+https://www.linkedin.com/feed/update/urn:li:activity:7461016147589500928/
+https://www.linkedin.com/feed/update/urn:li:activity:7456453879807954944/
+https://www.linkedin.com/feed/update/urn:li:activity:7450847747223506944/
+https://www.linkedin.com/feed/update/urn:li:activity:7449552680278044672/
+https://www.linkedin.com/feed/update/urn:li:activity:7445803548954505219/
+https://www.linkedin.com/feed/update/urn:li:activity:7442199066425548800/
+https://www.linkedin.com/feed/update/urn:li:activity:7437470419257040896/
+https://www.linkedin.com/feed/update/urn:li:activity:7434643308116647936/
+https://www.linkedin.com/feed/update/urn:li:activity:7425567099785261057/
+https://www.linkedin.com/feed/update/urn:li:activity:7418778561181831168/
+https://www.linkedin.com/feed/update/urn:li:activity:7417618175728631808/
+https://www.linkedin.com/feed/update/urn:li:activity:7402692076179451905/
+https://www.linkedin.com/feed/update/urn:li:activity:7399875514993377280/
+https://www.linkedin.com/feed/update/urn:li:activity:7385802067526721536/
+https://www.linkedin.com/feed/update/urn:li:activity:7383160313585573888/
+https://www.linkedin.com/feed/update/urn:li:activity:7382858367997878272/
+https://www.linkedin.com/feed/update/urn:li:activity:7375645502396334080/
+https://www.linkedin.com/feed/update/urn:li:activity:7340143932053368833/
+https://www.linkedin.com/feed/update/urn:li:activity:7331815940092801025/
+https://www.linkedin.com/feed/update/urn:li:activity:7301745366318694400/
+https://www.linkedin.com/feed/update/urn:li:activity:7295766494439694336/
+https://www.linkedin.com/feed/update/urn:li:activity:7294125178790309889/
+https://www.linkedin.com/feed/update/urn:li:activity:7289992444681551873/
+https://www.linkedin.com/feed/update/urn:li:activity:7279927180803883008/
+https://www.linkedin.com/feed/update/urn:li:activity:7279835240246784000/
+https://www.linkedin.com/feed/update/urn:li:activity:7278168941301051392/
+https://www.linkedin.com/feed/update/urn:li:ugcPost:7251350816802975746/
+https://www.linkedin.com/feed/update/urn:li:ugcPost:7205633845247782916/
+https://www.linkedin.com/feed/update/urn:li:share:7139928229263368192/
+https://www.linkedin.com/feed/update/urn:li:share:7132854167995314176/
+https://www.linkedin.com/feed/update/urn:li:share:7114181295710068736/
+https://www.linkedin.com/feed/update/urn:li:share:7096612327713579008/
+https://www.linkedin.com/feed/update/urn:li:share:7091874094551293953/
+https://www.linkedin.com/feed/update/urn:li:share:7083559497041879040/
+https://lnkd.in/p/g48tTVfs
+https://www.linkedin.com/feed/update/urn:li:share:7048367581212160000/
+https://www.linkedin.com/feed/update/urn:li:share:7037456784076251136/
+https://www.linkedin.com/feed/update/urn:li:share:7002327347676778496/
+https://www.linkedin.com/feed/update/urn:li:share:6998610592466907137/
+https://lnkd.in/p/gJW5m8my
+https://lnkd.in/p/gBdk-uKy
+https://www.linkedin.com/feed/update/urn:li:share:6981553568109457408/
+https://www.linkedin.com/feed/update/urn:li:share:6980144553349537793/
+https://www.linkedin.com/feed/update/urn:li:share:6979572119865057280/
+https://www.linkedin.com/feed/update/urn:li:share:6978822015969300480/
+https://www.linkedin.com/feed/update/urn:li:share:6974701118266179584/
+https://www.linkedin.com/feed/update/urn:li:share:6969712716395524096/
+https://www.linkedin.com/feed/update/urn:li:share:6966482963538546689/
+https://www.linkedin.com/feed/update/urn:li:share:6959496783202799616/
+https://www.linkedin.com/feed/update/urn:li:share:6952923734022205440/
+https://www.linkedin.com/feed/update/urn:li:share:6948521088343568384/
+https://www.linkedin.com/feed/update/urn:li:share:6937433481555628032/
+https://www.linkedin.com/feed/update/urn:li:share:6930653853113618433/
+https://www.linkedin.com/feed/update/urn:li:share:6928768818156613632/
+https://www.linkedin.com/feed/update/urn:li:share:6925943140860227584/
+https://www.linkedin.com/feed/update/urn:li:share:6924802622528880640/
+https://www.linkedin.com/feed/update/urn:li:share:6922308667228766209/
+https://www.linkedin.com/feed/update/urn:li:share:6919613031781990400/
+https://www.linkedin.com/feed/update/urn:li:share:6919041487485747200/
+https://www.linkedin.com/feed/update/urn:li:share:6881412669912485888/
+https://www.linkedin.com/feed/update/urn:li:share:6879929425115299840/
+https://www.linkedin.com/feed/update/urn:li:share:6793239253913485312/
+https://www.linkedin.com/feed/update/urn:li:share:6730906188847816704/
+https://www.linkedin.com/feed/update/urn:li:share:6701756511925895168/
+https://lnkd.in/p/g4iCi8KE
+https://lnkd.in/p/gzrrK25m
+https://lnkd.in/p/gFW9UYej
+https://lnkd.in/p/g_TkxW4i
+https://lnkd.in/p/g7K-VZ6u
+https://lnkd.in/p/gK-qr2Cg
+
+# Commentary on someone else's post or an article
+https://www.linkedin.com/feed/update/urn:li:activity:7530544278612209664/ | comment
+https://www.linkedin.com/feed/update/urn:li:activity:7526749229026070528/ | comment
+https://www.linkedin.com/feed/update/urn:li:activity:7505187575440220161/ | comment
+https://www.linkedin.com/feed/update/urn:li:activity:7459888769035333632/ | comment
+https://www.linkedin.com/feed/update/urn:li:activity:7362568524826832896/ | comment
+https://www.linkedin.com/feed/update/urn:li:activity:7347686489486503936/ | comment
+https://www.linkedin.com/feed/update/urn:li:activity:7330484877147963392/ | comment
+https://www.linkedin.com/feed/update/urn:li:activity:7309129030656577537/ | comment
+https://www.linkedin.com/feed/update/urn:li:activity:7298458700803891201/ | comment
+https://lnkd.in/p/gv3KAkFU | comment
+https://lnkd.in/p/grh2jQc8 | comment
+https://lnkd.in/p/ggqBETar | comment
+https://lnkd.in/p/gvbDYNkW | comment
+https://lnkd.in/p/gi3m8RYq | comment
+https://lnkd.in/p/gXUQVwzN | comment
+https://lnkd.in/p/gW3cyauz | comment
+https://lnkd.in/p/g3NqyMcJ | comment
+https://lnkd.in/p/gW6j6BWa | comment
+https://lnkd.in/p/grKZpdwu | comment
+https://lnkd.in/p/gcctx4VY | comment
+https://lnkd.in/p/gGHSreHX | comment
+https://lnkd.in/p/gGvwTsf2 | comment
+https://lnkd.in/p/gnFRTA3b | comment
+https://lnkd.in/p/gph-Fv7r | comment
+https://lnkd.in/p/gaXeYX5f | comment
