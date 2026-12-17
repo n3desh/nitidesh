@@ -61,6 +61,6 @@ export const SERIES: Record<SeriesId, Series> = {
 export const NAV = [
   { href: "blog/", label: "Blog" },
   { href: "linkedin/", label: "LinkedIn" },
-  { href: "mokshapatam/", label: "Mokshapatam" },
+  { href: "mokshapat/", label: "Mokshapat" },
   { href: "about/", label: "About" },
 ] as const;

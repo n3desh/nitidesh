@@ -135,7 +135,7 @@ const countBy = (y: string) => posts.filter((p) => p.date!.startsWith(y)).length
   }
   .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1rem;
     align-items: start;
   }
@@ -144,6 +144,11 @@ const countBy = (y: string) => posts.filter((p) => p.date!.startsWith(y)).length
   }
   .grid :global(.li-card[hidden]) {
     display: none;
+  }
+  @media (max-width: 760px) {
+    .grid {
+      grid-template-columns: 1fr;
+    }
   }
   .empty {
     color: var(--muted);

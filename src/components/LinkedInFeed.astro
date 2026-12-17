@@ -4,7 +4,7 @@ import Icon from "./Icon.astro";
 import LinkedInCard from "./LinkedInCard.astro";
 import { getLinkedInPosts } from "../data/linkedin";
 import { url } from "../data/utils";
-const latest = getLinkedInPosts().slice(0, 3);
+const latest = getLinkedInPosts().slice(0, 4);
 ---
 {latest.length > 0 && (
   <section class="section li" aria-labelledby="li-title">
@@ -36,14 +36,14 @@ const latest = getLinkedInPosts().slice(0, 3);
   }
   .grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1rem;
     align-items: start;
   }
   .grid :global(.li-card) {
     margin-bottom: 0;
   }
-  @media (max-width: 900px) {
+  @media (max-width: 760px) {
     .grid {
       grid-template-columns: 1fr;
     }

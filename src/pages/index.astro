@@ -10,7 +10,7 @@ import { SERIES, SITE } from "../data/site";
 import { getPosts, url } from "../data/utils";
 
 const posts = await getPosts();
-const latest = posts.slice(0, 5);
+const latest = posts.slice(0, 4);
 const counts = Object.fromEntries(Object.keys(SERIES).map((id) => [id, posts.filter((p) => p.data.series === id).length]));
 
 const proof = [
@@ -91,7 +91,29 @@ const proof = [
     </div>
   </section>
 
-  <section class="section tight-top">
+  <section class="game">
+    <div class="wrap game-grid">
+      <div>
+        <p class="eyebrow">A game I built</p>
+        <h2>Mokshapat: the original snakes and ladders</h2>
+        <p>
+          Long before it became a children's game, snakes and ladders was a lesson in cause and effect.
+          Every square is a choice, and every choice leads to progression or regression.
+          I could not find a version to play with my kids, so I made one: first by hand, then online.
+        </p>
+        <div class="cta">
+          <a class="btn light" href={SITE.game.mobile} target="_blank" rel="noopener">Play in English</a>
+          <a class="btn outline" href={SITE.game.mobileMr} target="_blank" rel="noopener" lang="mr">मराठीत खेळा</a>
+          <a class="text-link" href={url("mokshapat/")}>Learn the game <Icon name="arrow" size={15} /></a>
+        </div>
+      </div>
+      <div class="board" aria-hidden="true">
+        {Array.from({ length: 36 }, (_, i) => <span class={[3, 8, 14, 20, 27, 33].includes(i) ? "hi" : [5, 17, 24, 30].includes(i) ? "lo" : ""} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
     <div class="wrap">
       <div class="section-head">
         <div>
@@ -105,28 +127,6 @@ const proof = [
   </section>
 
   <LinkedInFeed />
-
-  <section class="game">
-    <div class="wrap game-grid">
-      <div>
-        <p class="eyebrow">A game I built</p>
-        <h2>Mokshapatam: the original snakes and ladders</h2>
-        <p>
-          Long before it became a children's game, snakes and ladders was a lesson in cause and effect.
-          Every square is a choice, and every choice leads to progression or regression.
-          I could not find a version to play with my kids, so I made one: first by hand, then online.
-        </p>
-        <div class="cta">
-          <a class="btn light" href={SITE.game.mobile} target="_blank" rel="noopener">Play in English</a>
-          <a class="btn outline" href={SITE.game.mobileMr} target="_blank" rel="noopener" lang="mr">मराठीत खेळा</a>
-          <a class="text-link" href={url("mokshapatam/")}>Learn the game <Icon name="arrow" size={15} /></a>
-        </div>
-      </div>
-      <div class="board" aria-hidden="true">
-        {Array.from({ length: 36 }, (_, i) => <span class={[3, 8, 14, 20, 27, 33].includes(i) ? "hi" : [5, 17, 24, 30].includes(i) ? "lo" : ""} />)}
-      </div>
-    </div>
-  </section>
 
   <section class="section">
     <div class="wrap-text connect">
