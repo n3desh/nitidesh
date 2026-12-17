@@ -52,6 +52,8 @@ const ogImage = new URL(image ?? url("og-default.png"), Astro.site);
       "@type": "Person",
       name: SITE.author,
       url: new URL(url(""), Astro.site).toString(),
+      image: new URL(url("nitin-deshmukh.jpg"), Astro.site).toString(),
+      jobTitle: "Product leader",
       sameAs: [SITE.links.linkedin, SITE.links.youtube],
     })} />
   </head>

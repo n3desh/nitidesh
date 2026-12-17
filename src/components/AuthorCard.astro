@@ -1,11 +1,12 @@
 ---
-import Logo from "./Logo.astro";
+import { Image } from "astro:assets";
+import portrait from "../assets/nitin-deshmukh.jpg";
 import Icon from "./Icon.astro";
 import { SITE } from "../data/site";
 import { url } from "../data/utils";
 ---
 <aside class="author" lang="en">
-  <Logo size={52} />
+  <Image src={portrait} alt="Nitin Deshmukh" width={144} height={144} class="photo" />
   <div>
     <p class="name">Written by <a href={url("about/")}>Nitin Deshmukh</a></p>
     <p class="bio">Product leader, former startup founder and lifelong learner. Twenty years across banking, technology, a startup and an MBA, shared so that you need not learn every lesson the hard way.</p>
@@ -27,6 +28,12 @@ import { url } from "../data/utils";
     border: 1px solid var(--line);
     box-shadow: var(--shadow);
     font-family: var(--font-body);
+  }
+  .author :global(.photo) {
+    width: 4.5rem;
+    height: 4.5rem;
+    border-radius: 50%;
+    object-fit: cover;
   }
   .name {
     font-family: var(--font-display);

@@ -2,6 +2,8 @@
 import Base from "../layouts/Base.astro";
 import Icon from "../components/Icon.astro";
 import Logo from "../components/Logo.astro";
+import { Image } from "astro:assets";
+import portrait from "../assets/nitin-deshmukh.jpg";
 import { SITE } from "../data/site";
 import { url } from "../data/utils";
 
@@ -51,7 +53,8 @@ const journey = [
 ---
 <Base title="About" description="Nitin Deshmukh: product leader, startup co-founder, MBA from UCD Smurfit, and a builder at heart who plants trees and explores ancient myths.">
   <section class="hero">
-    <div class="wrap-text">
+    <div class="wrap-text hero-in">
+      <Image src={portrait} alt="Nitin Deshmukh" width={240} height={240} class="photo" loading="eager" />
       <p class="eyebrow">About</p>
       <h1>Nitin Deshmukh</h1>
       <p class="lead">
@@ -132,6 +135,27 @@ const journey = [
 </Base>
 
 <style>
+  .hero-in {
+    position: relative;
+  }
+  .hero-in :global(.photo) {
+    float: right;
+    width: clamp(8rem, 22vw, 12rem);
+    height: auto;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 0 1rem 1.5rem;
+    border: 5px solid var(--card);
+    box-shadow: 0 0 0 1px var(--line), var(--shadow);
+  }
+  @media (max-width: 560px) {
+    .hero-in :global(.photo) {
+      float: none;
+      margin: 0 0 1.25rem;
+      width: 8rem;
+    }
+  }
   .hero {
     padding-block: clamp(3rem, 7vw, 5rem) 2rem;
   }

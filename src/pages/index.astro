@@ -4,6 +4,8 @@ import PostList from "../components/PostList.astro";
 import Icon from "../components/Icon.astro";
 import Logo from "../components/Logo.astro";
 import LinkedInFeed from "../components/LinkedInFeed.astro";
+import { Image } from "astro:assets";
+import portrait from "../assets/nitin-deshmukh.jpg";
 import { SERIES, SITE } from "../data/site";
 import { getPosts, url } from "../data/utils";
 
@@ -34,17 +36,10 @@ const proof = [
           <a class="btn ghost" href={url("about/")}>About me</a>
         </div>
       </div>
-      <aside class="ni3-card" aria-label="The Ni3 idea">
-        <span class="badge"><Logo size={64} /></span>
-        <p class="eyebrow">The Ni3 way</p>
-        <p class="ni3-title">Every topic, three insights.</p>
-        <ol>
-          <li><span>1</span>Start from first principles.</li>
-          <li><span>2</span>Cut through the noise to three ideas.</li>
-          <li><span>3</span>Make them something you can apply.</li>
-        </ol>
-        <a href={url("blog/ni3/")}>Read the Ni3 series <Icon name="arrow" size={15} /></a>
-      </aside>
+      <figure class="portrait">
+        <Image src={portrait} alt="Nitin Deshmukh" width={400} height={400} loading="eager" fetchpriority="high" />
+        <span class="badge" title="Ni3: three insights"><Logo size={84} /></span>
+      </figure>
     </div>
   </section>
 
@@ -54,6 +49,24 @@ const proof = [
         <div><strong>{p.n}</strong><span>{p.t}</span></div>
       ))}
     </div>
+  </section>
+
+  <section class="wrap">
+    <aside class="ni3-card" aria-label="The Ni3 idea">
+      <div class="ni3-head">
+        <Logo size={56} />
+        <div>
+          <p class="eyebrow">The Ni3 way</p>
+          <p class="ni3-title">Every topic, three insights.</p>
+        </div>
+      </div>
+      <ol>
+        <li><span>1</span>Start from first principles.</li>
+        <li><span>2</span>Cut through the noise to three ideas.</li>
+        <li><span>3</span>Make them something you can apply.</li>
+      </ol>
+      <a href={url("blog/ni3/")}>Read the Ni3 series <Icon name="arrow" size={15} /></a>
+    </aside>
   </section>
 
   <section class="section">
@@ -166,41 +179,74 @@ const proof = [
   .cta.center {
     justify-content: center;
   }
-  .ni3-card {
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 20px;
-    padding: 1.75rem;
-    box-shadow: var(--shadow);
+  .portrait {
     position: relative;
-    transform: rotate(1.2deg);
+    margin: 0;
+    justify-self: center;
+    width: min(100%, 22rem);
+  }
+  .portrait :global(img) {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid var(--card);
+    box-shadow: 0 0 0 1px var(--line), var(--shadow), 0 30px 60px -30px rgb(36 49 122 / 0.45);
+  }
+  .portrait::before {
+    content: "";
+    position: absolute;
+    inset: -1.1rem;
+    border-radius: 50%;
+    border: 2px dashed color-mix(in srgb, var(--saffron) 55%, transparent);
+    z-index: -1;
   }
   .badge {
     position: absolute;
-    top: -1.6rem;
-    right: 1.25rem;
-    transform: rotate(-6deg);
-    filter: drop-shadow(0 6px 10px rgb(23 24 28 / 0.18));
+    right: 0.4rem;
+    bottom: 0.6rem;
+    transform: rotate(-8deg);
+    filter: drop-shadow(0 8px 14px rgb(23 24 28 / 0.25));
+  }
+  .ni3-card {
+    margin-top: clamp(2.5rem, 6vw, 4rem);
+    display: grid;
+    grid-template-columns: auto minmax(0, 1.8fr) auto;
+    gap: 1.25rem 2rem;
+    align-items: center;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 1.5rem 1.75rem;
+    box-shadow: var(--shadow);
+  }
+  .ni3-head {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
   }
   .ni3-title {
     font-family: var(--font-display);
-    font-size: 1.5rem;
+    font-size: 1.35rem;
     font-weight: 600;
-    margin: 0.4rem 0 1.1rem;
+    margin-top: 0.15rem;
     line-height: 1.2;
   }
   .ni3-card ol {
     list-style: none;
     padding: 0;
-    margin: 0 0 1.25rem;
+    margin: 0;
     display: grid;
-    gap: 0.75rem;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
   }
   .ni3-card li {
     display: flex;
-    gap: 0.75rem;
+    gap: 0.6rem;
     align-items: center;
     color: var(--ink-2);
+    font-size: 0.95rem;
+    line-height: 1.4;
   }
   .ni3-card li span {
     flex: none;
@@ -410,8 +456,15 @@ const proof = [
       grid-template-columns: 1fr;
     }
     .ni3-card {
-      transform: none;
-      max-width: 28rem;
+      grid-template-columns: 1fr;
+    }
+    .ni3-card ol {
+      grid-template-columns: 1fr;
+    }
+    .portrait {
+      width: min(60%, 12.5rem);
+      order: -1;
+      margin-top: 1rem;
     }
     .board {
       display: none;
