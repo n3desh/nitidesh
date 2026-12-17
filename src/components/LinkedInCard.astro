@@ -1,73 +1,101 @@
 ---
+// A LinkedIn post as a fixed-size card, so every card in a grid has the same height.
+// Long text fades out; "Read more" opens the whole post in a dialog.
 import Icon from "./Icon.astro";
 import { isReshare, postDate, postHtml, type LinkedInPost } from "../data/linkedin";
 import { url } from "../data/utils";
-interface Props { post: LinkedInPost; clamp?: boolean }
-const { post: p, clamp = true } = Astro.props;
+interface Props { post: LinkedInPost }
+const { post: p } = Astro.props;
 const year = p.date?.slice(0, 4) ?? "";
 const reshare = isReshare(p);
+const who = reshare ? p.author : "Nitin Deshmukh";
+const sub = `${reshare ? "Shared by Nitin · " : p.kind === "comment" ? "With commentary · " : ""}${postDate(p)}`;
+const hasMedia = !!(p.image || p.articleTitle);
+const html = p.text ? postHtml(p.text) : "";
 ---
-<article class="li-card" data-year={year} data-kind={p.kind}>
+<article class:list={["li-card", { "no-media": !hasMedia }]} data-year={year} data-kind={p.kind}>
   <header>
     <span class="in"><Icon name="linkedin" size={16} /></span>
     <div class="who">
-      <strong>{reshare ? p.author : "Nitin Deshmukh"}</strong>
-      <span>
-        {reshare ? "Shared by Nitin · " : p.kind === "comment" ? "With commentary · " : ""}
-        <time datetime={p.date ?? undefined}>{postDate(p)}</time>
-      </span>
+      <strong>{who}</strong>
+      <span>{sub}</span>
     </div>
   </header>
 
-  {p.text && (
-    <div class:list={["text", { clamp }]} data-text>
-      <Fragment set:html={postHtml(p.text)} />
-    </div>
-  )}
-  {p.text && clamp && <button type="button" class="more" data-more hidden>Read more</button>}
+  <div class="text" data-text>
+    {html ? <Fragment set:html={html} /> : <p class="muted">Shared on LinkedIn.</p>}
+  </div>
 
-  {p.image && (
-    <a href={p.url} target="_blank" rel="noopener" class="media">
-      <img src={url(p.image)} alt="" loading="lazy" decoding="async" />
-    </a>
-  )}
-
-  {p.articleTitle && (
-    <a class="article" href={p.articleUrl ?? p.url} target="_blank" rel="noopener">
-      <span class="label">Article</span>
-      <span class="title">{p.articleTitle}</span>
+  {hasMedia && (
+    <a href={p.articleUrl ?? p.url} target="_blank" rel="noopener" class:list={["media", { "is-article": !p.image }]}>
+      {p.image && <img src={url(p.image)} alt="" loading="lazy" decoding="async" />}
+      {p.articleTitle && (
+        <span class="article">
+          <span class="label">Article</span>
+          <span class="title">{p.articleTitle}</span>
+        </span>
+      )}
     </a>
   )}
 
   <footer>
+    {html && <button type="button" class="more" data-more>Read more</button>}
     <a href={p.url} target="_blank" rel="noopener">View on LinkedIn <Icon name="arrow" size={14} /></a>
   </footer>
+
+  <template data-full>
+    <header class="d-head"><strong>{who}</strong><span>{sub}</span></header>
+    <div class="d-text" set:html={html} />
+    {p.image && <img class="d-img" src={url(p.image)} alt="" />}
+    {p.articleTitle && <a class="d-article" href={p.articleUrl ?? p.url} target="_blank" rel="noopener">{p.articleTitle}</a>}
+    <a class="d-link" href={p.url} target="_blank" rel="noopener">View on LinkedIn, to like or comment</a>
+  </template>
 </article>
 
 <script>
+  let dialog: HTMLDialogElement | null = null;
+  function getDialog(): HTMLDialogElement {
+    if (dialog) return dialog;
+    dialog = document.createElement("dialog");
+    dialog.className = "li-dialog";
+    dialog.innerHTML = '<button type="button" class="d-close" aria-label="Close">×</button><div class="d-body"></div>';
+    dialog.querySelector(".d-close")!.addEventListener("click", () => dialog!.close());
+    dialog.addEventListener("click", (e) => {
+      if (e.target === dialog) dialog!.close();
+    });
+    document.body.append(dialog);
+    return dialog;
+  }
   document.querySelectorAll<HTMLElement>(".li-card").forEach((card) => {
-    const text = card.querySelector<HTMLElement>("[data-text].clamp");
+    const text = card.querySelector<HTMLElement>("[data-text]");
     const btn = card.querySelector<HTMLButtonElement>("[data-more]");
-    if (!text || !btn) return;
-    if (text.scrollHeight > text.clientHeight + 4) btn.hidden = false;
+    const tpl = card.querySelector<HTMLTemplateElement>("template[data-full]");
+    if (!btn || !tpl || !text) return;
+    // Only offer "Read more" when the text is actually cut off.
+    const check = () => (btn.hidden = text.scrollHeight <= text.clientHeight + 4 && !card.querySelector(".media"));
+    check();
     btn.addEventListener("click", () => {
-      const open = text.classList.toggle("open");
-      btn.textContent = open ? "Show less" : "Read more";
+      const d = getDialog();
+      const body = d.querySelector(".d-body")!;
+      body.replaceChildren(tpl.content.cloneNode(true));
+      d.showModal();
+      body.scrollTop = 0;
     });
   });
 </script>
 
 <style>
   .li-card {
-    break-inside: avoid;
-    display: grid;
+    height: 31rem;
+    display: flex;
+    flex-direction: column;
     gap: 0.85rem;
     padding: 1.25rem;
-    margin-bottom: 1rem;
     border-radius: var(--radius);
     background: var(--card);
     border: 1px solid var(--line);
     font-size: 0.97rem;
+    overflow: hidden;
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
   }
   .li-card:hover {
@@ -78,6 +106,7 @@ const reshare = isReshare(p);
     display: flex;
     gap: 0.7rem;
     align-items: center;
+    flex: none;
   }
   .in {
     display: grid;
@@ -92,6 +121,7 @@ const reshare = isReshare(p);
   .who {
     display: grid;
     line-height: 1.25;
+    min-width: 0;
   }
   .who strong {
     font-size: 0.95rem;
@@ -101,9 +131,14 @@ const reshare = isReshare(p);
     color: var(--muted);
   }
   .text {
+    flex: 1 1 0;
+    min-height: 0;
+    overflow: hidden;
     color: var(--ink-2);
     line-height: 1.6;
     overflow-wrap: anywhere;
+    -webkit-mask-image: linear-gradient(#000 75%, transparent);
+    mask-image: linear-gradient(#000 75%, transparent);
   }
   .text :global(p + p) {
     margin-top: 0.7em;
@@ -112,71 +147,177 @@ const reshare = isReshare(p);
     color: #0a66c2;
     text-decoration: none;
   }
-  @media (prefers-color-scheme: dark) {
-    .text :global(a) {
-      color: #70b5f9;
-    }
-  }
-  .text.clamp {
-    max-height: 11.5em;
+  .media {
+    flex: none;
+    position: relative;
+    display: block;
+    height: 12.5rem;
+    border-radius: 10px;
     overflow: hidden;
-    -webkit-mask-image: linear-gradient(#000 70%, transparent);
-    mask-image: linear-gradient(#000 70%, transparent);
-  }
-  .text.clamp.open {
-    max-height: none;
-    -webkit-mask-image: none;
-    mask-image: none;
-  }
-  .more {
-    justify-self: start;
-    background: none;
-    border: 0;
-    padding: 0;
-    font: inherit;
-    font-weight: 600;
-    font-size: 0.9rem;
-    color: var(--indigo);
-    cursor: pointer;
-    margin-top: -0.35rem;
-  }
-  [hidden] {
-    display: none;
+    border: 1px solid var(--line);
+    background: var(--paper-2);
+    text-decoration: none;
   }
   .media img {
     width: 100%;
-    border-radius: 10px;
-    border: 1px solid var(--line);
-    max-height: 26rem;
+    height: 100%;
     object-fit: cover;
+    object-position: center 25%;
+    transition: transform 0.4s ease;
+  }
+  .li-card:hover .media img {
+    transform: scale(1.03);
   }
   .article {
+    position: absolute;
+    inset: auto 0 0 0;
     display: grid;
-    gap: 0.15rem;
-    padding: 0.8rem 1rem;
-    border-radius: 10px;
-    background: var(--paper-2);
-    text-decoration: none;
-    color: var(--ink);
+    gap: 0.1rem;
+    padding: 0.7rem 0.9rem;
+    background: color-mix(in srgb, var(--card) 92%, transparent);
+    backdrop-filter: blur(6px);
+    border-top: 1px solid var(--line);
   }
-  .article .label {
+  .is-article {
+    background: linear-gradient(135deg, var(--indigo-soft), var(--saffron-soft));
+  }
+  .is-article .article {
+    inset: 0;
+    align-content: center;
+    padding: 1.25rem 1.4rem;
+    background: transparent;
+    backdrop-filter: none;
+    border: 0;
+  }
+  .is-article .title {
+    font-size: 1.2rem;
+  }
+  .label {
     font-size: 0.72rem;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.1em;
     color: var(--saffron);
   }
-  .article .title {
+  .title {
     font-family: var(--font-display);
     font-weight: 600;
     line-height: 1.3;
+    color: var(--ink);
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
-  footer a {
+  footer {
+    flex: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+  }
+  footer a,
+  .more {
     display: inline-flex;
     align-items: center;
     gap: 0.3rem;
+    font: inherit;
     font-size: 0.88rem;
     font-weight: 600;
     text-decoration: none;
+  }
+  footer a {
+    margin-left: auto;
+  }
+  .more {
+    background: none;
+    border: 0;
+    padding: 0;
+    color: var(--indigo);
+    cursor: pointer;
+  }
+  .more[hidden] {
+    display: none;
+  }
+  @media (prefers-color-scheme: dark) {
+    .text :global(a) {
+      color: #70b5f9;
+    }
+  }
+</style>
+
+<style is:global>
+  .li-dialog {
+    width: min(40rem, calc(100% - 2rem));
+    max-height: calc(100dvh - 3rem);
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: var(--card);
+    color: var(--ink);
+    box-shadow: 0 30px 80px -20px rgb(0 0 0 / 0.45);
+  }
+  .li-dialog::backdrop {
+    background: rgb(15 17 30 / 0.55);
+    backdrop-filter: blur(3px);
+  }
+  .li-dialog .d-body {
+    max-height: calc(100dvh - 3rem);
+    overflow-y: auto;
+    padding: 1.75rem;
+    display: grid;
+    gap: 1rem;
+  }
+  .li-dialog .d-close {
+    position: absolute;
+    top: 0.6rem;
+    right: 0.7rem;
+    width: 2.2rem;
+    height: 2.2rem;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--card);
+    color: var(--ink);
+    font-size: 1.3rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .li-dialog .d-head {
+    display: grid;
+    padding-right: 2.5rem;
+  }
+  .li-dialog .d-head span {
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .li-dialog .d-text {
+    color: var(--ink-2);
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+  }
+  .li-dialog .d-text p + p {
+    margin-top: 0.8em;
+  }
+  .li-dialog .d-text a {
+    color: #0a66c2;
+    text-decoration: none;
+  }
+  .li-dialog .d-img {
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+  }
+  .li-dialog .d-article {
+    font-family: var(--font-display);
+    font-weight: 600;
+    padding: 0.8rem 1rem;
+    border-radius: 10px;
+    background: var(--paper-2);
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .li-dialog .d-link {
+    font-weight: 600;
+    font-size: 0.92rem;
   }
 </style>
