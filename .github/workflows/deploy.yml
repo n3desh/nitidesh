@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Sent by the mokshapatm repo after each game deploy, to refresh /play
+  repository_dispatch:
+    types: [mokshapat-updated]
   schedule:
     # Every Monday 06:00 UTC: refresh LinkedIn like and comment counts
     - cron: "0 6 * * 1"
@@ -39,6 +42,14 @@ jobs:
           # For a custom domain, set repository variables SITE_URL=https://nitidesh.com and BASE_PATH=/
           SITE_URL: ${{ vars.SITE_URL }}
           BASE_PATH: ${{ vars.BASE_PATH }}
+      - name: Build the Mokshapat game into /play
+        run: |
+          git clone --depth 1 https://github.com/n3desh/mokshapatm.git "$RUNNER_TEMP/mokshapatm"
+          cd "$RUNNER_TEMP/mokshapatm"
+          npm ci
+          npm run build
+          rm -rf "$GITHUB_WORKSPACE/dist/play"
+          cp -R dist "$GITHUB_WORKSPACE/dist/play"
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist

@@ -10,9 +10,9 @@ export const SITE = {
     sarvmaan: "http://www.sarvmaan.com",
   },
   game: {
-    desktop: "https://n3desh.github.io/mokshapatm/",
-    mobile: "https://n3desh.github.io/mokshapatm/mobile.html",
-    mobileMr: "https://n3desh.github.io/mokshapatm/mobile.html?lang=mr",
+    desktop: "https://nitidesh.com/play/",
+    mobile: "https://nitidesh.com/play/mobile.html",
+    mobileMr: "https://nitidesh.com/play/mobile.html?lang=mr",
   },
 } as const;
 
