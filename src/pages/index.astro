@@ -3,6 +3,7 @@ import Base from "../layouts/Base.astro";
 import PostList from "../components/PostList.astro";
 import Icon from "../components/Icon.astro";
 import Logo from "../components/Logo.astro";
+import Ni3Mark from "../components/Ni3Mark.astro";
 import LinkedInFeed from "../components/LinkedInFeed.astro";
 import { Image } from "astro:assets";
 import portrait from "../assets/nitin-deshmukh.jpg";
@@ -38,7 +39,7 @@ const proof = [
       </div>
       <figure class="portrait">
         <Image src={portrait} alt="Nitin Deshmukh" width={400} height={400} loading="eager" fetchpriority="high" />
-        <span class="badge" title="Ni3: three insights"><Logo size={84} /></span>
+        <span class="badge" title="NitiDesh"><Logo size={72} /></span>
       </figure>
     </div>
   </section>
@@ -54,7 +55,7 @@ const proof = [
   <section class="wrap">
     <aside class="ni3-card" aria-label="The Ni3 idea">
       <div class="ni3-head">
-        <Logo size={56} />
+        <Ni3Mark size={56} />
         <div>
           <p class="eyebrow">The Ni3 way</p>
           <p class="ni3-title">Every topic, three insights.</p>

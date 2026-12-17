@@ -2,6 +2,7 @@
 // Blog posts as image cards in a two-column grid.
 import { Image } from "astro:assets";
 import Logo from "./Logo.astro";
+import Ni3Mark from "./Ni3Mark.astro";
 import Icon from "./Icon.astro";
 import { SERIES, type SeriesId } from "../data/site";
 import { formatDate, postUrl, readingMinutes, url, type Post } from "../data/utils";
@@ -20,7 +21,7 @@ const accent: Record<SeriesId, string> = { ni3: "#24317a", curiosity: "#d9661a",
               <Image src={p.data.cover} alt="" widths={[480, 720, 960]} sizes="(max-width: 760px) 100vw, 540px" loading="lazy" />
             ) : (
               <span class="placeholder">
-                <Logo size={56} />
+                {s.id === "ni3" ? <Ni3Mark size={60} /> : <Logo size={56} />}
                 <span lang={s.lang}>{s.name}</span>
               </span>
             )}

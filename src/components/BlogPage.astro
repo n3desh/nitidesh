@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import PostList from "./PostList.astro";
+import Ni3Mark from "./Ni3Mark.astro";
 import { SERIES, type SeriesId } from "../data/site";
 import { getPosts, url } from "../data/utils";
 interface Props { series?: SeriesId }
@@ -17,6 +18,16 @@ const filters = [{ id: undefined, label: "All", lang: "en", n: all.length }, ...
       <h1 lang={s?.lang}>{s ? s.name : "Notes on learning and growth"}</h1>
       <p class="lead">{s ? s.blurb : "Management lessons distilled to three insights, the curious history behind everyday things, and stories in Marathi. Pick a series or read them all."}</p>
     </header>
+    {series === "ni3" && (
+      <aside class="ni3-intro">
+        <Ni3Mark size={96} title="Ni3 mark" />
+        <div>
+          <p class="eyebrow">What is Ni3?</p>
+          <p class="ni3-h">Three insights from Nitin</p>
+          <p>Every Ni3 post takes one topic, starts from first principles and distils it to three insights you can apply. The Ni3 mark is the head of a pencil: the graphite tip is the spark of an idea, the sharpened wood is the work of learning, and the body carries three insights, one for each scallop. A pencil writes, erases and gets sharpened again. So does a learner.</p>
+        </div>
+      </aside>
+    )}
     <nav class="filters" aria-label="Filter by series">
       {filters.map((f) => (
         <a href={url(f.id ? `blog/${f.id}/` : "blog/")} aria-current={f.id === series ? "page" : undefined} lang={f.lang}>
@@ -46,6 +57,32 @@ const filters = [{ id: undefined, label: "All", lang: "en", n: all.length }, ...
     font-weight: 700;
     letter-spacing: 0;
     line-height: 1.3;
+  }
+  .ni3-intro {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1.75rem;
+    align-items: center;
+    max-width: 50rem;
+    margin-top: 2rem;
+    padding: 1.5rem 1.75rem;
+    border-radius: var(--radius);
+    background: var(--card);
+    border: 1px solid var(--line);
+  }
+  .ni3-h {
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    font-weight: 600;
+    margin: 0.2rem 0 0.5rem;
+  }
+  .ni3-intro p:last-child {
+    color: var(--ink-2);
+  }
+  @media (max-width: 560px) {
+    .ni3-intro {
+      grid-template-columns: 1fr;
+    }
   }
   .filters {
     display: flex;
