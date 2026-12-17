@@ -11,7 +11,9 @@
     "text": "Hey everyone! Our team will be presenting Tiden at a webinar on Wednesday, please join us.\n\nYou can register here: https://lnkd.in/ebgsgdq5\nThis will be the first public Tiden webinar!\n\nThe way we develop code and run tests has changed completely, and Tiden is built for the new way we work. Also, we have something to give away to everyone who attends.\n\nSee you on Wednesday, December 2nd, at 11 AM ET!",
     "image": "linkedin/7533464365824655360.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 11,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7532113077442531329/",
@@ -25,7 +27,9 @@
     "text": "In October, an attacker exploited a flaw in the MCP server of Mittwald, a German hosting provider. Nobody noticed for eight days. Session tokens taken through that one server opened 56 customer projects.\n\nAn MCP server holds the same keys as the people who connect through it. So the real question is: who controls the door?\n\nWe are making MCP access more secure\n\n𝗤𝗮𝘀𝗲 𝗠𝗖𝗣 𝘁𝗵𝗿𝗼𝘂𝗴𝗵 𝘆𝗼𝘂𝗿 𝗰𝗼𝗿𝗽𝗼𝗿𝗮𝘁𝗲 𝗴𝗮𝘁𝗲𝘄𝗮𝘆:\nIf your security team routes every AI agent through its own MCP gateway, such as LiteLLM, Qase now fits that policy.\n\nAdmins register the gateway and get OAuth credentials for it. Every user can see which gateways and agents are connected to their account, and disconnect any of them.\n\n Agent traffic to your test data passes through your rules, not each client's defaults.\n\nTwo more releases this month:2️⃣\n\nAlso our Agentic QA plugin provides pre-baked skills and we added new one.\n\n𝗔𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝗼𝗻 𝗰𝗮𝗻𝗱𝗶𝗱𝗮𝘁𝗲𝘀 𝗶𝗻 𝗤𝘂𝗮𝗹𝗶𝘁𝘆 𝗦𝘂𝗽𝗲𝗿𝘃𝗶𝘀𝗼𝗿:\nRanks manual tests by the tester time that automating them would save, measured from real regression runs, with ROI and payback for your budget of hours. Nothing changes without your yes.\n\nBrining quality capabilities to your place of work - now available in Jira\n\n𝗤𝘂𝗮𝗹𝗶𝘁𝘆 𝗦𝘂𝗽𝗲𝗿𝘃𝗶𝘀𝗼𝗿 𝗶𝗻 𝗔𝘁𝗹𝗮𝘀𝘀𝗶𝗮𝗻 𝗥𝗼𝘃𝗼:\nAsk about coverage gaps, flaky tests, failed runs and release readiness inside Jira itself. Each person sees only the Qase projects they can already access.\n\nEight days is a long time for a door nobody is watching.\nHow is your team deciding which AI clients get a key to your quality data?\nThis is the Agentic QA platform we are building at Qase.\n\n𝗔𝗴𝗲𝗻𝘁𝘀 𝗮𝗰𝘁. 𝗣𝗲𝗼𝗽𝗹𝗲 𝗱𝗲𝗰𝗶𝗱𝗲. 𝗤𝗮𝘀𝗲 𝗿𝗲𝗺𝗲𝗺𝗯𝗲𝗿𝘀.\n\n#AgenticQA #MCP #QualityAssurance\n\nQase",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 14,
+    "comments": 1
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7530544278612209664/",
@@ -39,7 +43,9 @@
     "text": "Building AI vendor agnostic Agenting coding system is key for anyone who do not want to be in these vendor lock in situations. Position to even benefit from cheaper alternative  or open source models that are as effective.\n\nThat is why we have built Tiden as Agentic engineering platform that's vendor agnostic by design and keeps your system knowledge in structured graph and helps achive upto 60% faster delivery in safer manner with inbuilt verification.",
     "image": "linkedin/7530544278612209664.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 6,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7529571526610673664/",
@@ -53,7 +59,9 @@
     "text": "I attended my first WebSummit in Lisbon last week and it turned out to be WetSummit, thanks to Storm Charles.\n\nI came back with three lessons, and only one of them is about AI.\n\n1: robotics has moved to centre stage, and China arrived in full strength.\n\n2: more people are building than ever before. Every aisle had several startups working on the same problem.\n\n3: writing code quickly is now the easy part. Releasing it safely is where teams are stuck.\n\nThe first two I saw while walking the floor. The third I heard, again and again, at our own booth.\n\nThursday was our day, after the wash out day of Wednesday. Nikolay Pisarev, Vadim ✨ Shashin, Andrei Vaganov and Torben Robertson and I represented Tiden, and our neighbouring stall stayed empty throughout. We happily used the extra space to run two demos in parallel and keep every visitor engaged.\n\nThe feedback was remarkably consistent. Teams already have agents writing code. What they lack is a way to manage and govern those agents, so that speed at the coding becomes speed at release. Visitors saw Tiden as a way to transform into an AI development lifecycle, where the alternative is optmising each stage of the traditional SDLC.\n\nSome smaller notes. Atlassian had the best booth: superb detailing, and a Formula One car is difficult to ignore. The food was excellent everywhere. I do not have data from earlier years, but this is clearly a founders’ event, and the energy of people building on their own ideas is its real attraction.\n\nI returned with 50-odd new connections and a sharper conviction: everyone is investing in the speed of writing code, and far fewer in the safety of releasing it.\n\nIf you were there what was your highlight or observarion?\n\n#WebSummit #AgenticCoding #Tiden",
     "image": "linkedin/7529571526610673664.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 83,
+    "comments": 2
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7526749229026070528/",
@@ -67,7 +75,9 @@
     "text": "Qase as a system of record for Quality and Qase MCP to achieve Agentic QA.\n\nNo need of seperate costly QA agent in your workflow.  All you need is setup MCP connection to Qase with OAuth and your AI client turns into QA agent.\n\nCheck out the demo of use case by our solutions engineer.\n\n#AgenticQA #MCP #Qase",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 3,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7524472042646319104/",
@@ -81,7 +91,9 @@
     "text": "Hi! I built Tiden and will be at Web Summit Lisbon from 9 to 12 November. On Thursday the 12th, you can find us at booth G1-15 in Pavilion 3.\n\nI want to show engineers how session contracts and initial intent verification work with Tiden. You start a coding session with Tiden, and I'll show you how it's different from a default agent session.\n\nAt the end of the session, the diff is reconciled against what was asked for. I mean against real business requirements. Not just against the code and tests.\nTiden works with Claude Code, Cursor, Copilot, and Codex.\n\nIf you're in Lisbon and use agents, let’s talk! Don’t be a stranger!\n#websummit #websummit2026 #codingagents #claudecode #codex",
     "image": "linkedin/7524472042646319104.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 12,
+    "comments": 1
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7524381583563288576/",
@@ -95,7 +107,9 @@
     "text": "What a spec graph does for a coding agent\n\nI work on Tiden, which keeps a product's specs next to its code and hands the relevant ones to a coding agent at the start of a task. A spec is a short description of how the product behaves: \"webhook redelivery uses a bounded number of attempts\". It links to the code that implements it, the test that checks it, and the feature it belongs to. My part is the graph that holds those links and decides which ones an agent sees.\n\nThe problem is practical. Search finds several specs that look like the task. Some come from the same part of the product and should be shown together, others match a word and nothing else. Follow every link, and the context fills with neighbors the task never touches.\nThe edges come from data the product already has: the spec hierarchy, and files and tests shared by several specs. It all lives in Postgres: a full-text index and pgvector for search, recursive CTEs for traversals.\n\nA link alone turned out to be a weak signal. Two specs anchored to one small file probably live in the same corner of the code. An infrastructure file shared by 19 specs says almost nothing. So a link through a shared file or test weighs 1/n, where n is the number of specs sharing it: 0.5 for 2, about 0.05 for 19.\n\nThe weights existed from the start, but the grouping step ignored them, so a shared file glued everything together and noise passed the structural check. A weight threshold fixed that and opened an edge case: specs of one feature can legitimately share a busy file, so neighbors inside one feature got an exemption.\n\nA query now goes in three steps. Candidates come from full-text search, vector search, and file anchors when paths are known. The graph takes the feature with the strongest match and keeps what is connected to it; an unrelated feature stays only if its score is at least 0.8 of the leader's. The rest is dropped. Dropping is what mattered: the first version only reordered results, so the agent got the same noise in a different order.\n\nI measured it on Tiden's own product: 1,479 specs, 229 features, 152 real tasks from intent sessions, where the right answer is the features whose specs the session updated. Thresholded vector search: precision 0.268, recall 0.727, 4.6 features per answer. Hybrid search with the graph: 0.330, 0.725, 4.2 features.\n\nThe graph is the part of Tiden I'm proud of. Specs are what an agent reads before it edits; the graph picks which ones and computes what a change touches. Every merged spec branch adds nodes and edges, so the graph grows with the product and knows more about it after every task.\n\nI'll be at Web Summit in Lisbon with the Tiden team, 9 to 12 November; our stand is G1-15 in Pavilion 3 on Thursday, 12 November.",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 20,
+    "comments": 1
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7524049646894260224/",
@@ -109,7 +123,9 @@
     "text": "I will be at Web Summit Lisbon from 9 to 12 November with the Tiden team.  🦈\n\nThursday 12 is our stand day, booth G1-15 in Pavilion 3. The rest of the week I'm on the floor and happy to talk. 🗣️\n\nThe question I would like to argue about: how much context should a coding agent get? The obvious answer is more. The research says accuracy drops 20 or more points when the fact the model needs sits in the middle of a long context (Liu et al., 2023). Stuffing the window makes the agent worse at the thing you stuffed it for.\n\nTiden takes the other route. It keeps a map of what the product does and hands the agent the slice around the change: the requirements it touches, their tests, the gaps. Enough to build the right thing, small enough to be read.\n\nIf you've got a rules file that has grown past what anyone reads, come and tell me about it. 🤠\n\n#websummit #websummit2026 #codingagents #contextengineering",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 23,
+    "comments": 1
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7523757706156072960/",
@@ -123,7 +139,9 @@
     "text": "Every second a QA spends on admin is a second taken away from testing.\n\nAt Qase, we take that seriously. We look at every workflow and ask one question: which clicks can our users stop making?\n\nWhen a test failed, many teams filled out a form in Qase and then typed the same title, steps and actual result again in Jira, GitHub or Linear.\n\nNot anymore.\n\nNow there is one form instead of two.\n\nAlso when users create a defect from a failed result, the result comment is now copied into the Actual result field automatically. You wrote it once. You should not have to write it again.\n\nNeither change is flashy. A smooth experience is rarely one big feature. It comes from many small clicks that quietly stop being needed, and we will keep removing them.\n\nRelease note: https://lnkd.in/dXHCDn6p\n\nWhat repetitive steps in your QA workflow would you remove?\n\n#QualityEngineering #SoftwareTesting #UX",
     "image": "linkedin/7523757706156072960.jpg",
     "articleTitle": "Create defects directly in your issue tracker from test results",
-    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fqase%2Ereleasenotes%2Eio%2Frelease%2FrD6iw-create-defects-directly-in-your-issue-tracker-from-test-results&urlhash=eydd&trk=public_post_embed_feed-article-content"
+    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fqase%2Ereleasenotes%2Eio%2Frelease%2FrD6iw-create-defects-directly-in-your-issue-tracker-from-test-results&urlhash=eydd&trk=public_post_embed_feed-article-content",
+    "reactions": 14,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7523100099732996096/",
@@ -137,7 +155,9 @@
     "text": "in Back to the Future, Marty McFly lands thirty years in the past and has to put it right before it wrecks the present.\n\nSoftware just made the same trip. Sixty years back, and most teams have not noticed.\n\nIn the 1960s, businesses ran on files. Payroll kept one copy of an employee, personnel kept another, and the two drifted apart. Clerks overwrote each other. Nobody could say who changed what. In 1970, Edgar Codd published the paper that gave us databases, to fix exactly this.\n\nNow watch how teams prepare for coding agents. An intent . md. A requirements . md. An AGENTS . md. A wiki of linked . md files with an index. md to find your way around. The product’s truth is sliding back into plain text.\nAnd the new clerk skips pages.\n\nHand today’s best models 500 instructions at once, and the strongest follows about two thirds. The rest are not refused. They are quietly dropped, and the work comes back looking finished.\n\nWe are rebuilding the filing cabinet. This time the clerk is an agent.\nI have written up why the agentic development lifecycle needs a structured map of specs, tests, code and releases, where every relationship can be followed, and why a folder of .md files cannot be that map.",
     "image": "linkedin/7523100099732996096.jpg",
     "articleTitle": "ADLC needs a Map, not a pile of .md files",
-    "articleUrl": "https://www.linkedin.com/pulse/adlc-needs-map-pile-md-files-nitin-t-deshmukh-xpdof"
+    "articleUrl": "https://www.linkedin.com/pulse/adlc-needs-map-pile-md-files-nitin-t-deshmukh-xpdof",
+    "reactions": 9,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7520884074887155712/",
@@ -151,7 +171,9 @@
     "text": "In the first week of March 2026, Amazon’s retail site went down four times. The worst outage lasted six hours: no checkout, no prices, no account access. An internal memo traced a trend of incidents back to “GenAI-assisted changes”.\nNobody had set out to change checkout at all.\n\nThat is what regression looks like in the agentic era. The volume of change has gone up several-fold. The ability to understand what each change touches has not moved.\n\nThe numbers back it up. 81% of enterprise leaders have seen production issues linked to AI code rise (CloudBees). 89% of organisations report an AI-related incident (Qodo). Refactoring is down 70% and duplicated code is up 81% since 2023 (GitClear). And only 7% of developers trust AI output for important decisions (Stack Overflow, 2026).\n\nThe usual answer, more tests run on every push, makes the pipeline slower and the bill bigger without catching the regressions that matter.\n\nMeta showed years ago that running under a third of the tests catches 99.9% of faulty changes, if you know which third.That is the idea behind Tiden: map what a change actually touches, run only the tests on that impacted path, and settle the regression question before the pull request exists.\n\n#impact #risk #regression #Tiden",
     "image": "linkedin/7520884074887155712.jpg",
     "articleTitle": "No Checkout for six hours. No one changed checkout at all.",
-    "articleUrl": "https://www.linkedin.com/pulse/checkout-six-hours-one-changed-all-nitin-t-deshmukh-a9ukf"
+    "articleUrl": "https://www.linkedin.com/pulse/checkout-six-hours-one-changed-all-nitin-t-deshmukh-a9ukf",
+    "reactions": 10,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7516468160833953792/",
@@ -165,7 +187,9 @@
     "text": "Tiden made it in Top 5 on Product hunt launch today! 🎉  🎊\n\nThank you all LinkedIn network for taking your time and giving your feedback. 🙏\n\nWe are all set now to make shipping software faster, safer and with proof.\n\n#productLaunch #Tiden #ADLC",
     "image": "linkedin/7516468160833953792.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 53,
+    "comments": 5
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7516038480737640449/",
@@ -179,7 +203,9 @@
     "text": "Today we are proudly launching Tiden.ai on Product Hunt. https://lnkd.in/dx5W3M_F\n\nSix months ago it was a sketch and a conviction. Since then: late nights, rewrites, ideas that did not make it, and a team that never stopped showing up. Watching it go from 0 to 1 today is a feeling that is hard to put into words. Pride, relief, and a little nervousness, all at once.\n\nTiden was built at the frontier of agentic AI, shaped by almost a decade of quality assurance expertise from the team behind Qase.\n\nWhy build it?\n\nBecause agents made coding faster, but not delivery. Bolting a point AI tool onto each phase of a lifecycle built for humans only moves the bottleneck. Faros AI found teams with high AI adoption merge 98% more PRs, while review time rises 91%.\n\nTiden is one system for the whole agentic lifecycle. Requirement specs and tests form an enforceable boundary. A context graph keeps them connected. Every change is verified before a PR is opened, with evidence all the way to production.\n\nWe would love your support and, even more, your honest feedback. Kindly take a minute to show your support and share your thoughts on Product Hunt.\n\nCheckout full article link in comments.\n\nKudos to the team Tiden Nikita Fedorov, Nikolay Pisarev, Andrei Vaganov, Vadim ✨ Shashin, Torben Robertson and whole Qase leadership team Glen Holmes, Jimmy Forbes, Courtland Goldengate, Jimmy Metrakos and Shannon Schmidt and infra team Erik Berdonces Bonelo and Andranik.\n\n#ADLC #Tiden #AICoding",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 41,
+    "comments": 11
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7516033411422146561/",
@@ -193,7 +219,9 @@
     "text": "",
     "image": "linkedin/7516033411422146561.jpg",
     "articleTitle": "More AI to fix AI problems won't work, Agentic coding needs enforceable verification boundary.",
-    "articleUrl": "https://www.linkedin.com/pulse/more-ai-fix-problems-wont-work-agentic-coding-needs-nitin-t-deshmukh-qoplf"
+    "articleUrl": "https://www.linkedin.com/pulse/more-ai-fix-problems-wont-work-agentic-coding-needs-nitin-t-deshmukh-qoplf",
+    "reactions": 19,
+    "comments": 2
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7513250983284695040/",
@@ -207,7 +235,9 @@
     "text": "Quality Supervisor, an agentic QA plugin of Qase, has reached in the the top 1,000 list in Claude plugin directory.\n\nAs more and more of QA execution will be done by agents. The QA engineer's job becomes quality management: deciding what should be tested, judging risk, approving what changes, and signing off. Agents do the execution. People do the deciding.\n\nSix skills shipped currently:\n1.Failure triage: 63 failures become six clusters, with one real bug filed and linked instead of forty disguises.\n2.Flakiness detection: \"ignore it, it is flaky\" becomes a measured claim, with the history that proves it.\n3.Coverage gap analysis: what is not tested, ranked by risk, with the missing cases drafted for review.\n4.Release readiness: a go/no-go with denominators attached, not vibes.\n5.Change impact analysis: a branch's diff mapped to a regression checklist.\n6.Quality pulse: a report card for any sprint, week or release.\n\nWhat is coming next: agents authoring test cases through a review workflow, change-based test selection so only the affected suite runs, every CI and agent run landing in Qase as the record, Jira-to-defect traceability end to end, and a Rovo-native agent inside Jira itself.\n\nThree rules never change. Qase stays the system of record. Every finding cites the query behind it. Nothing gets written without a human's yes.\n\nLink to the Claude plugin and Github repo of Quality Supervisor in comments.\nLet me know what more skills will be valuable to be added to Quality Supervisor.\n\n#QualityEngineering  #SoftwareTesting  #ClaudeAI",
     "image": "linkedin/7513250983284695040.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 46,
+    "comments": 5
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7510307879258845184/",
@@ -221,7 +251,9 @@
     "text": "The context management problem\n\nLast Tuesday an engineering manager told me about  his team's repo.\nTwelve markdown files. CLAUDE.md, AGENTS.md, architecture.md, conventions.md, a testing guide, a deploy runbook. Months of tribal knowledge, carefully written down so their coding agents would \"finally have context.\"\n\nThen he showed me the pull request his agent had just produced.\nIt violated a rule written, word for word, in one of those files. Line 200-something. The agent had read the file. It just did not use it.\n\nHis question was: \"If I give the agent everything, why does it still miss the thing that matters?\"\n\nBecause \"everything\" is exactly the problem.\n\nThe research on this is clear and worth knowing:\nStanford's \"Lost in the Middle\" study (Liu et al.) showed that LLMs reliably use information at the start and end of a long context, and reliably miss what sits in the middle. Your rule on line 200 lives in the middle.\n\nChroma's \"Context Rot\" study ran the same tasks with growing input sizes across 18 models. Performance degrades as tokens pile up, even on trivially simple tasks. More context is often worse context.\n\nMicrosoft's \"Lost in Conversation\" work found around a 39 percent drop in performance when instructions arrive scattered across turns instead of focused and up front.\n\nThrowing a pile of md files at an agent is not context management. It is context hoarding.\nEvery extra token competes for attention with the one instruction that actually mattered for this change.\n\nThis is the problem we set out to solve with Tiden. ai\n\nInstead of flat files, Tiden maintains a context graph: your product's behaviour, requirements, and code mapped as relationships and dependencies in a structured graph. When an agent picks up a task, it does not wade through 12 documents. It navigates the graph and pulls only the context connected to the change at hand.\n\nAnd here is the part those 12 markdown files can never do: Tiden keeps the requirement specs up to date while it works alongside your coding agent. Every change flows back into the graph, so the context never goes stale and nobody has to spend Friday afternoons rewriting CLAUDE.md. Your devs focus on solving problems, not maintaining context.\n\nThe result: agents reach the intended outcome in fewer iterations, drift less from what was asked, and burn far fewer tokens doing it. The right context, at the right moment, and nothing else.\n\nIf your team is scaling coding agents and the output still needs a human to catch what the agent ignored, I would love to compare notes. DM me, or take a look at Tiden.ai.\n\n#ADLC #contextManagement #tiden\n\nReferences in comments.",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 24,
+    "comments": 5
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7505187575440220161/",
@@ -235,7 +267,9 @@
     "text": "Aptly put and good to see this coming from someone at this level.\nNo frontier model should take over all the know how and orgs must stay in control. We are working on addressing this in development flows which are drifting towards lets do everything in a Coding AI client and the way it likes.\n\nThe organisations are better off by staying neutral to models and own the context management, have durable layer for verification, evidence and control in a structured way. So humans and agents can collaborate at scale. Launching soon - Tiden.ai",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 4,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7501731957337133056/",
@@ -249,7 +283,9 @@
     "text": "Today, the world got a new map. 164 nation voted yes at UN to adopt true size world map in a historic moment.\n\nFor the first time in 457 years, the standard picture of our planet shows every continent at its true size.\n\nSome corrections take a long time. This one took nearly half a millennium. Unlike past, the next generation will grow up seeing the world as it actually is.\n\nA Flemish cartographer named Gerardus Mercator drew a map for sailors 1569. It worked for navigation, but it also made Greenland look the size of Africa, when in reality Africa is 14x larger.\n\nThe map outlived empires as it suited some. It survived satellites, GPS and the smartphone. It hung in classrooms on every continent, teaching generations of children that the North was vast and the South was small.\n\nCartographers called it wrong a century ago. It stayed anyway. A picture that flattered the powerful proved very hard to retire.\n\nA few years ago, two African organisations decided enough was enough. Africa No Filter and Speak Up Africa launched Correct the Map, arguing that \"it's just a map\" was never true.\n\n#History  #Geography #truesize",
     "image": "linkedin/7501731957337133056.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 181,
+    "comments": 4
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7496686749390176256/",
@@ -263,7 +299,9 @@
     "text": "Twenty years ago today, I walked into the wrong interview. It set the course of my life.\n\nI wasn't there for myself. I already had a campus offer from L&T Infotech in my pocket. Two of my friends had an interview at HSBC, and I was just the guy giving them a ride to interview.\n\nWhen we got there, we learned the job wasn't even software development. It was built around a single tool, within a business process. My friends decided to try anyway. I stood in that waiting room with nothing to do. So I picked up a pen. I was there anyway. Why not take the test?\n\nThe results came in. One of my friends made the shortlist. surprise was I made it too.\nI had nothing prepared. No rehearsed answers, not even a proper dress. I borrowed one from a friend, buttoned it up, and walked into the interview rounds.\n\nThen came the moment that changed everything. The HR interviewer read my CV, paused, and picked up the phone. She called in a team lead to interview me for a role the drive wasn't even hiring for. By evening I had an offer from HSBC. I joined the next day. That was 21 Aug 2006.\n\nThe technologies I have worked through since read like a museum tour. Lotus Notes. Mainframe. VB .NET. Desktop apps, Java, the web, mobile, cloud, big data. Some of them are gone or barely recognizable now. I am still here, because every time the ground moved, I moved with it.\n\nNow the ground is moving again. This time it's AI, and the loudest voices say software engineers are finished as they make billions from the hype.\n\nI disagree.\n\nEvery wave before this one made software bigger, not smaller. The desktop apps I built in 2006 look like toys next to today's systems running across hundreds of services and servers. AI won't shrink that complexity. It will multiply it.\n\nWe are heading toward software 100x more capable and complex than anything we run today, and complexity is exactly where human taste, judgment, and empathy earn their keep.\n\nMost companies right now see AI as a way to cut costs. That's the small game. The real prize is in the blue space: the products and jobs nobody has imagined yet, and there are plenty of problems in the world that no technology can solve on its own.\n\nSo if you're starting your career today, take it from someone who has ridden five technology waves. The way we program will change. Software engineering will not disappear. There are too many problems left, and they need problem solvers.\n\nMy career began with a favor for two friends and a borrowed jacket. Everything after that was not luck. It was showing up, staying curious, and moving with every wave.\n\nWhat's the luckiest accident in your career?\n\nTaking the moment to thank my mentors and colleagues @ HSBC. Kaustav Ghosh ,Abilash Kannan, Durgesh Singh, Nishant Agarwal, Ashish Gawade, Raj Kumar Sahu, Rajesh Desai, Abhishek Sanghani, Amit Thakur, Kalpana Dongare, Howard Knibbs, Ajay Kanabar BSc(Hons) CEng MIET\n\nPhoto - @ 2200 year old Bhaje caves at foothills of Lohgad fort with friends",
     "image": "linkedin/7496686749390176256.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 101,
+    "comments": 10
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7495868340763017216/",
@@ -277,7 +315,9 @@
     "text": "QA has always lived in a separate tab, we are bringing it directly into the developer workflow in AI clients.\n\nQase’s MCP server connectors are now available for Claude, Cursor, Windsurf, or any MCP-compatible client with a single URL and one-click OAuth. No cloning repos, no local Node setup, and no storing API tokens in config files.\n\nWe also overhauled our tool architecture, consolidating 83 raw CRUD tools down to ~22 task-oriented ones significantly reducing token usage and realising improved outcomes.\n\nThese changes help us keep the lead over our competitors in the space.\n\nWhat changes?\n\n4x smaller tool manifest: Dramatically reduces token usage per conversation.\n\nComposite tools: Complex workflows like CI reporting, defect triage, and regression runs execute in 1 call instead of 3-4.\n\nSmarter context usage: Your agent spends less capacity parsing definition metadata and more time actually doing work, driving faster, more accurate responses.\n\nWith 1,200+ teams already connecting Qase via MCP, stripping away setup friction and token bloat makes testing a native part of the build loop.\n\nBonus - We have added support for creating Test review via MCP so for AI authored test cases you can put human in the loop.\n\n#qualityAssurance #Qase #MCP",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 37,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7493703735064416257/",
@@ -291,7 +331,9 @@
     "text": "Poor software quality cost the US roughly $2.41 trillion in 2022.\nThat's the Consortium for Information and Software Quality's figure.\n\nVery little of it is dramatic outages.\nIt's the page that's half a second slow. The workflow with one click too many. The export that drops a column every so often.\n\nNo single one of those issues lead to cancelation of a contract. Together they lower the barrier to leaving, so when something cleaner shows up, switching feels like relief instead of risk.\n\nI work on quality tooling at Qase, and the pattern I run into most is teams tracking escaped bugs and calling it a quality metric. Bug count measures the absence of things going wrong. It says nothing about whether anyone trusts the product.\n\nWatch the Quality Moat session to learn more: https://lnkd.in/eKSY4KUd\n\nIf you prefer reading, read the full argument in the top comment\n#ProductManagement #SaaS #qualityMoat",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 19,
+    "comments": 1
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7488960097457586176/",
@@ -305,7 +347,9 @@
     "text": "Why Audit prep feels like archaeology?\n\nThe testing happened. The approvals happened. Someone just has to go find the proof months later, across a requirements tracker, a test suite, a CI pipeline, a defect tracker, and whatever tool held the approval.\n\nEach one holds a fragment. None of them holds the connection.\nSo a week disappears into rebuilding a record of work that was done properly the first time.\n\nThat's the whole reason I've been working on Qase's Requirements Traceability Matrix: make the connection while the work is happening, so nobody has to reconstruct it under a deadline.\n\nRead about what those audits actually ask for in my blogpost https://lnkd.in/dknmRZ79\n\n#QualityEngineering #SOC2 #Audit",
     "image": "linkedin/7488960097457586176.jpg",
     "articleTitle": "Requirements Traceability in Regulated Industries",
-    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Eqase%2Eio%2Fblog%2Ftraceability-matrix-regulated-audit-compliance%2F&urlhash=IvHH&trk=public_post_embed_feed-article-content"
+    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Eqase%2Eio%2Fblog%2Ftraceability-matrix-regulated-audit-compliance%2F&urlhash=IvHH&trk=public_post_embed_feed-article-content",
+    "reactions": 19,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7488233470754992129/",
@@ -319,7 +363,9 @@
     "text": "\"The test nobody can explain\" #traceability\n\nA test fails in CI. It's called test_checkout_promo_stacking.\n\nNobody currently on the team wrote it. git blame says two years ago. The\ncommit message says \"add test.\"\n\nIs it safe to skip and merge?\n\nNobody knows. Nothing on that test says which requirement it exists to protect.\nSuites outlive the people and the decisions that created them. Survive a couple of reorgs, a rewrite, and one \"let's clean up flaky tests\" sprint, and you're sitting on tests you can't connect back to anything a customer ever asked for.\n\nLinking a test to its requirement as it's written is the boring fix. It's most of what the Requirements Traceability Matrix in Qase does.\n\nRead my full blog post: https://lnkd.in/d_JtEYba\n\nHave you come across an oldest test in your suite that nobody can explain?\n\n#SoftwareTesting #QA",
     "image": "linkedin/7488233470754992129.jpg",
     "articleTitle": "Why Requirements Traceability Matters",
-    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Eqase%2Eio%2Fblog%2Frequirements-traceability-test-coverage-chain%2F&urlhash=_dxY&trk=public_post_embed_feed-article-content"
+    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Eqase%2Eio%2Fblog%2Frequirements-traceability-test-coverage-chain%2F&urlhash=_dxY&trk=public_post_embed_feed-article-content",
+    "reactions": 38,
+    "comments": 7
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7478386355861983233/",
@@ -333,7 +379,9 @@
     "text": "Enterprise QA isn’t about building a clean stack from scratch; it’s about mastering the one you inherit.\n\nIn Q2 2026, Qase focused on making test management reach across your entire ecosystem, from requirements in Notion to signals in Microsoft Teams.\nHere is how the Qase Q2 Update is transforming quality workflows:\n\n𝐅𝐮𝐥𝐥 𝐓𝐫𝐚𝐜𝐞𝐚𝐛𝐢𝐥𝐢𝐭𝐲 𝐢𝐧 𝐃𝐨𝐜𝐮𝐦𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧: We’ve launched two-way integrations for Notion and Confluence Cloud. You can now link requirements to test cases, generate tests via AI directly from documentation, and build a complete\n\n𝐑𝐞𝐪𝐮𝐢𝐫𝐞𝐦𝐞𝐧𝐭𝐬 𝐓𝐫𝐚𝐜𝐞𝐚𝐛𝐢𝐥𝐢𝐭𝐲 𝐌𝐚𝐭𝐫𝐢𝐱 (𝐑𝐓𝐌) across your tools.\nSignals Where You Work: A failed run only matters if the right people see it instantly. We’ve added Microsoft Teams, Discord, and Mattermost to our notification suite, allowing you to pipe test runs and defects into the channels your devs already use.\n\n𝐀𝐈 𝐘𝐨𝐮 𝐂𝐚𝐧 𝐓𝐫𝐮𝐬𝐭: Our AI Test Designer is now multimodal, supporting screenshots and Markdown documents to guide generation. With new context support for naming conventions and constraints, the first draft of your test cases is now worth much more of your time.\n\n𝐓𝐡𝐞 𝐋𝐞𝐚𝐩 𝐢𝐧𝐭𝐨 𝐌𝐨𝐛𝐢𝐥𝐞: Qase has taken its first step into mobile testing with Android test automation. You can now upload .apk bundles and generate tests that run on cloud infrastructure, covering native apps and React Native frameworks.\n\n𝐍𝐚𝐭𝐮𝐫𝐚𝐥 𝐋𝐚𝐧𝐠𝐮𝐚𝐠𝐞 𝐀𝐧𝐚𝐥𝐲𝐭𝐢𝐜𝐬: Making dashboards readable for the whole team is now easier with natural language queries. Business and Enterprise customers can simply ask for data in plain English, and Qase will generate the QQL to visualize it.\n\n𝐄𝐧𝐭𝐞𝐫𝐩𝐫𝐢𝐬𝐞 𝐒𝐜𝐚𝐥𝐞: We’ve achieved AI parity for Dedicated clusters and launched Qase Tunnel to securely connect private or local apps to our AI for testing.\n\n𝐓𝐡𝐞 𝐏𝐥𝐚𝐭𝐟𝐨𝐫𝐦 𝐈𝐦𝐩𝐚𝐜𝐭: Qase reached a milestone of 7 million Public API calls in a single day, showing that more teams than ever are building on Qase as their central quality platform.\n\nSee full update blog post here: https://lnkd.in/dAUPjQvi\n\n🚀 Want to see these features in action? Join our walkthrough webinar on July 20 to learn more!\n #QA #TestAutomation #Qase #QualityEngineering",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 36,
+    "comments": 2
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7476748329427652608/",
@@ -347,7 +395,9 @@
     "text": "Excited to announce we at Qase are building a new product to solve for the Time killer bottlenecks in the AI SDLC or Agentic engineering flows. 🦈\n\nOur product aims to use best of the both worlds, Human judgement and direction with efficiency and power of the AI coding. We are building AI harness that will help engineers regain lost time and provide necessary control to move with the speed across full end to end SDLC.\n\nWe are not optimising current systems and practices, we are building new architecture from scratch -  Designed and Optimised for the Agentic coding.\n\nI firmly believe in the future where engineers are empowered and are not replaced by AI. Freeing engineers Time will allow them to focus on delivering value to their core business users by solving their pain points that are buried in heap of backlog or simply ignored as they were deemed unviable.\n\nI am available to discuss any challenges and opportunities you see as your engineering teams are transitioning into the Agentic coding tools. Do reach out to help shape the product direction.\n\nMore details coming soon, watch this space!\n\n#AgentiCoding #aiSDLC #aiHarness #ContinousQualityLoop",
     "image": "linkedin/7476748329427652608.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 27,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7473439604545576961/",
@@ -361,7 +411,9 @@
     "text": "As I belive, AI creates opportunities to solve problems that were difficult before and realise what we can imagine. It's value as a cost cutting lever will be short lived.\n\nLet's Ignore the hype, noise and focus on mastering AI. A gun is powerful but man with a gun is much more powerful.",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 4,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7470443767758503937/",
@@ -375,7 +427,9 @@
     "text": "ProductCamp Dublin 2026-.I presented on topic: The Quality Moat, how quality compounds into a durable competitive advantage in SaaS that competitors can't copy.\n\nThe talk landed well and sparked a great conversation. The recurring question from the room: how do we actually measure quality?\n\nThe framework I shared defines it across five dimensions:\n• Reliability: works consistently, under normal and peak conditions\n• Performance: responds with speed that respects the user's time\n• UX coherence: consistent, intuitive patterns across every interaction\n• Data integrity: a trustworthy system of record\n• Emotional trust: confidence strong enough to recommend, and to resist switching\n\nSharing both, depending on how deep you want to go:\n• Deck (overview): https://lnkd.in/dGJ9bP3z\n• Paper (deep dive): https://lnkd.in/dB37WkYD\n\n#ProductCamp #Quality #ProductStrategy",
     "image": "linkedin/7470443767758503937.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 97,
+    "comments": 3
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7467187260027977728/",
@@ -389,7 +443,9 @@
     "text": "🦈 Looking forward to speaking at ProductCamp Dublin 2026!\nSession: 🏰 Quality Moat - How Quality Compounds Into Unfair Advantage\n\nUncomfortable truth: competitors can copy your features in weeks. What they can't copy? A system that compounds quality over time. 📈\n\nWe'll unpack: 🎯\n- Why quality is a strategic moat, not a QA metric\n- How to treat quality as a product decision\n- Practical steps to start building this moat, whatever your team size\n\n👋 Going to be there? Come say hi. Would love to catch up with the Dublin product network, swap notes, and hear what moats you're building.\n\n🔗 Details + upvotes: https://lnkd.in/d2HaNB9r\n\n#ProductCampDublin #ProductManagement #ProductStrategy",
     "image": "linkedin/7467187260027977728.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 75,
+    "comments": 1
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7463155372153823232/",
@@ -403,7 +459,9 @@
     "text": "Summary of Upwork CEO talk:\nAI is often a scapegoat for layoffs. While some companies attribute job cuts to AI (\"AI washing\"), many layoffs are actually driven by belt-tightening in response to a volatile economy, not genuine AI-driven efficiency gains.\n\nAI agents perform significantly better with human oversight. Platform studies show that even on small, simple tasks, AI agents complete work 70% better when paired with human oversight compared to operating alone.\n\nFear-mongering about job losses is overblown. The technology, while powerful, still requires human intervention to be genuinely usable and useful, suggesting employees' concerns about being replaced may be exaggerated relative to what the data actually shows.",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 4,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7461016147589500928/",
@@ -417,7 +475,9 @@
     "text": "We are hiring a Senior Product Manager at Qase. 🚀\n\nThe role at a glance:\n→ Fully remote → EU passport/PR required → Based anywhere CET ±1 → Working with a sharp, distributed team that trusts you to run\n\nYou'll own the strategy and roadmap for a Automation Test management platform that's helping software teams ship quality products faster, and you'll have real ownership from day one.\n\nWhat we are looking for:\n → 5+ years as a PM in SaaS → You've shipped AI / GenAI features (not just talked about them) → You're equally comfortable defining vision and getting in the weeds → You listen more than you talk, and you make calls based on evidence, not vibes.\n\nLearn more and apply directly at below listing:\n\nhttps://lnkd.in/ebhBtuDi\n\nLet me know if you need more info and do drop me a DM if you apply.\n\n#Hiring #ProductManager #RemoteJobs",
     "image": "linkedin/7461016147589500928.jpg",
     "articleTitle": "Senior Product Manager at Qase • Barcelona • Remote (Work from Home)",
-    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwellfound%2Ecom%2Fjobs%2F3480171-senior-product-manager&urlhash=2XN7&trk=public_post_embed_feed-article-content"
+    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwellfound%2Ecom%2Fjobs%2F3480171-senior-product-manager&urlhash=2XN7&trk=public_post_embed_feed-article-content",
+    "reactions": 52,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7459888769035333632/",
@@ -431,7 +491,9 @@
     "text": "Great analogy and shows impact human in the loop for the best outcomes with the collaboration between machine and human rather than usual AI will take over kind of rhetoric.",
     "image": "linkedin/7459888769035333632.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 4,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7456453879807954944/",
@@ -445,7 +507,9 @@
     "text": "🎲 A few years ago, I learned that Snakes & Ladders wasn't originally a children's game.\n\nIt was called Moksha Patam (मोक्षपटम्) - an ancient Indian board game designed to teach self-inquiry, karma, and the journey of human growth. Every square represented a concept (jñāna, dharma, moha...). Snakes pulled you down through ego and attachment. Ladders lifted you through wisdom and discipline.\n\nI was hooked.\n\nI wanted to play it with my kids. To pass on this beautiful philosophy through play, not lectures. But nowhere could I find a proper version - just the watered-down Snakes & Ladders we all grew up with.\n\nSo I made one by hand using content I could found. I played with my kids and It worked really well.\n\nFast forward to today: with AI-assisted coding, I finally built the online version I always wanted - so anyone can play, anywhere.\n\nHere's what surprises me even now: I have played this game many times, and every single time I learn something new or understand a concept more deeply. Greed (lobha), envy (matsarya) - these aren't just words on a board. The game makes you sit with them.\n\n🎓 I studied Gamification during my MBA  but this game taught me what it actually means: a thousands of year old design that teaches profound philosophy through dice rolls and conversation.\n\nTry it with your family and friends. Roll the dice and see what each one comes up and discuss the concepts you land on. 👇\n\nFind the link to game in comments. Let me know if you have any feedback or suggestions to improve this further.\n\n#SelfInquiry #Gamification #IndianHeritage #LifelongLearning",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 6,
+    "comments": 1
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7450847747223506944/",
@@ -459,7 +523,9 @@
     "text": "I have been thinking about a question that doesn't get asked enough:\n\nWhy do we treat quality assurance like it belongs to one role?\n\nDevelopers feel the pain when escaped defects pull them into firefighting. PMs feel it when regression cycles push release dates. Engineering managers feel it when sprint velocity drops and nobody can explain why.\n\nBut somehow, at many orgs quality still remains \"the QA professionals job\"\n\nThat framing is why 75% of QA professionals are burning out. And it's why a $59.5 billion defect problem - first quantified by NIST in 2002 - and keeps getting worse.\n\nI wrote a piece exploring the Anxiety Gap: the distance between the test coverage engineering orgs know they need and what they can realistically achieve. And why closing it requires two things happening at once -\n\n1. Autonomous tooling that gives the entire team leverage\n2. Leadership shift that treats quality as a shared engineering discipline rather than a siloed checkpoint.\n\nWould love to hear how other engineering leaders are thinking about this.\ncheckout Blog link in the comments!\n\n#QualityEngineering #AgenticAI #SoftwareTesting #Qase #ReliabilityEngineering #EngineeringLeadership",
     "image": "linkedin/7450847747223506944.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 14,
+    "comments": 1
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7449552680278044672/",
@@ -473,7 +539,9 @@
     "text": "The 3 Principles of Making Progress. (Ni3 #10)\n\nEvery stuck project, stalled career, or abandoned goal has the same root cause - one of three engines isn't running.\n\n1. Conviction\n\nProgress starts with a clear \"why.\" Not a vague sense of direction - a real, tested belief in where you're headed and why it matters. Conviction doesn't mean having all the answers. It means having a strong enough thesis to act without them.\n\nThe best leaders I have worked with can articulate their \"why\" in one sentence, and it doesn't change every week. Without conviction, every obstacle looks like a signal to stop.\n\n2. Courage\n\nKnowing where to go is useless if you never step forward.\nCourage means putting your idea on the table before you're sure it's right. Making the call when the data is incomplete. Saying \"this isn't working\" when everyone else is nodding along.\n\nIt's not one big moment. It's a daily practice of choosing discomfort over stagnation.\n\n3. Consistency\n\nThis is where the gap between dreamers and doers lives.\nConviction and courage are exciting. Consistency is boring. And that's exactly why it works. Small, intentional actions - repeated relentlessly, create outcomes that talent alone never will.\n\nMost goals don't die from a single failure. They die from the slow fade of skipped days and broken rhythm.\n\nThe formula:\n\nConviction without courage is a daydream.\nCourage without consistency is a flash in the pan.\nConsistency without conviction is a treadmill.\n\nYou need all three.\n\nWhen you're stuck, the fix is almost always identifying which one went missing.\n\n#Ni3 -  breaking down what matters, three principles at a time.\n\n#product #leadership #execution",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 13,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7445803548954505219/",
@@ -487,7 +555,9 @@
     "text": "My first quarter in Qase and I am amazed at how much the team has delivered to customers.\n\nHere's the highlight reel from first quarter:\n\nQase became agentic - natural language to working test automation, with self-correction when the app changes mid-run.\n\nTest Advisor went bulk - analyze an entire folder of test cases for automation readiness in one click.\n\nShared Steps got enterprise architecture - folders, child steps, bulk operations. A test library that finally scales.\n\nQQL got visual - charts and dashboards that make test data legible to the whole org, not just QA.\n\nInfrastructure got serious - GitLab traceability, monorepo routing, 40% faster Java reporters, a new CLI for standalone HTML reports, and six new framework reporters.\n\nEvery single thing in this list is live. Today. Not behind a feature flag. Not in beta.\n\nDetailed blog post in comments.\n\n#ProductManagement #Qase #QualityEngineering #StartupLife #TestAutomation #SoftwareTesting",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 100,
+    "comments": 5
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7442199066425548800/",
@@ -501,7 +571,9 @@
     "text": "We have something that changes how AI coding agents understand your system.\n\nThe Qase MCP Server is now Available!\n\nIt connects your Qase Test repository - the human-authored/reviewed, structured record of how your system should behave - directly to AI coding tools like Claude Code, Cursor, and Windsurf.\n\nYour agent can now:\n\n-> Query test cases with QQL to find tests related to the code it's touching\n-> Browse test suites to understand behavioral coverage\n-> Check test run history before generating changes\n-> Create test runs from inside the dev environment\n-> Surface regression risks by referencing the test repository in real time\n\nThis isn't theoretical. One customer already has this running in production - Claude Code Enterprise connected to their full codebase, with a custom skill that reviews Jira stories and PRs against the Qase test repository. The agent checks for existing coverage, flags regression risks, and links relevant Qase tests right into the generated Jira tasks.\n\nTheir next step: having the agent generate selected tests via Qase MCP after code review.\n\nThis is the unlock most teams are missing in agentic coding. Your agents can read code, sure. But code doesn't tell you intent. Code doesn't tell you edge cases. Code doesn't tell you what behavior was deliberately designed and validated.\n\nYour test repository does.\n\nThe Qase MCP Server makes it a first-class input to your AI development workflow. Human-controlled behavioral truth, machine-accessible at the moment it matters most - when code is being written.\n\nCheck links in comments\n#MCP #QualityEngineering #AgenticCoding #Qase #DeveloperTools #AI #TestManagement",
     "image": "linkedin/7442199066425548800.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 29,
+    "comments": 5
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7437470419257040896/",
@@ -515,7 +587,9 @@
     "text": "The Amazon outage story just revealed the missing layer in agentic coding.\n\nIt's not better models. It's not more guardrails on deployment pipelines. It's something more fundamental:\n\nWho owns the definition of correct system behavior when agents are writing the code?\n\nAmazon's recent response - tightening code controls after outages linked to AI-generated code - is a reactive fix to a structural gap.\n(https://lnkd.in/dYnK6asZ)\n\nThe structural gap is this: we're letting agents produce code without giving them access to a behavioral contract. There's no authoritative, queryable record that says \"here's how the system is supposed to work\" that the agent can validate against before, during, and after writing code.\n\nCode reviews catch syntax. Tests catch regressions. But behavioral truth - the full picture of expected system behavior across every flow, edge case, and integration - that needs to exist as a first-class artifact. Not scattered across Jira tickets, Confluence pages, and someone's memory.\n\nThis is what we're building at Qase (https://qase.io).\n\nThe Qase test repository is designed as the behavioral source of truth - human-authored, human-controlled, but structured for both human and machine consumption. When an agent generates code, it can validate against the repository. When a human reviews that code, they're referencing the same source.\n\nOne truth. Two consumers. Zero ambiguity.\n\nThe teams shipping agentic coding without this layer aren't moving fast. They're moving blind.\n\nBehavioral truth must remain a human responsibility. The infrastructure to make it accessible to agents - that's the unlock.\n\n#QualityEngineering #AgenticCoding #AI #Qase #SoftwareTesting #DevOps #TestManagement",
     "image": "linkedin/7437470419257040896.jpg",
     "articleTitle": "Amazon orders 90-day reset after code mishaps cause millions of lost orders",
-    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Ebusinessinsider%2Ecom%2Famazon-tightens-code-controls-after-outages-including-one-ai-2026-3&urlhash=TVtA&trk=public_post_embed_feed-article-content"
+    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Ebusinessinsider%2Ecom%2Famazon-tightens-code-controls-after-outages-including-one-ai-2026-3&urlhash=TVtA&trk=public_post_embed_feed-article-content",
+    "reactions": 20,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7434643308116647936/",
@@ -529,7 +603,9 @@
     "text": "In our latest Qase Intelligence Report, we analysed the real-world impact of \"Shared Steps\" a popular feature that lets you share common steps across many test cases.\n\nOn average, a single Shared Step is reused 17 times across the platform.\nWhat does that look like in practice?\n\nThe 17x Force Multiplier: Every time you edit one Shared Step, you automatically update 17 different test cases.\n\n340,000 Manual Edits Avoided: In just one quarter, our users avoided over 340k manual updates by leveraging shared infrastructure.\n\n5,000+ Hours Saved: That is 5,000 hours of tedious maintenance work reclaimed for high-value automation and exploratory testing.\n\nThe Bottom Line: Shared Steps aren't just a \"nice-to-have\" organizational tool. They are the antidote to maintenance debt that keeps engineering teams fast and agile.\n\nAre you still updating your test cases one by one? It’s time to scale.\n#QA #SoftwareTesting #TestAutomation #SDLC #ProductManagement #Qase #EngineeringEfficiency",
     "image": "linkedin/7434643308116647936.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 18,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7425567099785261057/",
@@ -543,7 +619,9 @@
     "text": "Checkout the January 2026 updates from Qase. Full blog post and commentary from our VP Glen Holmes in comments.\n\n#QualityEngineering #Qase #SoftwareTesting",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 16,
+    "comments": 2
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7418778561181831168/",
@@ -557,7 +635,9 @@
     "text": "New Year, New Mission, New Chapter! ✨\n\nWishing you all a very happy New Year 2026! 🥂 As the calendar turns, I am thrilled to share that I am starting a new position as Senior Product Manager at Qase! 🚀\n\n\"It’s a new dawn, it’s a new day, it’s a new life for me, and I’m feeling good.\" 🎶\n\nThis journey actually traces back to Product Camp 2023. I remember meeting Glen Holmes  through our common connection, Niall Tierney, and being deeply inspired by Glen’s session on factoring the irrationality of human behavior into product development. 🧠\n\nIt is now a true privilege to work alongside Glen and the incredible team at Qase.io to create a best in class Quality engineering platform with AI at its core to empower engineering teams ship high quality products faster and with the confidence. 🛠️🌐\n\n#NewJob #QualityEngineering #Qase #ProductDevelopment #TechInnovation",
     "image": "linkedin/7418778561181831168.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 99,
+    "comments": 15
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7417618175728631808/",
@@ -571,7 +651,9 @@
     "text": "Closing an Incredible Chapter in My journey🚀\n\n“You get a strange feeling when you’re about to leave a place… like you’ll not only miss the people, but you’ll miss the person you are now at this time and this place, because you’ll never be this way ever again.”\n\nAfter 3 transformative years at Workday, it’s time for me to say goodbye as I head off to pursue a new, exciting opportunity.\nI am walking away not just with a new title, but as a much stronger Product Manager.\n\nI owe a massive thank you to Conor McGlynn for introducing me to an organization that doesn’t just talk about values it truly lives them every single day.\n\nReflecting on the Journey 📈\nI am incredibly proud of what we achieved together. During my tenure, I had the privilege of:\n\n-Launching a next-gen business document tool that slashed costs, saved time, and removed technical barriers for users. Seeing it adopted by 1,000+ customers within its first year was an unforgettable milestone!\n\n-Scaling for the future by helping build a secure, robust platform designed to meet the demands of our ever-growing global customer base.\n\nTo my colleagues, mentors, and friends: thank you for being part of my story. I’m excited for what’s next, but I’ll always carry the lessons from Workday with me.\n\nOnward and upward! 🥂\n\n#NewBeginnings #ProductManagement #gratitude",
     "image": "linkedin/7417618175728631808.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 199,
+    "comments": 28
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7402692076179451905/",
@@ -585,7 +667,9 @@
     "text": "How you can transform SWOT analysis into deeper insights to drive your strategy?\n\nCheckout the GenAI video I created to showcase the four quadrants to focus on to gain actionable insights from the SWOT analysis.\n\n💪 SO (Strengths + Opportunities): Areas to be aggressive in. This is where your competitive advantage meets market demand.\n\n🏋 WO (Weaknesses + Opportunities):\n Turn weaknesses into potential opportunities by acquiring skills, resources or investing strategically.\n\n😶🌫️ ST (Strengths + Threats): A defensive strategy to combat threats using your core competency as a shield.\n\n⛈️ WT (Weaknesses + Threats): Critical areas that demand you defend immediately to minimize exposure.\n.\n\n#Strategy #ProductManagement #SWOTAnalysis",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 13,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7399875514993377280/",
@@ -599,7 +683,9 @@
     "text": "Celebrating 3 year Workday anniversary.\n#workmilestone",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 76,
+    "comments": 26
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7385802067526721536/",
@@ -613,7 +699,9 @@
     "text": "I’m happy to share that I’ve obtained a new certification: AI Product Management Mastery certificate from AIandProduct.com!\n\nThank you instructor Sagar Nikam for providing hands on experience on top of the latest and best on the Agentic AI.",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 60,
+    "comments": 9
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7383160313585573888/",
@@ -627,7 +715,9 @@
     "text": "My key take aways are :\n\n - Understanding the needs of stakeholders and prioritising them by Power and Interest of the stakeholders is important key step.\n\n- Ensuring customised, transparent and consistent communication is key to effective stakeholder management for any Project success.\n\nJust finished the course “Stakeholder Management for Leaders and Managers” by Carolyn Goerner! Check it out: https://lnkd.in/en6tuX7k #objectivesandkeyresults #stakeholdermanagement #teammanagement.",
     "image": "linkedin/7383160313585573888.jpg",
     "articleTitle": "Certificate of Completion",
-    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Elinkedin%2Ecom%2Flearning%2Fcertificates%2F03469631aa71f970c4a8d2ca0ac7253e45d3be89dcef34b5650e1bcf28ff8ae1&urlhash=Je6a&trk=public_post_embed_feed-article-content"
+    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Elinkedin%2Ecom%2Flearning%2Fcertificates%2F03469631aa71f970c4a8d2ca0ac7253e45d3be89dcef34b5650e1bcf28ff8ae1&urlhash=Je6a&trk=public_post_embed_feed-article-content",
+    "reactions": 13,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7382858367997878272/",
@@ -641,7 +731,9 @@
     "text": "❇️ 𝐀𝐈 𝐖𝐨𝐫𝐤𝐟𝐥𝐨𝐰𝐬: 𝐎𝐩𝐞𝐧𝐀𝐈 𝐀𝐠𝐞𝐧𝐭 𝐁𝐮𝐢𝐥𝐝𝐞𝐫 𝐩𝐥𝐚𝐭𝐟𝐨𝐫𝐦 & 𝐌𝐂𝐏 𝐒𝐞𝐫𝐯𝐞𝐫𝐬 💪\n\nTrying my hands on building a Trip Planner Agent using the OpenAI Agent Builder today and it’s fascinating! 🧠\n\nThe platform is still early-stage in terms of tool availability, but with built-in Guardrails and support for MCP servers.\n\nIt’s shaping up to be a serious contender that might give many AI workflow companies a run for their money going forward 💡\n\nNow, let’s talk about the real game-changer: 𝐌𝐂𝐏 𝐒𝐞𝐫𝐯𝐞𝐫.\nIf you haven’t heard of MCP (Model Context Protocol) - it’s built by Anthropic and, in under a year, has already become a standard.\n\nI genuinely believe MCP is to the Agentic era what HTTP was to the Web era 🌐\n\n𝐖𝐡𝐲 𝐢𝐬 𝐢𝐭 𝐬𝐨 𝐩𝐨𝐰𝐞𝐫𝐟𝐮𝐥?\nBecause it allows AI clients like ChatGPT or Gemini to discover and use tools on an MCP server - no custom integrations needed.\n\nImagine this 🔧:A Hotels.com MCP server exposes all its functions as “tools.”\nAn AI client can then autonomously search the right hotel and book a room  in context-aware orchestration. ✨\n\nWe’re witnessing a new foundation for the Agentic Internet. Excited to see what this ecosystem evolves into next!\n\n#AgenticAI #MCP #ProductManagement #OpenAIAgentBuilder",
     "image": "linkedin/7382858367997878272.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 26,
+    "comments": 3
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7375645502396334080/",
@@ -655,7 +747,9 @@
     "text": "I had the privilege of joining The Product Folks Dublin Product Community Challenge - a gathering of passionate and creative minds in digital product innovation.\n\nOur mission?\nTo tackle one of the persistent challenges in digital marketing: Brand Safety in Advertising. In today’s world, simply blocking keywords isn’t enough. Advertisers struggle with balancing brand safety while still making their ads impactful. The question we faced was clear but complex: How can we go beyond blocklists to create smarter, more context-aware brand safety solutions?\n\nWith just an hour on the clock and the power of the Vibe coding tools at our fingertips, the energy in the room was electric. What happened next was truly inspiring : a rapid prototype emerged that uses GenAI to understand the real context of an article, including images, to avoid false negatives and make advertising more effective.\n\nThis wasn’t just about tech; it was about reimagining how we protect brands without sacrificing creativity and impact.\n\nKudos to  Svilen Savov   for bringing this vision to life with Lovable and other team mates Nachiket Mehendale, Ridmy Niluka CSM®, M.Sc., and Pragya Tiwari. Huge thank you to Adityaraj Ray for organizing the event and inviting me.\n\nMoments like these remind me why innovation thrives when diverse minds come together with the right tools and passion. Prototype link in comments.\n\n#vibecoding #producthackathon  #grabachaidublin #BrandSafety #genAI",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 37,
+    "comments": 4
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7362568524826832896/",
@@ -669,7 +763,9 @@
     "text": "Agentic future of work just accelerated.!! 🚀\nWorkday has acquired FloWise, a pioneering AI agent builder. This isn't just an acquisition; it's a monumental leap forward for enterprise automation.\n\nFlowise's low-code, visual platform empowers anyone to build sophisticated AI agents - from simple chatbots to complex automated workflows. Now  integrating this powerful capability directly into the Workday platform is a game changer.\n\nIt's all about democratizing AI development and empowering the human-machine partnership.\n\n#Workday #AI #FloWise #Acquisition #FutureOfWork #AIagents",
     "image": "linkedin/7362568524826832896.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 8,
+    "comments": 1
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7347686489486503936/",
@@ -683,7 +779,9 @@
     "text": "When I arrived in Ireland 🇨🇮 in 2021 to pursue my MBA at UCD Smurfit, restarting my career and landing the job I truly wanted wasn’t easy. It was a journey filled with challenges, learning, and growth.\n\nThis Saturday, 12th July, I’m excited to share the valuable lessons I’ve learned along the way — from navigating a new job market to building meaningful connections and developing skills that made a difference.\n\n✨ Join me for an open conversation where I’ll also answer your questions!\n\n#CareerJourney #Networking #JobSearchTips #Ireland",
     "image": "linkedin/7347686489486503936.jpg",
     "articleTitle": "alumnitalk",
-    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Faitalent%2Eclub%2Falumnitalk%2F&urlhash=qH6m&trk=public_post_embed_reshare_feed-article-content"
+    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Faitalent%2Eclub%2Falumnitalk%2F&urlhash=qH6m&trk=public_post_embed_reshare_feed-article-content",
+    "reactions": 38,
+    "comments": 4
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7340143932053368833/",
@@ -697,7 +795,9 @@
     "text": "What an incredible experience at #ProductCamp this year! 🏹\nAfter two years of attending, I finally took the leap and hosted my own session on a topic I'm passionate about: leveraging LLMs for enhanced product discovery. The audience engagement and interactive discussion were phenomenal.\n\n🪬 In present time, where \"Vibe coding\" makes development more accessible, the true competitive edge comes from innovative product ideas. My session delved into how Large Language Models can serve as a \"turbocharger\" for organizations, converting the immense volume of often-overlooked internal data into actionable insights. I presented a real-world case study illustrating this transformation. So much potential to unlock!\n\n🗝️ The Key takeaway was:\nThe GenAI wave is an opportunity. Challenge to all of us now is to imagine to do things that were not possible before to make truly intelligent products.\n\nLink to the presentation in comments.\n\n #ProductDiscovery #data2insights #ProductCampDublin",
     "image": "linkedin/7340143932053368833.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 147,
+    "comments": 9
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7331815940092801025/",
@@ -711,7 +811,9 @@
     "text": "As developing products get easier with Vibe coding; What you build will make all the difference! 🛣️\n\nAfter being in audience for last two years. I am privileged and excited to host a session : 'Turbocharge Product discovery with AI'. Join me to discuss and learn together how AI as a tool can be leveraged for better Product discovery at speed. 🛸\n\n#productDiscovery #productCampDublin #DataAnalytics #AI",
     "image": "linkedin/7331815940092801025.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 10,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7330484877147963392/",
@@ -725,7 +827,9 @@
     "text": "AI is a collaborator and optimiser. Keeping human agency that drives creativity at jobs is the progress.\n\nHere is a well crafted post with lessons from the history, worth reading.",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 3,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7309129030656577537/",
@@ -739,7 +843,9 @@
     "text": "Coding as skills will evolve and not become redundant with AI. Sharing a well crafted message worth a read.\n\nI also remember a presentation by a Microsoft representative during my engineering in 2003. He talked about how Visual studio, VB.Net will make coding so easy that even clerks can create a software application.\n\nReality is vastly different. Today's software as we know now is 100x sophisticated and Visual studio is dead and coders have moved on.\n\nWhen things become easy and accessible, demand for them grows rather than diminishes. More things can be done by software now than ever before as we march in the future.\n\nOne more analogy is Cloud hosting which did impact on premise hardware but in the grand scheme we have more software systems than 20 years ago as lower infra cost fuelled more software demand. And coding costs reduction with help of AI there will be the next round of growth.\n\nThe global software market size was USD 659.17 billion in 2023, calculated at USD 736.96 billion in 2024 and is expected to reach around USD 2,248.33 billion by 2034, expanding at a CAGR of 11.8% from 2024 to 2034 see link to research in comments.",
     "image": "linkedin/7309129030656577537.jpg",
     "articleTitle": "DeepSeek-R1 Uncensored, QwQ-32B Puts Reasoning in Smaller Model, and more...",
-    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Edeeplearning%2Eai%2Fthe-batch%2Fissue-292&urlhash=9QxW&trk=public_post_embed_reshare_feed-article-content"
+    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Edeeplearning%2Eai%2Fthe-batch%2Fissue-292&urlhash=9QxW&trk=public_post_embed_reshare_feed-article-content",
+    "reactions": 10,
+    "comments": 2
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7301745366318694400/",
@@ -753,7 +859,9 @@
     "text": "Often history repeats itself.\nBelow is a story quoted by Steve Jobs in an interview 26 years ago, perhaps while he was building an iMac desktop.\n\nThere was an article in Scientific American in the early '70s which compared the efficiency of locomotion for various species of things on the planet in other words they measured how much energy it took for a bird to get from point A to point B.\n\nCompared with the energy it took a fish to get the same distance and a goat and a person and all sorts of other things and they ranked them and it turns out the Condor won. Condor was the most efficient and man came in with a rather unimpressive showing about a third of the way down.\n\nThe list was somewhat disappointing but someone there had the mind and decide to test the efficiency of man riding a bicycle and man riding a bicycle was twice as good as the Condor all the way off the end of the list and what it really Illustrated was man's ability as a tool maker to fashion a tool that can amplify an inherent ability that he has and that's exactly what we think we're doing.\n\nWe think we're basically fashioning a 21st century bicycle here which can amplify an inherent intellectual ability that man has and really take care of a lot of drudgery to free people to do much more creative work.\n\nThis is so true again in today's context of AI. It's one more tool mankind has invented that amplifies ability to do more than before.\n\n#AiWave #imac #humanspirit",
     "image": "linkedin/7301745366318694400.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 7,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7298458700803891201/",
@@ -767,7 +875,9 @@
     "text": "Get ready for the future with Agents. A step in the new gen software that is expected to boost productivity multifold and help do the things that were not viable before!",
     "image": "linkedin/7298458700803891201.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 4,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7295766494439694336/",
@@ -781,7 +891,9 @@
     "text": "In the current AI buzz, overselling what AI can do could cause more harm than benefits.  GenAI usage in applications fizzled out in less than year due to lack of meaningful return on investment for companies. AgenticAI solutions being called Digital workforce or Digital labour is stretching things too far in my opinion at this stage.\n\nAI Agent is essentially a software that improves productivity, may be by great deal compared to existing software systems. But calling it biggest innovation in history of mankind etc is a sign that we are on the top of the hype curve. I am fine calling it biggest technology trend/opportunity of present time.\n\nProbable revenue model for AgenticAI seems to be pay as you based on usage, this model sounds more like Cloud service than a contract to hire.\nI would wait to see if some AI Agent is hired by an organisation paying salary comparable to non-digital labour aka humans :) and then this hype gets justified. Let's see, only time will tell where it lands.\n\nNote - This is a personal opinion and written so I can look back at this in future.\n#AIAdoption #AIHype #AgenticAI #GenAI",
     "image": "linkedin/7295766494439694336.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 6,
+    "comments": 1
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7294125178790309889/",
@@ -795,7 +907,9 @@
     "text": "Simple but great lines '\"𝘋𝘰 𝘐𝘵 𝘈𝘯𝘺𝘸𝘢𝘺' almost describing Dharma and Karma by Mother Theresa! ⁣ 🫶\n⁣ ⁣\n𝐈𝐟 𝐲𝐨𝐮 𝐚𝐫𝐞 𝐤𝐢𝐧𝐝, 𝐩𝐞𝐨𝐩𝐥𝐞 𝐦𝐚𝐲 𝐚𝐜𝐜𝐮𝐬𝐞 𝐲𝐨𝐮 𝐨𝐟 𝐬𝐞𝐥𝐟𝐢𝐬𝐡, 𝐮𝐥𝐭𝐞𝐫𝐢𝐨𝐫 𝐦𝐨𝐭𝐢𝐯𝐞𝐬;⁣\n𝐁𝐞 𝐤𝐢𝐧𝐝 𝐚𝐧𝐲𝐰𝐚𝐲𝐬⁣.\n⁣\n𝐓𝐡𝐞 𝐠𝐨𝐨𝐝 𝐲𝐨𝐮 𝐝𝐨 𝐭𝐨𝐝𝐚𝐲, 𝐩𝐞𝐨𝐩𝐥𝐞 𝐰𝐢𝐥𝐥 𝐨𝐟𝐭𝐞𝐧 𝐟𝐨𝐫𝐠𝐞𝐭 𝐭𝐨𝐦𝐨𝐫𝐫𝐨𝐰;⁣⁣\n𝐃𝐨 𝐠𝐨𝐨𝐝 𝐚𝐧𝐲𝐰𝐚𝐲.\n⁣\n𝐖𝐡𝐚𝐭 𝐲𝐨𝐮 𝐬𝐩𝐞𝐧𝐝 𝐲𝐞𝐚𝐫𝐬 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠, 𝐬𝐨𝐦𝐞𝐨𝐧𝐞 𝐜𝐨𝐮𝐥𝐝 𝐝𝐞𝐬𝐭𝐫𝐨𝐲 𝐨𝐯𝐞𝐫𝐧𝐢𝐠𝐡𝐭;⁣\n𝐁𝐮𝐢𝐥𝐝 𝐚𝐧𝐲𝐰𝐚𝐲𝐬⁣.\n⁣\n𝐆𝐢𝐯𝐞 𝐭𝐡𝐞 𝐰𝐨𝐫𝐥𝐝 𝐭𝐡𝐞 𝐛𝐞𝐬𝐭 𝐲𝐨𝐮 𝐡𝐚𝐯𝐞, 𝐚𝐧𝐝 𝐢𝐭 𝐦𝐚𝐲 𝐧𝐞𝐯𝐞𝐫 𝐛𝐞 𝐞𝐧𝐨𝐮𝐠𝐡;⁣\n𝐆𝐢𝐯𝐞 𝐭𝐡𝐞 𝐰𝐨𝐫𝐥𝐝 𝐭𝐡𝐞 𝐛𝐞𝐬𝐭 𝐲𝐨𝐮'𝐯𝐞 𝐠𝐨𝐭 𝐚𝐧𝐲𝐰𝐚𝐲.\n\n#Meaning #Character #DoItAnyway",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 10,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7289992444681551873/",
@@ -809,7 +923,9 @@
     "text": "As everyone is awakening with the news of DeepSeek. It provides a good reminder :\n\nMore investment does not necessarily lead to more innovation. Otherwise, large companies would take over all innovation.\n\n- Liang Wenfeng",
     "image": "linkedin/7289992444681551873.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 19,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7279927180803883008/",
@@ -823,7 +939,9 @@
     "text": "𝗪𝗵𝗮𝘁 𝘄𝗮𝘀 𝟮𝟬𝟮𝟰 𝗹𝗶𝗸𝗲? As year comes to an end, I took some time to reflect on a year full of Changes, Urgency and Ambiguity.\n\n🙏I'd like to thank all my amazing colleagues and friends who made it a fun and memorable journey, and helped me embrace the change!\nHere are three key lessons I learned in 2024 that I'll carry with me into the future:\n\n💯 𝗚𝗼𝗼𝗱 𝗶𝘀 𝗯𝗲𝘁𝘁𝗲𝗿 𝘁𝗵𝗮𝗻 𝗣𝗲𝗿𝗳𝗲𝗰𝘁:\nWhile working on Workday Docs for Layout, we prioritized progress over perfection, launching with documented limitations rather than waiting another six months to \"perfect\" it. The result? 350+ customers are now benefiting from it! hashtag\n\n🔮 𝗗𝗲𝗳𝗶𝗻𝗲 𝘁𝗵𝗲 𝗙𝘂𝘁𝘂𝗿𝗲 𝘁𝗼 𝘀𝗵𝗮𝗽𝗲 𝘁𝗵𝗲 𝗣𝗿𝗲𝘀𝗲𝗻𝘁:\n We moved away from reactive backlog management and towards a proactive approach. By collaboratively defining a vision and strategy with clear long-term goals, we made prioritization simpler and focused on driving impact.\n\n💡 𝗛𝗮𝗰𝗸 𝘁𝗼 𝗟𝗲𝗮𝗿𝗻:\n Analyzing vast amounts of data was proving difficult and expensive. During a hackathon, we experimented with GenAI and simple scripting to unlock the value of this data, revealing key usage patterns that are now shaping our product direction.\n\n𝗪𝗶𝘀𝗵𝗶𝗻𝗴 𝗲𝘃𝗲𝗿𝘆𝗼𝗻𝗲 𝗮 𝗳𝗮𝗻𝘁𝗮𝘀𝘁𝗶𝗰 𝟮𝟬𝟮𝟱! ✨🥂",
     "image": "linkedin/7279927180803883008.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 6,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7279835240246784000/",
@@ -837,7 +955,9 @@
     "text": "In my AI skills journey! Understanding Workdays AI leadership with responsible and explainable AI is amazing. https://lnkd.in/eaX5-hxX #AI #TeamWDAY",
     "image": "linkedin/7279835240246784000.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 17,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:activity:7278168941301051392/",
@@ -851,7 +971,9 @@
     "text": "🔥Hackathons and Product Managers\n\nTraditionally seen as for engineers, in fact hackathons are amazing opportunity for product managers. Personally I participate in them at every opportunity and always come out amazed to see how much can be done in a small amount of time collaborating and working together in hustle mode.\n\nHere are the three benefits of hackathon for Product managers.\n\n💡 Innovation : validate ideas fast! Rapidly prototype and get real-time feedback on new features or product concepts. When connected with problems faced by product it leads to great value add.\n\n🚀 Learning : sharpen your product development skills. Experience a condensed product development cycle, from ideation to execution. Learn about new technologies and their possible applications. learning by doing is the best way to gain knowledge.\n\n🤝 Connections: expand your network. Connect with talented developers, designers, and fellow product managers. When you work closely with people it creates a bonding a real connection.\n\nWhat are your takeaways from hackathon?\n\n#hackathon #productmanagement #innovation #careergrowth #networking #20",
     "image": "linkedin/7278168941301051392.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 10,
+    "comments": 0
   },
   {
     "source": "https://lnkd.in/p/gv3KAkFU",
@@ -865,7 +987,9 @@
     "text": "This time around sharing a post by Harshal Patil which provides three key principles for landing your dream job, be it PM or any other.\n\n1. Connections 2. Experience  3. Skills",
     "image": "linkedin/7272930142723678210.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 1,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7251350816802975746/",
@@ -879,7 +1003,9 @@
     "text": "Trust is the one thing that makes customers choose a product and its a foundation of high performing teams. It's overused at times without an idea of how we can achieve it. It takes time and effort to build it and can be lost in a quick span of time.\n\nIn my series of Ni3 posts, I break down subjects in three buckets following a first principles approach. Here are the three key principles of the Trust.\n\n#trust #productmanagement #firstprinciples #19",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 19,
+    "comments": 0
   },
   {
     "source": "https://lnkd.in/p/grh2jQc8",
@@ -893,7 +1019,9 @@
     "text": "As the hype curve around GeneAI still bit high. Its great demonstration how its capabilities can be used to speed up workflows and frees up employees time do things that take business forward!",
     "image": "linkedin/7242447317524504576.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 1,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7205633845247782916/",
@@ -907,7 +1035,9 @@
     "text": "There are tons of diagrams popular to explain Product management sometimes covering many aspects, here I bring a simpler version in my favorite shape a triangle. It's not always an equilateral triangle, product roles vary by organizations and that means the shape of triangles will vary based on principles needed for the role.\n\nIn my series of Ni3 posts, I break down subjects in three buckets following a first principles approach. Here are the three key principles of the product.\n\n#product #productmanagment #firstprinciples #18",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 49,
+    "comments": 7
   },
   {
     "source": "https://lnkd.in/p/ggqBETar",
@@ -921,7 +1051,9 @@
     "text": "Every business starts small!\nExcited to see Workday packaged for SMBs that can help them fire up the growth.",
     "image": "linkedin/7194743951856205824.jpg",
     "articleTitle": "The 3 Biggest Challenges Small Businesses Face Today",
-    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fblog%2Eworkday%2Ecom%2Fen-us%2F2024%2Fthe-3-biggest-challenges-small-businesses-face-today%2Ehtml&urlhash=na_r&trk=public_post_embed_reshare_feed-article-content"
+    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fblog%2Eworkday%2Ecom%2Fen-us%2F2024%2Fthe-3-biggest-challenges-small-businesses-face-today%2Ehtml&urlhash=na_r&trk=public_post_embed_reshare_feed-article-content",
+    "reactions": 4,
+    "comments": 0
   },
   {
     "source": "https://lnkd.in/p/gvbDYNkW",
@@ -935,7 +1067,9 @@
     "text": "GenAI is a tool we need to understand what we can do with it and what it is good for and not good for. Like any other tools humans use. Well said by Sam.",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 18,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:7139928229263368192/",
@@ -949,7 +1083,9 @@
     "text": "So excited that Workday is recognized as a Leader in the 2023 Gartner #MagicQuadrant for #FinancialPlanning Software. Learn more.  #TeamWDAY",
     "image": "linkedin/7139928229263368192.jpg",
     "articleTitle": "2023 Gartner® Magic Quadrant™ for Financial Planning Software | Workday",
-    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fforms%2Eworkday%2Ecom%2Fen-us%2Freports%2Fgartner-magic-quadrant-for-financial-planning-software%2Fform%2Ehtml&urlhash=RpFG&trk=public_post_embed_feed-article-content"
+    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fforms%2Eworkday%2Ecom%2Fen-us%2Freports%2Fgartner-magic-quadrant-for-financial-planning-software%2Fform%2Ehtml&urlhash=RpFG&trk=public_post_embed_feed-article-content",
+    "reactions": 16,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:7132854167995314176/",
@@ -963,7 +1099,9 @@
     "text": "Time flies! Can't believe I have already completed my first year at Workday. 🎉\n\nAs a coincidence, last week It was a pleasure to talk to MBA students from my alma mater UCD Michael Smurfit Graduate Business School as they visited  #workday office.\n\nPeople have different opinions about the value of full-time education and different reasons to pursue it. Posting below the the three big gains I shared with them that I have realised from my own experience.\n\n1. Self-reflection and discovery\nOur career progresses more based on need and chance, getting away from a job helps us better uncover ourselves and our aspirations.\n\n2. Withdraw to leap forward\nStepping back, by taking break from work will lead to sprinting again with motivation and hunger and will more than cover for lost time and pay.\n\n3. Human connections open many doors\nIt's easy to make more friends on campus than at work and they will help open many doors of opportunities.\n\nHaving talked about full-time education with break from career;  I reckon Its not possible for everyone though. What's important is we keep learning and keep growing whatever way we can!",
     "image": "linkedin/7132854167995314176.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 155,
+    "comments": 5
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:7114181295710068736/",
@@ -977,7 +1115,9 @@
     "text": "How #Workday is elevating Human Performance With Generative AI Capabilities?\n\nA key theme for this year's #WDAYRising was to harness the power of generative AI to add to employee capability. Immense pleasure to see our Data & Content Generation platform used to offer below LLM Gen AI capabilities.\n\n1. Job description - Faster and better with AI\n2. Help documentation - Auto-create FAQs and more\n3. Workday data - Retrieve and manipulate data using natural language\n\nThese are very few from a long list that will come in the near future and, it's just the beginning.\nThere are fundamental advantages generative AI offered by Workday has.\n1. Quality, structured, and factual data.\n2. 60 million+ user-generated huge volume of data\n3. Trusted and transparent domain-specific models and secure data handling.\n\nWatch Shane Luke head of AI/ML explaining more. The link is in the comments.\n\n#generativeAI",
     "image": "linkedin/7114181295710068736.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 29,
+    "comments": 1
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:7096612327713579008/",
@@ -991,7 +1131,9 @@
     "text": "Often innovation is a series of improvements to something existing.\n\nHere is the story of how Denim Jeans is related to humble cotton Dongree from India.",
     "image": "linkedin/7096612327713579008.jpg",
     "articleTitle": "Curious case of origins of Jeans",
-    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fnitidesh%2Eblogspot%2Ecom%2F2023%2F08%2Fcurious-case-of-origins-of-jeans%2Ehtml&urlhash=-YMQ&trk=public_post_embed_feed-article-content"
+    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fnitidesh%2Eblogspot%2Ecom%2F2023%2F08%2Fcurious-case-of-origins-of-jeans%2Ehtml&urlhash=-YMQ&trk=public_post_embed_feed-article-content",
+    "reactions": 16,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:7091874094551293953/",
@@ -1005,7 +1147,9 @@
     "text": "Had a fanboy moment during the Dublin visit by co-founder Aneel Bhusri. He is an unconventional leader with a strong belief in making Workday a force for good.\n\nWhile addressing employees, his comment on creating value for all stakeholders of the company and not just focusing on shareholder value caught my attention. His pioneering view of seeing corporate create value for employees, society, and shareholders has sparked inspiration for sure.\n\n#workday #dublin #stakeholdercapitalism",
     "image": "linkedin/7091874094551293953.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 125,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:7083559497041879040/",
@@ -1019,7 +1163,9 @@
     "text": "It was exciting to learn from product community experts at #workday sponsored #productCamp event in TU Dublin. Here are three lessons I took away from awesome speakers Lauren Morrissey on Accessibility Dmitry Voronin on the Future of reporting and outstanding presenter Glen Holmes on embracing irrationality.\n\n#accessibility #predictability #humancentereddesign #keeplearningkeepgrowing #17",
     "image": "linkedin/7083559497041879040.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 26,
+    "comments": 5
   },
   {
     "source": "https://lnkd.in/p/gi3m8RYq",
@@ -1047,7 +1193,9 @@
     "text": "Workday is #hiring for TPM. if interested to know more, contact me.",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 7,
+    "comments": 1
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:7048367581212160000/",
@@ -1061,7 +1209,9 @@
     "text": "Student for life!\n\nI was 37 when I finished studying MBA in Aug 2022 . I am asked very often why I decided to do MBA so late?\n\nAfter soul-searching for what motivated me to do so, the answer I found is; my mother. Before you jump to the stereotype of Indian parents' pressure on their kids, let me tell her life story.\n\nMy mother was a bright student in school with great potential. But because societal norms did not value educating girls back then, she was married off at the age of 16.\n\nAfter marriage, she had an opportunity to work as a primary teacher but was denied permission by the family as a tradition did not allow women to work outside. She managed to volunteer part-time for the government's women and child development initiative despite facing resistance and abuse.\n\nI was 13 years old when my father passed away due to a heart attack.  He was the only earning member of our family and all of sudden my mother was responsible for raising me and my elder brother on tiny farmland to make ends meet.\n\nHer resolve for a better future for kids was so strong, that she worked round the clock and would study for an exam for a government job in the wee hours. She was almost the same age as I am today.\n\nShe prepared hard to clear the exam and secure a job that changed everything for the better. As a consequence, we ended up moving to a town that had good educational facilities. I earned a degree in computer engineering and secured a well-paying job at a multinational.\n\nDuring the Covid lockdown in 2020, I was self-reflecting at our farm in my village as my co-founded startup was going through bad finances due to the lockdown.\n\nMy mother's story when she was my age was circling in my head and I think that influenced me to study for GMAT and secure a place in UCD Smurfit, A MBA program ranked in the world's top 100.\n\nThough my convocation ceremony happened back in Dec 2022, I did not feel I earned the degree until I received it from my university - my mother.\n#education #empoweringwomen #lifelonglearning",
     "image": "linkedin/7048367581212160000.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 393,
+    "comments": 48
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:7037456784076251136/",
@@ -1075,7 +1225,9 @@
     "text": "If you are a Product Manager based in USA and looking for great opportunity, our Boulder team has amazing role on offer. 5+ years of PM+PO experience needed.\n\nFeel free to contact if you need more details.\n#opportunity #productmanager\n\nhttps://lnkd.in/dRGTxfZP",
     "image": "linkedin/7037456784076251136.jpg",
     "articleTitle": null,
-    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fworkday%2Ewd5%2Emyworkdayjobs%2Ecom%2FWorkday%2Fjob%2FUSA-CO-Boulder%2FProduct-Manager-Senior-Product-Manager---Content-Generation-Platform_JR-76404-1&urlhash=_sQv&trk=public_post_embed_feed-article-content"
+    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fworkday%2Ewd5%2Emyworkdayjobs%2Ecom%2FWorkday%2Fjob%2FUSA-CO-Boulder%2FProduct-Manager-Senior-Product-Manager---Content-Generation-Platform_JR-76404-1&urlhash=_sQv&trk=public_post_embed_feed-article-content",
+    "reactions": 46,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:7002327347676778496/",
@@ -1089,7 +1241,9 @@
     "text": "After completing my MBA; I was not looking for just a job but an opportunity in an organization that matches my core values and aspirations, and a role that helps me make a bigger impact.\n\nFinding a job in a new country where you have little network was not easy and not interviewing for a job for good 12 years made it more challenging.\n\nI feel blessed as I join Workday as a Product manager in Dublin. An organization that truly lives its values and is driven by people and purpose.\n\nI am excited to contribute to making a new-age SaaS Work OS that helps make a brighter workday for the workforce and empowers enterprises to focus on their core business.\n\nNow it's time to thank everyone that helped me during this journey. Without them, it would have been impossible to achieve.\n\nA big Thank you to:\nConor McGlynn for referring me and providing guidance.\nKimberly Wilensky, Niall Tierney, Massimiliano Biffi, Cristiano Zanotti, Marco Bartolini for the great interview experience and for putting faith in me.\nSudhir Puligundla, Mark Fenton (he, his, him) for mentoring and coaching.\nAndrew S. for making the first-week experience amazing.\n\nAnd finally, all who helped and guided me by giving their valuable time and insights.\nStephen Maguire, Bernie Burke, Mark Scott-Davies, Sunny Talwar, Nirvan Kashyap, Madhu Parvataneni, Santosh Tapaswi, PMP, Balkrishna Matkar, Abilash Kannan, Shubham Sahai Navaneetha Krishnan, Pankaj Kolte, Durgesh Kumar Singh, Kieran Greene, Deepak Poddar, Marc Ollmann, Priyank Khanna, Lea Ansorge, Sundar Jagannathan, Bhargava Gade, Niamh Doyle (MBA), Aditi Mittal, Subhajit Chowdhury, Bailey Talkington, Ryan Mesches, Aadil Wani, Gajendra Agrawal, Rodrigo Angeloni\n\n#workday #thanksforyoursupport",
     "image": "linkedin/7002327347676778496.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 698,
+    "comments": 174
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:6998610592466907137/",
@@ -1103,7 +1257,9 @@
     "text": "Kantara which means the mystic forest is a phenomenal movie to experience. It is a legend based on the Varaha avatar of lord Vishnu. Here are three takeaways.\n\n1. Greed is not good. The world has enough for everyone's needs but not enough for one man's greed.\n2. Only knowledge and purpose can bring consciousness.\n3. Reciprocity and fairness bring harmony and peace.\n\nYou might be surprised to see these findings based on a mythical story, but there is more to the story than meets the eye. If you want to know more, blog link is in the comments.\n\n#reciprocity #harmony #greed #16\nNi3 series - breaking down things that matter three principles at a time.",
     "image": "linkedin/6998610592466907137.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 33,
+    "comments": 1
   },
   {
     "source": "https://lnkd.in/p/gJW5m8my",
@@ -1145,7 +1301,9 @@
     "text": "𝑨 𝒈𝒐𝒐𝒅 𝒅𝒆𝒄𝒊𝒔𝒊𝒐𝒏 𝒊𝒔 𝒃𝒂𝒔𝒆𝒅 𝒐𝒏 𝒌𝒏𝒐𝒘𝒍𝒆𝒅𝒈𝒆 𝒂𝒏𝒅 𝒏𝒐𝒕 𝒐𝒏 𝒏𝒖𝒎𝒃𝒆𝒓𝒔. - 𝑷𝒍𝒂𝒕𝒐\n\nWhen I did my CFA level 1 exam, I thought of financial statements as a number game and took them at face value as truth. However, came across the reality that they are best estimates based on judgments and accounting policies after doing the Financial reporting module.\n\nThank you, Professor Niamh Brennan, MRIA for the most engaging class which opened the paradigm of qualitative analysis of financial statements to reveal the true nature of earnings.\n\nBelow are three things to be probed for manipulation in financial statements by understanding accounting policies and notes in depth.\n\n1. 𝐁𝐨𝐨𝐬𝐭𝐢𝐧𝐠 𝐑𝐞𝐯𝐞𝐧𝐮𝐞\nRecognize the revenue before it is earned, in simple terms change the timing of revenue to fit the reporting time period.\n\n2. 𝐏𝐮𝐦𝐩𝐢𝐧𝐠 𝐮𝐩 𝐂𝐚𝐬𝐡\nSelling receivables and turning trade credit into cash can boost the cash. There are many ways by which it can be done.\n\n3. 𝐓𝐰𝐞𝐚𝐤𝐢𝐧𝐠 𝐄𝐱𝐩𝐞𝐧𝐬𝐞𝐬\nCut down discretionary spending like training. Capitalize expenses to spread costs over longer periods.\n\n𝘕𝘪3 𝘪𝘴 𝘢 𝘴𝘦𝘳𝘪𝘦𝘴 𝘰𝘧 𝘱𝘰𝘴𝘵𝘴 𝘸𝘩𝘦𝘳𝘦 𝘐 𝘴𝘩𝘢𝘳𝘦 𝘮𝘺 𝘵𝘩𝘳𝘦𝘦 𝘭𝘦𝘴𝘴𝘰𝘯𝘴 𝘰𝘯 𝘢 𝘯𝘦𝘸 𝘵𝘰𝘱𝘪𝘤.\n#financialreporting #financialstatementanalysis #investing 15#",
     "image": "linkedin/6981553568109457408.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 9,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:6980144553349537793/",
@@ -1159,7 +1317,9 @@
     "text": "It's very hard to meet the right people to break into the career you are looking for.\n\nAnswer a 5-question survey below, which will take less than 5 seconds, and we will help you make it easy with ProConnect a new tool we are building for easy networking.\n\nLink >>  https://lnkd.in/dpNgPsEi.\n\n#networking #mentorship #coaching #careerdevelopment #ProConnect #ProductHood",
     "image": null,
     "articleTitle": "Google Forms: Sign-in",
-    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fforms%2Egle%2F5XAtHeDVcRKitYm2A&urlhash=Qa1N&trk=public_post_embed_feed-article-content"
+    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fforms%2Egle%2F5XAtHeDVcRKitYm2A&urlhash=Qa1N&trk=public_post_embed_feed-article-content",
+    "reactions": 15,
+    "comments": 1
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:6979572119865057280/",
@@ -1173,7 +1333,9 @@
     "text": "'You design not a product but an interaction with the user.'\n\nPsychology and user experience go hand-in-hand, so here are the three most important phenomena.\n\n1. 𝐋𝐞𝐚𝐬𝐭 𝐞𝐟𝐟𝐨𝐫𝐭\nPeople look to complete a task with the least effort, so ensure to keep things simple, short, and concise.\n\n2. 𝐈𝐝𝐞𝐧𝐭𝐢𝐭𝐲\nPeople want a sense of identity, social belonging, and how they are perceived. So always brand products where people would like to belong to.\n\n3. 𝐀𝐭𝐭𝐞𝐧𝐭𝐢𝐨𝐧\nPeople have a very short attention span of 10-20 mins and can easily get distracted in three seconds. Avoid any pop-up/sound or any other distraction when they are completing the task.\n\nFor a great user experience, it's very important to understand the user first.\nsource: https://lnkd.in/dBVUnF6n\n\n𝘕𝘪3 𝘪𝘴 𝘢 𝘴𝘦𝘳𝘪𝘦𝘴 𝘰𝘧 𝘱𝘰𝘴𝘵𝘴 𝘸𝘩𝘦𝘳𝘦 𝘐 𝘴𝘩𝘢𝘳𝘦 𝘮𝘺 𝘵𝘩𝘳𝘦𝘦 𝘬𝘦𝘺 𝘭𝘦𝘴𝘴𝘰𝘯𝘴 𝘰𝘯 𝘢 𝘯𝘦𝘸 𝘵𝘰𝘱𝘪𝘤\n#userexperiencedesign #userexperience #humancomputerinteraction #psychology #design #14",
     "image": "linkedin/6979572119865057280.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 9,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:6978822015969300480/",
@@ -1187,7 +1349,9 @@
     "text": "Just finished the course “Tech Sense” by Morten Rand-Hendriksen! Check it out: https://lnkd.in/dkr8SffJ #softwaredevelopment.",
     "image": "linkedin/6978822015969300480.jpg",
     "articleTitle": "Certificate of Completion",
-    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Elinkedin%2Ecom%2Flearning%2Fcertificates%2F97f15548e1a5728ae0d76faf04b39566f256144318c0be5e5a651aea170aa38b&urlhash=FhvO&trk=public_post_embed_feed-article-content"
+    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Elinkedin%2Ecom%2Flearning%2Fcertificates%2F97f15548e1a5728ae0d76faf04b39566f256144318c0be5e5a651aea170aa38b&urlhash=FhvO&trk=public_post_embed_feed-article-content",
+    "reactions": 17,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:6974701118266179584/",
@@ -1201,7 +1365,9 @@
     "text": "\"Not everything that counts can be counted and not everything that can be counted counts.\" - William Bruce Cameron.\n\nI must say that I underestimated how tricky calculating profit per unit and managing performance in the organization is. Thank you, Jack Massey, who kept a practical view of the topic, and kept us on our toes with learning by doing approach.\n\nThe topic brings forth a lot of ways to allocate overhead costs to arrive at the pricing of the product/job on top of direct material and labor costs. Below are three twisting cost concepts I found amusing.\n\n1. 𝐅𝐢𝐱𝐞𝐝 𝐂𝐨𝐬𝐭\nHigher fixed costs mean more operational leverage which suggests higher risks and a high breakeven point. That's why as a new entrant, you want to keep fixed costs low.\n\n2. 𝐎𝐩𝐩𝐨𝐫𝐭𝐮𝐧𝐢𝐭𝐲 𝐂𝐨𝐬𝐭\nNo matter how attractive an investment opportunity looks, there is always another use for that investment and hence it's always important to factor in opportunity costs to make sure it's the right.\n\n3. 𝐒𝐮𝐧𝐤 𝐂𝐨𝐬𝐭\nThis one takes the spot of the trickiest, money already invested in the failed project is gone and has no place while making further investment decisions. Incremental cost analysis, which looks at new investments and returns is a way to keep in check loss aversion bias.\n\n#managementaccounting #costmanagement #operationeleverage #breakeven #management #13\n𝘕𝘪3 𝘪𝘴 a 𝘸𝘦𝘦𝘬𝘭𝘺 𝘱𝘰𝘴𝘵 𝘴𝘦𝘳𝘪𝘦𝘴, 𝘸𝘩𝘦𝘳𝘦 𝘐 𝘴𝘩𝘢𝘳𝘦 𝘮𝘺 𝘵𝘩𝘳𝘦𝘦 𝘭𝘦𝘢𝘳𝘯𝘪𝘯𝘨𝘴 𝘰𝘯 𝘢 𝘵𝘰𝘱𝘪𝘤.",
     "image": "linkedin/6974701118266179584.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 17,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:6969712716395524096/",
@@ -1215,7 +1381,9 @@
     "text": "In the world we live in culture is often a source of conflict rather than synergy. Hence as part of a global organization, cultural competence is an essential skill to thrive in an environment of diversity.\n\nThanks to the Intercultural development program delivered by professor Linda Hui Yang, PhD which was an enlightening experience that helped me become lot more aware of this key area.\n\nHere are three key messages from the program I want to share.\n1. 𝐋𝐞𝐚𝐫𝐧 𝐚𝐛𝐨𝐮𝐭 𝐜𝐮𝐥𝐭𝐮𝐫𝐞𝐬\nMore often we rely on stereotypes and a shallow understanding of cultures. Understanding deep-rooted values and beliefs of different cultures is the first step.\n\n2. 𝐑𝐞𝐬𝐩𝐞𝐜𝐭 𝐨𝐭𝐡𝐞𝐫 𝐜𝐮𝐥𝐭𝐮𝐫𝐞s\nOften pride in one's culture makes them look down on others. This does not have to be the case, respecting the differences without being judgmental is the key step to being comfortable with all cultures.\n\n3. 𝐀𝐝𝐚𝐩𝐭 𝐰𝐨𝐫𝐤𝐢𝐧𝐠 𝐬𝐭𝐲𝐥𝐞\nBased on the cultural background of people we need to adapt our communication not only to avoid disrespect but also to make it more effective. Adapting to differences in aspects like power distance and individualism can make a huge impact to achieve effective communication.\n\n #diversity #management #culturalawareness #culturalcompetence. #12\n𝘈𝘴 𝘱𝘢𝘳𝘵 𝘰𝘧 𝘕𝘪3 𝘴𝘦𝘳𝘪𝘦𝘴, 𝘐 𝘴𝘩𝘢𝘳𝘦 𝘮𝘺 𝘵𝘩𝘳𝘦𝘦 𝘭𝘦𝘢𝘳𝘯𝘪𝘯𝘨𝘴 𝘱𝘦𝘳 𝘸𝘦𝘦𝘬.",
     "image": "linkedin/6969712716395524096.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 18,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:6966482963538546689/",
@@ -1229,7 +1397,9 @@
     "text": "Economics is the foundation on which business operates.\nWe had a great time in Economics class with the leading economist in Ireland Jim Power.\n\nLearned ropes of supply-demand, monetary and fiscal policies. Class enticed me to explore economics further and the topic which I found most interesting is Behavioural Economics, sharing three of its interesting concepts below.\n\n#economics #management #business #11",
     "image": "linkedin/6966482963538546689.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 14,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:6959496783202799616/",
@@ -1243,7 +1413,9 @@
     "text": "One thing that has always bothered me is the term 'Human Resources Management' as it equates humans to consumable and exhaustible resources, which is not true. Humans can learn and grow with time just like capital assets so Human Capital Management is a much better term to describe this crucial business function.\n\nHere are three key concepts which are key to success in a human-centric organization that are so crucial in the knowledge-based service industry.\n\n1. 𝑶𝒓𝒈𝒂𝒏𝒊𝒄 𝑶𝒓𝒈𝒂𝒏𝒊𝒛𝒂𝒕𝒊𝒐𝒏\nThe team-based operation cut across functional and hierarchical lines with more horizontal patterns of communication, which are better suited to dynamic contexts.\n\n2. 𝑺𝒉𝒂𝒓𝒆𝒅 𝒄𝒂𝒑𝒊𝒕𝒂𝒍𝒊𝒔𝒎\nProviding employees with stock options creates shared capitalism and leads to an increase in effort and profits. The gains are realized by reduced turnover, interest in firms’ performance, and willingness to cooperate.\n\n3. 𝑩𝒖𝒔𝒊𝒏𝒆𝒔𝒔 𝑷𝒂𝒓𝒕𝒏𝒆𝒓\nHuman capital business partners include themselves in business function and can add real value to the bottom line. They need to move away from a transactional and procedural HR role to a more strategic and proactive HCM role.\n\nIt was so noteworthy class to learn from professor Bill Roche who has spent huge time in the field and had so many insights to share.\n\nWhat are other important considerations in human capital management? Share your thoughts.\n\n#humancapital #humancapitalmanagement #sharedcapital #organicorganization #management #10",
     "image": "linkedin/6959496783202799616.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 18,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:6952923734022205440/",
@@ -1257,7 +1429,9 @@
     "text": "As part of the International, consulting project had a great opportunity to travel to Lisbon and work with Letsrock a Ukrainian gamification company that shifted to Lisbon due to war.\n\nOver a week, we had the opportunity to work with founder Eugene Yastrub who is a serial entrepreneur with a great vision for the company. Our assignment was to create a market entry strategy for UAE market for LetsRock.\n\nSharing a few lessons about Gamification as a new-age CRM add-on. In case your company is looking at this exciting space do connect with Eugene to learn more about how LetsRock can help. A great treat: you can try RockPaperScissors for free with your friends at below link.\nhttps://letsrock.net/\n\n#gamification #letsrock #ukrainesupport #9",
     "image": "linkedin/6952923734022205440.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 18,
+    "comments": 2
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:6948521088343568384/",
@@ -1271,7 +1445,9 @@
     "text": "As we come to the end game in the MBA program with a capstone project. I am delighted to work with MedTech startup OneProjects on a USA market entry strategy assignment for innovative 4D #electrophysiology technology verAFeye. It will considerably improve the success rate of a Cardiac ablation procedure that treats arrhythmia (abnormal heart rhythms).\n\nGreat learning so far about this new field from Fionn Lahart and John Adams, who inspires the confidence of making an impact.\n\nExcited to work over the next few weeks with very able teammates from the UCD Smurfit MBA class Anish Arora, Vaibhav Gulati, and Giovanni Francis Sumano Arias",
     "image": "linkedin/6948521088343568384.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 44,
+    "comments": 1
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:6937433481555628032/",
@@ -1285,7 +1461,9 @@
     "text": "Such great learning from the Global & Corporate strategy module, it summarized a lot of MBA lessons by concretizing key concepts. Cannot thank enough Patrick Gibbons for the fun and immersive sessions last week.\n #globalstrategy #corporatestrategy #learning #mba #8",
     "image": "linkedin/6937433481555628032.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 12,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:6930653853113618433/",
@@ -1299,7 +1477,9 @@
     "text": "\"𝘞𝘦 𝘸𝘪𝘭𝘭 𝘯𝘦𝘷𝘦𝘳 𝘤𝘰𝘮𝘱𝘦𝘵𝘦 𝘰𝘯 𝘱𝘳𝘪𝘤𝘦\" was the reaction when we asked the Creative Demark presenter about the high prices of Danish products.\n\nWe had an amazing trip to Scandinavia as part of the module - Doing business in international markets.  Here are three strengths that they utilize to stay top of the value chain.\n\n1. 𝑫𝒆𝒔𝒊𝒈𝒏\nIt's at the core of everything they do, design makes their products unique and desirable.\n2. 𝑪𝒓𝒆𝒂𝒕𝒊𝒗𝒊𝒕𝒚\nEverything can be done more creatively to increase the value proposition of the product.\n3. 𝑰𝒏𝒏𝒐𝒗𝒂𝒕𝒊𝒐𝒏\nIt's the ability to come up with new and exciting products which are relevant to the present but are futuristic.\n\nA common driver across all three is sustainability. We had a great business session with Lego, Ramboll, Copenhagen capacity, Digital Denmark, and Creative Denmark.\n#traveldiaries #smurfit #scandinaviandesign #7",
     "image": "linkedin/6930653853113618433.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 17,
+    "comments": 0
   },
   {
     "source": "https://lnkd.in/p/gXUQVwzN",
@@ -1313,7 +1493,9 @@
     "text": "Imagine an experience wherein the gaming room you can control temperature and other natural elements ( wind, rain) along with some smell agents, that will engage all five senses in an immersive experience.",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 5,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:6928768818156613632/",
@@ -1327,7 +1509,9 @@
     "text": "\"There is value left on the table in most of the negotiations\". Thanks a ton to professor Stephen Boyle for delivering the most valuable module in a highly engaging manner. One of my core goals in pursuing an MBA was to improve my negotiation capabilities.\n\n#management #negotiationskills #leadership #winwin\nMy MBA lessons: Ni3 - Three insights from Nitin",
     "image": "linkedin/6928768818156613632.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 12,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:6925943140860227584/",
@@ -1341,7 +1525,9 @@
     "text": "Modern management's role is not only administration but also about managing innovation to stay competitive. Thank you professor Orla Byrne for teaching us with passion about all things entrepreneurship.\n\n#entrepeneurship #validatedlearning #continuousinnovation #4",
     "image": "linkedin/6925943140860227584.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 12,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:6924802622528880640/",
@@ -1355,7 +1541,9 @@
     "text": "Today's topic is Digital transformation in series Ni3 (Three insights from Nitin)  Thank you Jamie (John Kelly) for the nontraditional delivery of this new age module.\n#digitaltransformation #management  #changeforbetter #technology #3",
     "image": "linkedin/6924802622528880640.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 18,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:6922308667228766209/",
@@ -1369,7 +1557,9 @@
     "text": "You get what you measure, metrics are important to drive the right behavior. Thank you Jack Massey for your wonderful insights into management accounting.\n#successs #management #career #2",
     "image": "linkedin/6922308667228766209.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 15,
+    "comments": 0
   },
   {
     "source": "https://lnkd.in/p/gW3cyauz",
@@ -1383,7 +1573,9 @@
     "text": "One more example of how new technology enables new possibilities.  Having someone live infinitely with all his personality traits and memory sounds almost magical.\n\nThe question is will people be interested in hanging out with a person who doesn't exist anymore in the real world? The answer to that lies in the limited resource to spend that we have as a human - 'Time'.\n\nIf we could have multiple avatars of ourselves living parallel lives in the metaverse, for example, an engineer, a social worker, and more. Can we manage to multiply the time and experience it at the same time? maybe not but it can make us available to serve others  24X7 with limited capability perhaps!\n\n  #technology #experience #people",
     "image": "linkedin/6921381270883098624.jpg",
     "articleTitle": "Metaverse Company to Offer Immortality Through ‘Live Forever’ Mode",
-    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Evice%2Ecom%2Fen%2Farticle%2Fpkp47y%2Fmetaverse-company-to-offer-immortality-through-live-forever-mode&urlhash=sUKo&trk=public_post_embed_reshare_feed-article-content"
+    "articleUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Evice%2Ecom%2Fen%2Farticle%2Fpkp47y%2Fmetaverse-company-to-offer-immortality-through-live-forever-mode&urlhash=sUKo&trk=public_post_embed_reshare_feed-article-content",
+    "reactions": 3,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:6919613031781990400/",
@@ -1397,7 +1589,9 @@
     "text": "With some encouragement, I have decided to write three insights from modules I am studying in the MBA class, called Ni3 - Three insights from Nitin.\nThank you Konstantinos I. Stouras for well thought and delivered Operations and Innovations module, it changed a lot of beliefs I had. #mba #innovation #businessmodel #1",
     "image": "linkedin/6919613031781990400.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 36,
+    "comments": 2
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:6919041487485747200/",
@@ -1411,7 +1605,9 @@
     "text": "Three lessons I learned from the 'Management of Errors in Organizations' course from ESMT Berlin as an optional GNAM course. Thanks a ton to professor Jan U. Hagen for an amazing learning experience with thought-provoking discussions. Never thought error will be such an interesting and important management topic.\n\n𝐓𝐚𝐤𝐞 𝐚𝐧 𝐞𝐫𝐫𝐨𝐫 𝐚𝐬 𝐚 𝐬𝐭𝐞𝐩 𝐭𝐨𝐰𝐚𝐫𝐝 𝐬𝐮𝐜𝐜𝐞𝐬𝐬, and move away from error prevention to error management as \"To err is human.\"\n\n1. 𝐂𝐫𝐞𝐚𝐭𝐞 𝐚𝐧 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭 𝐰𝐡𝐞𝐫𝐞 𝐩𝐞𝐨𝐩𝐥𝐞 𝐬𝐩𝐞𝐚𝐤 𝐮𝐩\nFlatten a hierarchy that creates information barriers, and remove the stigma attached to an error by creating phycological safety to express.\n\n2. 𝐄𝐦𝐩𝐨𝐰𝐞𝐫 𝐢𝐧𝐬𝐭𝐞𝐚𝐝 𝐨𝐟 𝐜𝐨𝐦𝐦𝐚𝐧𝐝 𝐚𝐧𝐝 𝐜𝐨𝐧𝐭𝐫𝐨𝐥\nLeave people free, so they start to think for themselves and do a better job. Empowerment means responsibility and \"ownership“, satisfaction with the results, influence on what is done, and recognition of ideas.\n\n3. 𝐌𝐨𝐯𝐞 𝐭𝐨 𝐚 𝐬𝐭𝐫𝐚𝐭𝐞𝐠𝐲 𝐨𝐟 𝐥𝐞𝐚𝐫𝐧𝐢𝐧𝐠 𝐟𝐫𝐨𝐦 𝐬𝐭𝐫𝐚𝐭𝐞𝐠𝐲 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠.\nWe live in VUCA( Volatile, Uncertain, Complex, and Ambiguous) environment, create Hypotheses, test, fail fast, and welcome intelligent failure as it is the source of data, a signal of opportunity, and a trigger for new hypotheses.\n#management #leadership",
     "image": "linkedin/6919041487485747200.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 30,
+    "comments": 5
   },
   {
     "source": "https://lnkd.in/p/g3NqyMcJ",
@@ -1439,7 +1635,9 @@
     "text": "I am still learning!\n\nThis year takes me back to school to make me realize how amazing it feels to unlearn and learn again. Just completed my first semester of full-time MBA at UCD Smurfit, Dublin one of the top B schools in Europe.\n#ucd #smurfitMBA",
     "image": "linkedin/6881412669912485888.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 190,
+    "comments": 40
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:6879929425115299840/",
@@ -1453,7 +1651,9 @@
     "text": "I was shocked to learn this and could not believe it at first.\n\nDespite so many advances we still refer world map which shows countries disproportionately.\n\nChange your map to change the image of the world.\n\n#Truesizeworldmap\nhttps://lnkd.in/eQ34SDxh",
     "image": "linkedin/6879929425115299840.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 8,
+    "comments": 2
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:6793239253913485312/",
@@ -1467,7 +1667,9 @@
     "text": "More than anything before this prototype is clever design. Hope to see long cherished dream of humans of individual flight coming closer.\nhttps://lnkd.in/d4tM2aN",
     "image": null,
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 3,
+    "comments": 0
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:6730906188847816704/",
@@ -1481,7 +1683,9 @@
     "text": "One day is not enough to green our earth. Planting, caring and love is also expected. When you do it, it will not only heal the land but also your body and mind.   --Karthikeyan V\n\nCelebrating three years of planting and foster care of 50+ trees in draught prone area in Western Maharashtra by our community group Harit Kranti.",
     "image": "linkedin/6730906188847816704.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 50,
+    "comments": 6
   },
   {
     "source": "https://www.linkedin.com/feed/update/urn:li:share:6701756511925895168/",
@@ -1495,7 +1699,9 @@
     "text": "Happy to share with you all that SarvMaan is has received recognition by the StartupIndia program of Government of India.\n\nA milestone in a long journey to make aspirational home improvement more accessible.\n#startupindia #sarvmaan #punecity #homeimprovement",
     "image": "linkedin/6701756511925895168.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 90,
+    "comments": 44
   },
   {
     "source": "https://lnkd.in/p/gW6j6BWa",
@@ -1509,7 +1715,9 @@
     "text": "Excellent way to find out what one should choose as profession.",
     "image": "linkedin/6304862420326285312.jpg",
     "articleTitle": null,
-    "articleUrl": null
+    "articleUrl": null,
+    "reactions": 5,
+    "comments": 0
   },
   {
     "source": "https://lnkd.in/p/g4iCi8KE",

@@ -8,7 +8,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "linkedin": "node scripts/linkedin-sync.mjs"
+    "linkedin": "node scripts/linkedin-sync.mjs",
+    "linkedin:stats": "node scripts/linkedin-sync.mjs --stats"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.20",

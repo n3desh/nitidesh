@@ -69,4 +69,6 @@ To add a post: on LinkedIn, open the post's menu, choose "Copy link to post", pa
 - Remove a line to hide a post.
 - Run `npm run linkedin` locally to fetch new posts into `src/data/linkedin.json` and `public/linkedin/` (commit both to keep them permanently). `npm run linkedin -- --force` refetches everything.
 
+Like and comment counts are refreshed every Monday by a scheduled deploy (or run `npm run linkedin:stats`). The home page shows the four most-liked posts; the LinkedIn page can sort by newest or most liked.
+
 LinkedIn does not serve embed pages for some very old posts (2016 to 2017), so those stay in the list but are not shown.

@@ -2,9 +2,9 @@
 // Home page section: the latest LinkedIn posts, from src/data/linkedin.json.
 import Icon from "./Icon.astro";
 import LinkedInCard from "./LinkedInCard.astro";
-import { getLinkedInPosts } from "../data/linkedin";
+import { getTopLinkedInPosts } from "../data/linkedin";
 import { url } from "../data/utils";
-const latest = getLinkedInPosts().slice(0, 4);
+const latest = getTopLinkedInPosts(4);
 ---
 {latest.length > 0 && (
   <section class="section li" aria-labelledby="li-title">
@@ -12,7 +12,7 @@ const latest = getLinkedInPosts().slice(0, 4);
       <div class="section-head">
         <div>
           <p class="eyebrow">From LinkedIn</p>
-          <h2 id="li-title">Shorter thoughts, shared often</h2>
+          <h2 id="li-title">Most-liked posts</h2>
         </div>
         <a href={url("linkedin/")} class="all">All LinkedIn posts <Icon name="arrow" size={16} /></a>
       </div>

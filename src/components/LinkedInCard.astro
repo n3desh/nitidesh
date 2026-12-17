@@ -13,7 +13,7 @@ const sub = `${reshare ? "Shared by Nitin · " : p.kind === "comment" ? "With co
 const hasMedia = !!(p.image || p.articleTitle);
 const html = p.text ? postHtml(p.text) : "";
 ---
-<article class:list={["li-card", { "no-media": !hasMedia }]} data-year={year} data-kind={p.kind}>
+<article class:list={["li-card", { "no-media": !hasMedia }]} data-year={year} data-kind={p.kind} data-date={p.date} data-reactions={p.reactions ?? 0}>
   <header>
     <span class="in"><Icon name="linkedin" size={16} /></span>
     <div class="who">
@@ -39,6 +39,12 @@ const html = p.text ? postHtml(p.text) : "";
   )}
 
   <footer>
+    {(p.reactions ?? 0) > 0 && (
+      <span class="stats" aria-label={`${p.reactions} reactions, ${p.comments ?? 0} comments`}>
+        <span><Icon name="like" size={15} />{p.reactions}</span>
+        {(p.comments ?? 0) > 0 && <span><Icon name="comment" size={15} />{p.comments}</span>}
+      </span>
+    )}
     {html && <button type="button" class="more" data-more>Read more</button>}
     <a href={p.url} target="_blank" rel="noopener">View on LinkedIn <Icon name="arrow" size={14} /></a>
   </footer>
@@ -228,6 +234,18 @@ const html = p.text ? postHtml(p.text) : "";
   }
   footer a {
     margin-left: auto;
+  }
+  .stats {
+    display: inline-flex;
+    gap: 0.75rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .stats span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
   }
   .more {
     background: none;

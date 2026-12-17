@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    # Every Monday 06:00 UTC: refresh LinkedIn like and comment counts
+    - cron: "0 6 * * 1"
 
 permissions:
   contents: read
@@ -26,6 +29,10 @@ jobs:
       - run: npm ci
       - name: Fetch newly listed LinkedIn posts
         run: npm run linkedin
+        continue-on-error: true
+      - name: Refresh LinkedIn like counts (weekly)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: npm run linkedin:stats
         continue-on-error: true
       - run: npm run build
         env:

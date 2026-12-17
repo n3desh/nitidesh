@@ -13,6 +13,8 @@ export interface LinkedInPost {
   image: string | null;
   articleTitle: string | null;
   articleUrl: string | null;
+  reactions?: number;
+  comments?: number;
 }
 
 const OWNER = "Nitin T. Deshmukh";
@@ -22,6 +24,14 @@ export function getLinkedInPosts(): LinkedInPost[] {
   return (raw as LinkedInPost[])
     .filter((p) => p.status === "ok" && p.date)
     .sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""));
+}
+
+/** Nitin's own posts with the most reactions. */
+export function getTopLinkedInPosts(n: number): LinkedInPost[] {
+  return getLinkedInPosts()
+    .filter((p) => !isReshare(p))
+    .sort((a, b) => (b.reactions ?? 0) - (a.reactions ?? 0))
+    .slice(0, n);
 }
 
 export function isReshare(p: LinkedInPost): boolean {
