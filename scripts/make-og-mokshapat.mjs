@@ -1,5 +1,5 @@
 // Generates public/og-mokshapat.png, the social preview for the Mokshapat pages.
-// Art: src/assets/mokshapat-art.png (game icon with its lettering removed), cropped above the old caption.
+// Art: src/assets/mokshapat-art.jpg (game icon on white), multiplied onto the paper background.
 // Run: node scripts/make-og-mokshapat.mjs
 import sharp from "sharp";
 const svg = `
@@ -21,18 +21,13 @@ const svg = `
   <text x="70" y="512" font-family="Helvetica, Arial, sans-serif" font-size="27" fill="#3a3d45">in English or Marathi.</text>
   <rect x="70" y="545" width="120" height="6" rx="3" fill="#d9661a"/>
 </svg>`;
-const W = 540, H = 403, TOP = 113;
-const art = await sharp("src/assets/mokshapat-art.png")
-  .extract({ left: 46, top: 46, width: 590, height: 440 })
-  .resize(W, H)
-  .composite([{ input: Buffer.from(`<svg width="${W}" height="${H}"><rect width="${W}" height="${H}" rx="28"/></svg>`), blend: "dest-in" }])
+const S = 540;
+const art = await sharp("src/assets/mokshapat-art.jpg")
+  .extract({ left: 212, top: 230, width: 1600, height: 1600 })
+  .resize(S, S)
   .png().toBuffer();
-const shadow = await sharp(Buffer.from(`<svg width="${W + 40}" height="${H + 40}"><filter id="b"><feGaussianBlur stdDeviation="10"/></filter><rect x="20" y="26" width="${W}" height="${H}" rx="28" fill="#17181c" opacity=".25" filter="url(#b)"/></svg>`)).png().toBuffer();
 await sharp(Buffer.from(svg))
-  .composite([
-    { input: shadow, left: 1200 - W - 70 - 20, top: TOP - 20 },
-    { input: art, left: 1200 - W - 70, top: TOP },
-  ])
+  .composite([{ input: art, left: 1200 - S - 50, top: (630 - S) / 2, blend: "multiply" }])
   .png()
   .toFile("public/og-mokshapat.png");
 console.log("public/og-mokshapat.png written");
