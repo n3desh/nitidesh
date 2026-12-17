@@ -6,7 +6,7 @@ interface Props { lang: "en" | "mr"; title: string; description: string; playHre
 const { lang, title, description, playHref, desktopHref, altHref, altLabel } = Astro.props;
 const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
 ---
-<Base title={title} description={description} lang={lang}>
+<Base title={title} description={description} lang={lang} image={url("og-mokshapat.png")}>
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
