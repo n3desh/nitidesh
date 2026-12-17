@@ -8,11 +8,17 @@ import LinkedInFeed from "../components/LinkedInFeed.astro";
 import { Image } from "astro:assets";
 import portrait from "../assets/nitin-deshmukh.jpg";
 import { SERIES, SITE } from "../data/site";
-import { getPosts, url } from "../data/utils";
+import { getPosts, inSeries, url } from "../data/utils";
+import type { SeriesId } from "../data/site";
 
 const posts = await getPosts();
 const latest = posts.slice(0, 4);
-const counts = Object.fromEntries(Object.keys(SERIES).map((id) => [id, posts.filter((p) => p.data.series === id).length]));
+const threads: { id: SeriesId; accent: string }[] = [
+  { id: "ni3", accent: "var(--indigo)" },
+  { id: "curiosity", accent: "var(--saffron)" },
+  { id: "marathi", accent: "#a33b3b" },
+];
+const counts = Object.fromEntries(threads.map((t) => [t.id, posts.filter((p) => inSeries(p, t.id)).length]));
 
 const proof = [
   { n: "20+ years", t: "across banking, technology and product" },
@@ -74,14 +80,14 @@ const proof = [
     <div class="wrap">
       <div class="section-head">
         <div>
-          <p class="eyebrow">Four ways in</p>
+          <p class="eyebrow">Three ways in</p>
           <h2>Pick a thread</h2>
         </div>
-        <p class="muted">Two in English, two in Marathi.</p>
+        <p class="muted">Two in English, one in Marathi.</p>
       </div>
       <div class="series-grid">
-        {Object.values(SERIES).map((s, i) => (
-          <a class={`series-card s${i}`} href={url(`blog/${s.id}/`)}>
+        {threads.map((t) => SERIES[t.id]).map((s, i) => (
+          <a class="series-card" style={`--accent: ${threads[i]!.accent}`} href={url(`blog/${s.id}/`)}>
             <span class="count">{counts[s.id]} {counts[s.id] === 1 ? "post" : "posts"}</span>
             <h3 lang={s.lang}>{s.name}</h3>
             <p>{s.blurb}</p>
@@ -306,7 +312,7 @@ const proof = [
   }
   .series-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 1rem;
   }
   .series-card {
@@ -331,9 +337,6 @@ const proof = [
     height: 4px;
     background: var(--accent, var(--indigo));
   }
-  .s1 { --accent: var(--saffron); }
-  .s2 { --accent: #2f7d5b; }
-  .s3 { --accent: #a33b3b; }
   .series-card:hover {
     transform: translateY(-3px);
     box-shadow: var(--shadow);
@@ -471,7 +474,7 @@ const proof = [
       display: none;
     }
     .series-grid {
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: 1fr;
     }
     .proof-grid {
       grid-template-columns: repeat(2, 1fr);

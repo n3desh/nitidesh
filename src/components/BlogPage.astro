@@ -3,13 +3,13 @@ import Base from "../layouts/Base.astro";
 import PostList from "./PostList.astro";
 import Ni3Mark from "./Ni3Mark.astro";
 import { SERIES, type SeriesId } from "../data/site";
-import { getPosts, url } from "../data/utils";
+import { getPosts, inSeries, url } from "../data/utils";
 interface Props { series?: SeriesId }
 const { series } = Astro.props;
 const posts = await getPosts(series);
 const all = await getPosts();
 const s = series ? SERIES[series] : undefined;
-const filters = [{ id: undefined, label: "All", lang: "en", n: all.length }, ...Object.values(SERIES).map((x) => ({ id: x.id, label: x.short, lang: x.lang, n: all.filter((p) => p.data.series === x.id).length }))];
+const filters = [{ id: undefined, label: "All", lang: "en", n: all.length }, ...Object.values(SERIES).map((x) => ({ id: x.id, label: x.short, lang: x.lang, n: all.filter((p) => inSeries(p, x.id)).length }))];
 ---
 <Base title={s ? s.name : "Blog"} description={s ? s.blurb : "Blog posts on management, curiosity and Marathi culture by Nitin Deshmukh."}>
   <section class="wrap page">

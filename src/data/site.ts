@@ -54,7 +54,7 @@ export const SERIES: Record<SeriesId, Series> = {
     name: "मराठी",
     short: "मराठी",
     lang: "mr",
-    blurb: "Festivals, traditions and the thinking behind them. In Marathi.",
+    blurb: "Festivals, traditions and the stories of Maharashtra's entrepreneurs. Everything I write in Marathi.",
   },
 };
 

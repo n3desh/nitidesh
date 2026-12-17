@@ -10,8 +10,13 @@ export function url(path = ""): string {
   return `${base}/${clean}`;
 }
 
+/** Whether a post belongs to a series. "marathi" covers every Marathi post, including the Udyojak series. */
+export function inSeries(p: Post, series: SeriesId): boolean {
+  return series === "marathi" ? p.data.lang === "mr" : p.data.series === series;
+}
+
 export async function getPosts(series?: SeriesId): Promise<Post[]> {
-  const all = await getCollection("posts", (p) => !p.data.draft && (!series || p.data.series === series));
+  const all = await getCollection("posts", (p) => !p.data.draft && (!series || inSeries(p, series)));
   return all.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 }
 
