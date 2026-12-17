@@ -13,6 +13,8 @@ export const SITE = {
     desktop: "https://nitidesh.com/play/",
     mobile: "https://nitidesh.com/play/mobile.html",
     mobileMr: "https://nitidesh.com/play/mobile.html?lang=mr",
+    install: "https://nitidesh.com/play/?install=1",
+    installMr: "https://nitidesh.com/play/?lang=mr&install=1",
   },
 } as const;
 

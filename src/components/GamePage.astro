@@ -2,8 +2,8 @@
 import Base from "../layouts/Base.astro";
 import ShareBar from "./ShareBar.astro";
 import { url } from "../data/utils";
-interface Props { lang: "en" | "mr"; title: string; description: string; playHref: string; desktopHref?: string; altHref: string; altLabel: string }
-const { lang, title, description, playHref, desktopHref, altHref, altLabel } = Astro.props;
+interface Props { lang: "en" | "mr"; title: string; description: string; playHref: string; desktopHref?: string; installHref?: string; altHref: string; altLabel: string }
+const { lang, title, description, playHref, desktopHref, installHref, altHref, altLabel } = Astro.props;
 const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
 ---
 <Base title={title} description={description} lang={lang} image={url("og-mokshapat.png")}>
@@ -16,6 +16,12 @@ const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
         <div class="cta">
           <a class="btn light" href={playHref} target="_blank" rel="noopener"><slot name="play" /></a>
           {desktopHref && <a class="btn outline" href={desktopHref} target="_blank" rel="noopener"><slot name="desktop" /></a>}
+          {installHref && (
+            <a class="btn outline install" href={installHref}>
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12" /><path d="m7 10 5 5 5-5" /><path d="M5 21h14" /></svg>
+              {lang === "mr" ? "ॲप इन्स्टॉल करा" : "Install the app"}
+            </a>
+          )}
           <a class="alt" href={url(altHref)} lang={lang === "en" ? "mr" : "en"}>{altLabel}</a>
         </div>
       </div>
@@ -59,6 +65,7 @@ const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
   .btn.light:hover { background: #f6b27c; border-color: #f6b27c; color: #1a2360; }
   .btn.outline { background: transparent; border-color: #ffffff80; color: #fff; }
   .btn.outline:hover { background: #ffffff1a; color: #fff; }
+  .btn.install { display: inline-flex; align-items: center; gap: 0.5rem; }
   .alt { color: #fff; font-weight: 600; margin-left: 0.25rem; }
   .alt:hover { color: #f6b27c; }
   .board {
