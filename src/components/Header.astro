@@ -10,7 +10,7 @@ const isActive = (href: string) => path.startsWith(url(href)) || (href === "blog
   <div class="wrap bar">
     <a href={url("")} class="brand" aria-label={`${SITE.name} home`}>
       <Logo />
-      <span class="brand-name">{SITE.name}</span>
+      <span class="brand-name"><span class="niti">Niti</span>Desh</span>
     </a>
     <nav aria-label="Main">
       <ul>
@@ -52,6 +52,11 @@ const isActive = (href: string) => path.startsWith(url(href)) || (href === "blog
     display: flex;
     flex-direction: column;
     line-height: 1.05;
+  }
+  /* "Niti" in gold so the name reads as two words: Niti + Desh */
+  .niti { color: #a8740c; }
+  @media (prefers-color-scheme: dark) {
+    .niti { color: #f2c14e; }
   }
   .brand-name {
     font-family: var(--font-display);
